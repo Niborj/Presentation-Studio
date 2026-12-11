@@ -60,7 +60,8 @@ def test_relief_raises_cards_with_two_shadows(tmp_path):
     for g in raised:
         assert 'dir="2700000"' in g and 'dir="13500000"' in g
     title = man["slides"][0]
-    assert sum(e["name"].startswith("Terrace") for e in title["elements"]) == 4
+    # 2.1: the title Ring stands alone and flat - the terraces it was lifted on are gone (Brand Hub: no 3D treatments)
+    assert not any(e["name"].startswith("Terrace") for e in title["elements"])
 
 
 def test_relief_light_form_sits_on_porcelain(tmp_path):

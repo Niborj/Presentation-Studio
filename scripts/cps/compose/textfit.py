@@ -13,20 +13,28 @@ from functools import lru_cache
 from fontTools.ttLib import TTFont
 from PIL import ImageFont
 
-from ..core import font_file
+from ..core import font_file, type_role
 
 _SCALE = 20  # measure at 20x to keep sub-point precision
 
 
-@lru_cache(maxsize=64)
 def _font(role: str, pt10: int) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(font_file(role)), size=max(1, round(pt10 / 10 * _SCALE)))
+    return _font_file(str(font_file(role)), pt10)
+
+
+@lru_cache(maxsize=64)
+def _font_file(path: str, pt10: int) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(path, size=max(1, round(pt10 / 10 * _SCALE)))
+
+
+def _vmetrics(role: str) -> tuple[float, float]:
+    """(line height, cap height) per point of font size, from the font tables (of the face this deck sets the role in)."""
+    return _vmetrics_file(str(font_file(role)))
 
 
 @lru_cache(maxsize=16)
-def _vmetrics(role: str) -> tuple[float, float]:
-    """(line height, cap height) per point of font size, from the font tables."""
-    f = TTFont(str(font_file(role)), lazy=True)
+def _vmetrics_file(path: str) -> tuple[float, float]:
+    f = TTFont(path, lazy=True)
     upm = f["head"].unitsPerEm
     hhea = f["hhea"]
     line = (hhea.ascent - hhea.descent + hhea.lineGap) / upm
@@ -41,12 +49,13 @@ def _vmetrics(role: str) -> tuple[float, float]:
 # and scaled it by 3-5% - too narrow for a kerned pair ("17.5" ran 7% past its box), too wide for a long line.
 MARGIN_EM = 0.1     # a box sized to its text never sits exactly on PowerPoint's breaking point
 END_EM = {"headline": 0.205, "headline_light": 0.215, "headline_semibold": 0.205, "body": 0.27, "body_light": 0.27,
-          "body_medium": 0.27, "body_semibold": 0.26, "body_bold": 0.245}
+          "body_medium": 0.27, "body_semibold": 0.245, "body_bold": 0.245}   # body_semibold is set in Inter Bold (2.1)
 _ADV: dict[tuple[str, str], float] = {}
 
 
 def _advance(role: str, ch: str) -> float:
     """One character's advance per point of size (advances scale linearly; measured at 100pt for precision)."""
+    role = type_role(role)                       # a strict deck sets some roles in another Hub style
     v = _ADV.get((role, ch))
     if v is None:
         v = _ADV[(role, ch)] = _font(role, 1000).getlength(ch) / (100 * _SCALE)
@@ -65,7 +74,7 @@ def width_pt(text: str, role: str, pt: float, spacing_pt: float = 0.0) -> float:
 
 def bounds_pt(text: str, role: str, pt: float) -> float:
     """The width PowerPoint's read-back reports for a one-line text: its advances plus its end allowance."""
-    return sum(_advance(role, ch) for ch in text) * pt + END_EM.get(role, 0.27) * pt
+    return sum(_advance(role, ch) for ch in text) * pt + END_EM.get(type_role(role), 0.27) * pt
 
 
 

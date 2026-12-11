@@ -234,7 +234,7 @@ class Deck:
             elif (self.look is not None and self.look.morph_flow and role in FLOW_ROLES
                   and self.motion_level in ("standard", "cinematic")):
                 rec.transition, rec.transition_ms = "morph", 1200
-                rec.transition_note = f"{role}: Morph flow (ambient ring and light glide)"
+                rec.transition_note = f"{role}: Morph flow (the light glides)"
                 # the '!!' chrome both slides share (chapter eyebrow, progress line) is held by the Morph: an entrance
                 # would blink it out for the transition and fade it back (found by motion.plan, 1.6)
                 held = {e.name for e in rec.canvas.elements if e.name.startswith("!!")} & \
@@ -315,6 +315,9 @@ class Deck:
                     if e.trigger == "click":
                         e.trigger = "after"
             rec.canvas.remove_empty_placeholders()
+            if self.look is not None and self.look.strict:
+                from .fx import flatten
+                flatten(rec.canvas.slide._element)              # Cato Official: flat Brand Hub colour only (2.1)
             apply_motion(rec.canvas.slide._element, rec.plan, rec.transition, rec.transition_ms)
             if rec.notes:
                 rec.canvas.notes(rec.notes)

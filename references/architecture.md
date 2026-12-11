@@ -20,14 +20,14 @@
                            the studio's material; colour ramps; palette-safe cut colour
            geo.py          real geography: countries/regions/cities, Miller projection, views, clipping,
                            freeform and halftone paths (assets/geo/world.json)
-           looks.py        fourteen looks: atmosphere layers, materials, hero compositions, motion personality
+           looks.py        fifteen looks: atmosphere layers, materials, hero compositions, motion personality
            fx.py           native light and material effects (radial bloom, vignette, glass, glow, lift, gradient text,
                            relief: raised twins and pressed wells - canvas.raised / canvas.pressed)
            textfit.py      Archivo/Inter metrics calibrated to PowerPoint
            icons.py        official icon set, Brand Hub recolour, concept search
  animate/  engine.py       motion plan -> p:timing + p:bldLst; transitions incl. Morph
  brand/    build_base.py   official .potx -> re-themed base template (masters, layouts, theme)
-           plates.py       generated brand plates (bokeh rings, light fields, flow lines, particles, globe, grid, tunnel)
+           plates.py       generated brand plates (light fields, flow lines, terrain contours, particles, globe, grid)
            extract_icons.py
  render/   powerpoint.py   PowerPoint for Mac via AppleScript: PDF, MP4, read-back (sandbox-safe, locked, retrying)
            raster.py       PDF -> PNG, contact sheet with motion badges
@@ -101,7 +101,8 @@ anywhere; PowerPoint jobs stay inside its own sandbox container.
 12. **Morph flow for keynotes.** The reference decks that feel most cinematic Morph every
     transition with persistent ambient shapes (Malika 460/474, Multipurpose 18/18). Momentum
     does the same with `!!Ambient Ring` and `!!Ambient Bloom` on a choreographed path.
-    Explicit spec transitions still win. (2026-10-20)
+    Explicit spec transitions still win. (2026-10-20; 2.1 kept the bloom and retired the ring,
+    decision 21)
 13. **Depth of field from generated plates, light from native effects.** Native soft edge
     erased thin rings in PowerPoint renders, and blur cannot be animated. So optical blur is
     pre-rendered into transparent brand plates (`brand/plates.py`), while blooms, vignettes,
@@ -136,3 +137,12 @@ anywhere; PowerPoint jobs stay inside its own sandbox container.
     iris cuts, progress line, chapter eyebrows) is re-implemented as editable shapes and
     PowerPoint effects, so decks and videos from one document read as one campaign.
     (2026-10-21)
+21. **The Ring and the type exactly as the Brand Hub sets them.** Marketing found decks drifting
+    from the Hub's Ring and fonts (2026-12). The Ring is now one shape with one rule in
+    `canvas.ring()`/`canvas.shape()`: flat Cato Green (or the Hub's green gradient), whole, 1:1,
+    the official band, no effects, never on a green surface (`canvas.ring_ok`); ring-shaped
+    diagram marks are flat and thinner. Echo, out-of-focus, tunnel, super-graphic, bezel,
+    construction and terrace treatments were retired with their plates. Type roles map to the
+    Hub's Archivo Medium, Inter Bold and Inter Regular. `brand.ring`, `brand.flat` and
+    `fonts.brand` prove it on every build, and the Cato Official look (`strict`) adds nothing
+    to the Hub at all. (2026-12-11)

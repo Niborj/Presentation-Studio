@@ -65,6 +65,7 @@ class Ctx:
         """Every form of an archetype that can hold this slide's content in this look."""
         look = getattr(self.deck, "look", None)
         quiet = look is not None and (look.ambient < 1 or look.name in QUIET_LOOKS)
+        strict = look is not None and look.strict
         only = next((forms for field_, forms in NEEDS.get(archetype, {}).items() if spec.get(field_)), None)
         out = []
         for v in VARIANTS[archetype] + EXPLICIT.get(archetype, ()):
@@ -74,7 +75,7 @@ class Ctx:
                 continue
             if DROPS.get(key, lambda s: ())(spec):          # it would leave out something the slide carries
                 continue
-            if (quiet and key in BOLD) or (key in ONCE and self.used.get(key)) or key in ASKED:
+            if (quiet and key in BOLD) or (key in ONCE and self.used.get(key)) or key in ASKED or (strict and key in STRICT_OFF):
                 continue
             out.append(v)
         return out or [VARIANTS[archetype][0]]
@@ -100,6 +101,11 @@ class Ctx:
         opts = VARIANTS[archetype]
         extra = EXPLICIT.get(archetype, ())
         want = spec.get("variant")
+        look_ = getattr(self.deck, "look", None)
+        if want and look_ is not None and look_.strict and f"{archetype}:{want}" in STRICT_OFF:
+            self.warnings.append(f"slide {self.slide_no}: Cato Official keeps to the plain layouts; '{archetype}:{want}' "
+                                 "is not one, so the slide takes a plain layout")
+            want = None
         queue = self.replay.get(archetype)
         kept = queue.pop(0) if queue else None           # what this slide took the last time the deck was built
         if want in opts or want in extra:
@@ -305,6 +311,17 @@ DROPS = {"cycle:dish": lambda s: ("center",) if s.get("center") else (),
 BOLD = {"hub_spoke:constellation", "hub_spoke:beacon", "statement:sonar", "statement:paper", "statement:frost", "section:chevrons",
         "cycle:swirl", "cycle:knot", "roadmap:perspective", "timeline:horizon"}
 QUIET_LOOKS = {"boardroom", "brief", "editorial"}
+# 2.1: the Cato Official look (Look.strict) keeps to plain, flat layouts. Forms that bring their own theatre - glass,
+# paper, perspective and isometric depth, sonar and beams, dials, faders and moulded terraces, illustrated metaphors,
+# rings in other colours than the Hub's - are never dealt to it, and a spec that names one gets the plain layout.
+STRICT_OFF = BOLD | {
+    "orbit:iso", "stat_row:glass", "section:glass", "big_number:terraces", "big_number:slice", "cta:climb",
+    "converge:spiral", "converge:lock", "cycle:infinity", "cycle:dish", "cycle:iso", "cycle:rim", "cycle:belt",
+    "roadmap:racetrack", "roadmap:groove", "roadmap:gauge", "ring_stats:dial", "ring_stats:faders", "layers:glass",
+    "layers:terraces", "hub_spoke:lens", "range_bars:faders", "capability_grid:hive", "team:fan", "process:serpentine",
+    "pillars:portico", "switchboard:lamps", "bullseye:rings", "change_impact:rings", "stakeholders:rings",
+    "impact_chain:rings", "iceberg:berg", "maturity:summit", "north_star:compass", "storyboard:reel", "bom:receipt",
+    "commitments:seals", "principles:tablets"}
 # a form that only works as a single moment in a deck
 ONCE = {"statement:frost", "statement:paper", "statement:sonar"}
 # drawn only when a slide asks by name, never dealt (decks built before 1.26 keep it where they had it): the glass

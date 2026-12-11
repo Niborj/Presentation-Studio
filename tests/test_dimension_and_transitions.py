@@ -31,18 +31,31 @@ def gallery(request, tmp_path_factory):
     return out, res
 
 
+RING_GEOMETRY = ("donut", "blockArc")
+
+
 def test_no_shape_has_a_flat_fill(gallery):
-    """Every filled shape - panels, chips, pills, discs, rings, imported template art - is shaded."""
+    """Every filled shape - panels, chips, pills, discs, imported template art - is shaded. The Ring is the exception
+    (2.1): the Brand Hub keeps it flat Cato Green, and every ring-shaped diagram mark is flat with it."""
     out, res = gallery
     assert res["summary"]["fail"] == 0, res["fails"]
+    man = json.loads((out / "presentation-source" / "manifest.json").read_text())
+    rings = {(s["index"], e["name"]) for s in man["slides"] for e in s["elements"] if (e.get("meta") or {}).get("ring")}
     z = zipfile.ZipFile(out / "presentation.pptx")
     flat = []
     for n in z.namelist():
         if re.match(r"ppt/slides/slide\d+\.xml$", n):
+            idx = int(re.search(r"(\d+)\.xml$", n).group(1))
             for sp in etree.fromstring(z.read(n)).iter(f"{P}sp"):
                 sppr = sp.find(f"{P}spPr")
+                geo = sp.find(f".//{A}prstGeom")
+                name = sp.find(f".//{P}cNvPr").get("name")
+                if geo is not None and geo.get("prst") in RING_GEOMETRY or (idx, name) in rings:
+                    continue
+                if geo is not None and geo.get("prst") == "pie" and name.endswith("Half"):
+                    continue                                        # the half that fills a 'partly' ring mark, flat with it
                 if sppr is not None and sppr.find(f"{A}solidFill") is not None:
-                    flat.append((n, sp.find(f".//{P}cNvPr").get("name")))
+                    flat.append((n, name))
     assert not flat, flat[:10]
 
 
@@ -106,7 +119,8 @@ def test_robin_compositions_and_surfaces(pulse):
     gauge = next(s for s in m["slides"] if s["archetype"] == "big_number")
     assert any(e["name"] == "Gauge Arc" for e in gauge["elements"])
     assert any(e["name"] == "!!Progress" for s in m["slides"][1:-1] for e in s["elements"])
-    assert any(e["name"] == "Super Ring" for s in m["slides"] for e in s["elements"])
+    # 2.1: no tone-on-tone super rings; the Ring that remains is the Hub's own, flat and whole
+    assert not any(e["name"] in ("Super Ring", "Super Ring Echo", "!!Ambient Ring") for s in m["slides"] for e in s["elements"])
 
 
 def test_word_rise_is_a_masked_wipe_by_word():

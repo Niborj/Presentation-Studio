@@ -56,6 +56,9 @@ def test_builds_clean_and_shaded(deck):
         if re.match(r"ppt/slides/slide\d+\.xml$", n):
             for sp in etree.fromstring(z.read(n)).iter(f"{P}sp"):
                 sppr = sp.find(f"{P}spPr")
+                geo = sp.find(f".//{A}prstGeom")
+                if geo is not None and geo.get("prst") in ("donut", "blockArc"):
+                    continue                                    # rings and ring marks are flat (2.1, Brand Hub)
                 assert sppr is None or sppr.find(f"{A}solidFill") is None, sp.find(f".//{P}cNvPr").get("name")
 
 

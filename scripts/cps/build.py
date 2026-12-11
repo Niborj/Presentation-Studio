@@ -138,6 +138,8 @@ def compose(spec: dict, deal: dict | None = None) -> tuple[Deck, Ctx, list]:
     motion_level = meta.get("motion", preset["motion"])
     from .compose import i18n
     i18n.use(meta.get("language"))
+    from .core import set_strict_type
+    set_strict_type(bool(look and look.strict))      # the Cato Official look sets the Hub's three type styles only
     deck = Deck(theme, look=look, motion=motion_level)
     deck.icons = "official" if str(meta.get("icons", "")).lower() == "official" else "matched"
     ctx = Ctx(deck, motion=motion_level, trigger=meta.get("trigger", preset["trigger"]), mode=mode, theme=theme)
@@ -198,7 +200,8 @@ def compose(spec: dict, deal: dict | None = None) -> tuple[Deck, Ctx, list]:
         recs = recs if isinstance(recs, list) else [recs]
         for r in recs:
             has_ring = any(e.name == "!!Ring Hero" for e in r.canvas.elements)
-            if continuity and not has_ring and a not in ("template_slide",):
+            if continuity and not has_ring and a not in ("template_slide",) and r.canvas.ring_ok:
+                # (2.1: never on a green surface, where the Cato Green Ring would vanish)
                 # the corner belongs to the folio (Editorial, Brief) or the bezel (Graphite) in some looks: step left of it
                 lk = deck.look
                 ax, ay = (11.85, 0.74) if lk is not None and (lk.watermark or lk.bezel) else (12.5, 0.88)
@@ -283,9 +286,10 @@ def build(spec_path: Path, out: Path, render: bool = True, movie: bool = False, 
     # structural QA
     checks += vpackage.check_package(pptx)
     allowed = {f["name"] for f in tokens()["typography"]["families"].values()}
-    checks += vpackage.check_fonts(pptx, allowed)
+    checks += vpackage.check_fonts(pptx, allowed, strict=bool(deck.look and deck.look.strict))
     checks += vvisual.check_slides(manifest, ctx.mode, spec)      # the spec: density counts the writer's words only
     checks += vvisual.check_brand_colors(pptx)
+    checks += vvisual.check_ring(pptx, manifest, strict=bool(deck.look and deck.look.strict))
     checks += vcontent.check_content(spec, manifest)
     checks += vvoice.check_voice(spec, manifest)
     checks += vmotion.check_plan(manifest)          # motion proof without a movie: milliseconds, no disk
@@ -397,7 +401,7 @@ def main(argv=None):
     ap.add_argument("--reshuffle", action="store_true", help="deal this deck a new hand: other layouts, corner style, frame "
                     "mark and progress device than its last build (a rebuild otherwise keeps them)")
     ap.add_argument("--look", help="override meta.look: obsidian | aurora | momentum | signal | daylight | editorial | pulse | "
-                    "boardroom | horizon | contour | graphite | schematic | brief | relief | none")
+                    "boardroom | horizon | contour | graphite | schematic | brief | relief | official (Cato Official) | none")
     a = ap.parse_args(argv)
     try:
         res = build(a.spec, a.out, render=not a.no_render, movie=a.movie or a.keep_movie, readback=not a.no_readback,

@@ -219,11 +219,16 @@ def _poll_head_plan(P: dict, w: float = CW) -> dict | None:
     qw = w - (tot_w + 0.6 if tot else 0.0)
     q_pt, q_n = 20, 0
     if q:
-        for q_pt in (21, 20, 19, 18, 17, 16):
-            q_n = _n_lines(q, "body_semibold", q_pt, qw)
-            if q_n <= 2:
-                break
-        q_n = min(q_n, 2)
+        # one line when a point or two buys it (the band stays shallow and leaves the room to the answers)
+        one = next((pt for pt in (21, 20, 19) if _n_lines(q, "body_semibold", pt, qw) == 1), None)
+        if one:
+            q_pt, q_n = one, 1
+        else:
+            for q_pt in (21, 20, 19, 18, 17, 16):
+                q_n = _n_lines(q, "body_semibold", q_pt, qw)
+                if q_n <= 2:
+                    break
+            q_n = min(q_n, 2)
     qh = (0.3 + _lh(q_n, "body_semibold", q_pt, 1.12)) if q else 0.0
     th = (_lh(1, "headline", t_pt, 0.9) + 0.05 + 0.24) if tot else 0.0
     return {"q": q, "q_pt": q_pt, "q_n": q_n, "qw": qw, "tot": tot, "t_pt": t_pt, "tot_w": tot_w,

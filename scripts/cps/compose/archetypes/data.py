@@ -381,7 +381,7 @@ _NUMERIC = re.compile(r"^[-−+]?\$?[\d.,]+\s?(%|[KkMmBx]|days?)?(\s*/\s*[\d.,]+
 _EMPTY = {"", "n/a", "-", "—", "–", "0 / 0"}
 
 
-def _para_style(cell, pt: float, font: str, color: str, align: str) -> None:
+def _para_style(cell, pt: float, font: str, color: str, align: str, bold: bool = False) -> None:
     """One run per line at an exact size; the end mark carries the same size so PowerPoint
     does not grow the row to its 18 pt default."""
     A = "http://schemas.openxmlformats.org/drawingml/2006/main"
@@ -389,6 +389,7 @@ def _para_style(cell, pt: float, font: str, color: str, align: str) -> None:
         p.alignment = {"l": 1, "c": 2, "r": 3}[align]
         for run in p.runs:
             run.font.name = font
+            run.font.bold = bold or None
             run.font.size = Pt(pt)
             run.font.color.rgb = _rgb(color)
             run._r.get_or_add_rPr().set("lang", i18n.lang())
@@ -559,8 +560,8 @@ def dense_table(spec: dict, ctx: Ctx, rec=None):
             else:
                 color = s["text_secondary"]
             role = "body_semibold" if r == 0 else font(r - 1, k)
-            _para_style(cell, hpt if r == 0 else pt, "Inter SemiBold" if role == "body_semibold" else "Inter", color,
-                        align[k] if k < len(align) else "l")
+            _para_style(cell, hpt if r == 0 else pt, "Inter", color, align[k] if k < len(align) else "l",
+                        bold=role in ("body_semibold", "body_bold"))      # Inter Bold: the Hub's subhead weight
             if not empty:
                 back = c.bg_hex if fill is None else (fill if alpha is None else
                                                       mix(c.bg_hex if c.dark else "FFFFFF", fill, alpha / 100))
@@ -677,7 +678,7 @@ def table(spec: dict, ctx: Ctx):
             ink = c.ink(fill) if (r == 0 and is_hl) else (c.s["text_secondary"] if r == 0 else
                                                           (c.s["text"] if (k == 0 or is_hl) else c.s["text_secondary"]))
             # the end mark takes the run size too, or an empty cell grows its row to PowerPoint's 18pt default
-            _para_style(cell, body_pt if r else 13, "Inter SemiBold" if (r == 0 or k == 0) else "Inter", ink, "l")
+            _para_style(cell, body_pt if r else 13, "Inter", ink, "l", bold=r == 0 or k == 0)   # Inter Bold: the Hub's subhead weight
             back = c.bg_hex if fill is None else (fill if alpha is None else mix(c.bg_hex if c.dark else "FFFFFF", fill, alpha / 100))
             pairs.add((ink, back, body_pt if r else 13, r == 0 or k == 0))
             cell.vertical_anchor = 3  # middle

@@ -6,7 +6,7 @@ could tell which one was "the original".
 
 A form written since 1.26 is a **plug-in**: one function in `scripts/cps/compose/archetypes/forms_<topic>.py`,
 registered with `@form`. Nothing else changes: the chooser deals it wherever it fits, `variant: <name>` asks for it,
-`./cps docs` lists it, and `python -m cps.formcheck` builds it in all fourteen looks.
+`./cps docs` lists it, and `python -m cps.formcheck` builds it in all fifteen looks.
 
 Read `forms_data.py` first. It is the reference module: five table forms and two stat forms, each about 80 lines.
 
@@ -124,8 +124,14 @@ These are checked by QA where they can be, and by eye where they cannot (`refere
    need smaller text does not fit: say so in `fits`.
 5. **Fill the frame.** The composition is centred in the content area or spans it; no slide that ends halfway down.
 6. **One emphasis.** At most one lit `feature_panel` (or one glowing element) per slide.
-7. **Fourteen looks.** Dark, light, green, glass, outline, metal, drafted, relief: use `c.panel`, `c.s[...]` and
-   `c.dark`, and it will hold. Do not test `look.name`.
+7. **Fifteen looks.** Dark, light, green, glass, outline, metal, drafted, relief, and Cato Official's flat colour:
+   use `c.panel`, `c.s[...]` and `c.dark`, and it will hold. Do not test `look.name`; test `c.strict` only to drop
+   light or effects the Hub does not draw.
+7a. **Rings (2.1).** Draw every ring with `c.ring()`. `role="ring"` or `"backdrop"` is the brand Ring: it comes out
+   flat Cato Green in the official proportion whatever colour you pass, so set it only where `c.ring_ok` (never on a
+   green surface) and never crop its centre off the slide. A ring-shaped mark in a diagram is `role="diagram"`: its
+   own palette colour, flat, band at most 12% of its diameter. Nothing around the Ring: no echo, halo, bezel or glow.
+   QA `brand.ring` fails the rest.
 8. **Names.** Every element has a readable `name=` ("Card 2 Title"). Do not start names with `!!` (that is Morph's
    pairing prefix; the deck adds it).
 9. **The deck's DNA is honoured for free** when you use `c.panel` (corner style) and `headline_and_kicker` (frame
@@ -179,7 +185,7 @@ stays quiet. Use real Cato product names only as they are written in `references
 
 ```bash
 cd scripts
-CPS_SKIP_POWERPOINT=1 ../.venv/bin/python -m cps.formcheck quote            # every plug-in form of `quote`, all 14 looks
+CPS_SKIP_POWERPOINT=1 ../.venv/bin/python -m cps.formcheck quote            # every plug-in form of `quote`, all 15 looks
 ../.venv/bin/python -m cps.formcheck quote:card --looks signal,daylight,relief --render --out /tmp/quote-card
 ```
 

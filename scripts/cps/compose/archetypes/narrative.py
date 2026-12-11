@@ -276,13 +276,10 @@ def pillars(spec: dict, ctx: Ctx):
             if name:
                 mark = c.icon(name, x, top, mark_d, label=p["title"], el_name=f"Pillar {i + 1} Icon")
         if mark is None:
-            # concentric rings with this pillar's ring lit - one ring per pillar (Brand Hub)
+            # the Hub's multiple concentric rings - its own form for core pillars - in Cato Green, as the Hub draws
+            # them (2.1: no band lit in another colour)
             rings = c.ring(x + mark_d / 2 + 0.05, top + mark_d / 2 + 0.05, mark_d + 0.1, name=f"Pillar {i + 1} Ring",
-                           kind="concentric", color=c.s["panel_line"],
-                           role="diagram", overlap_ok=False)
-            lit = rings[min(i, len(rings) - 1)]
-            c._find(lit.id).find(".//{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr").set("val", c.s["accent"])
-            lit.fill = c.s["accent"]
+                           kind="concentric", role="diagram", overlap_ok=False)
             mark = rings[0]
             for extra in rings[1:]:
                 m.add(extra, "fade", "with", delay=i * 120 + 60, dur=500)
@@ -1094,20 +1091,13 @@ def _pillars_rows(spec, ctx, rec, c, m, items, kicker, head):
             if nm:
                 mark = c.icon(nm, L, y + (pitch - mark_d) / 2, mark_d, label=p["title"], el_name=f"Pillar {i + 1} Icon")
         if mark is None:
+            # the Hub's concentric rings for core pillars, in Cato Green with nothing riding on them (2.1: no band lit
+            # in another colour, no light circling it)
             rings = c.ring(L + mark_d / 2, y + pitch / 2, mark_d, name=f"Pillar {i + 1} Ring", kind="concentric",
-                           color=c.s["panel_line"], role="diagram", overlap_ok=False)
-            lit = rings[min(i, len(rings) - 1)]
-            c._find(lit.id).find(".//{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr").set("val", c.s["accent"])
-            lit.fill = c.s["accent"]
+                           role="diagram", overlap_ok=False)
             mark = rings[0]
             for extra in rings[1:]:
                 m.add(extra, "fade", "with", delay=i * 140 + 60, dur=500)
-            # a point of light circles the lit ring: the mark is alive, and the ring it rides (outer, middle, inner)
-            # tells the pillars apart
-            r = lit.w / 2 - tokens()["ring"]["concentric"]["thickness_ratio"] * mark_d / 2
-            living.packets(c, m, living.circle(L + mark_d / 2, y + pitch / 2, r, start_deg=-90 + 120 * i),
-                           name=f"Pillar {i + 1} Light", color=c.s["accent"] if c.dark else c.s["brand"], size=0.07,
-                           tail=3, speed=1.2, loop=True, delay=900 + 300 * i)
         t = c.text(L + mark_d + 0.4, y + 0.1, 3.4, pitch - 0.2, p["title"], name=f"Pillar {i + 1} Title", size=t_pt,
                    min_size=t_pt, font_role="headline", anchor="ctr", max_lines=2, line_spacing=1.0)
         tx = c.text(L + mark_d + 4.1, y + 0.12, R - (L + mark_d + 4.1), pitch - 0.24, p["text"], name=f"Pillar {i + 1} Text",

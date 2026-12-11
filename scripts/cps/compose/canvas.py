@@ -31,6 +31,22 @@ PT_PER_IN = 72.0
 SOLID_PRST = {"rect", "roundRect", "ellipse", "trapezoid", "homePlate", "chevron", "hexagon", "round2SameRect",
               "snip2SameRect", "flowChartAlternateProcess", "pie", "triangle", "rightArrow"}
 RING_PRST = {"donut", "blockArc"}
+# The Cato Ring (Brand Hub, catonetworks.com/company/brand/#ring) - see references/brand-system.md "The Ring".
+# Every donut a deck draws is one of two things. The Ring itself - the hero, a focal point, a frame, a backdrop, a diagram's
+# hub (role ring or backdrop, or named as the Ring) - is drawn exactly as the Hub shows it: official proportion, Cato Green
+# flat or the Hub's green gradient, opaque, no glow, shadow or light, never squashed. Anything else ring-shaped (a node's
+# outline, a status mark, a gauge track) is a diagram mark: flat, no glow, and thinner than the Ring so it never passes for it.
+RING_ROLES = {"ring", "backdrop"}
+RING_NAMES = ("!!Ring", "Ring Hero", "Ring Echo")
+RING_GREEN = "128461"
+HUB_GRADIENT = [("128461", 0, None), ("00392F", 100, None)]     # Hub "green gradient application", top left to bottom right
+RING_MARK_MAX = 0.12                # a diagram mark's band, as a share of its diameter (the Ring's is 21.94%)
+RING_MIN_CONTRAST = 2.4             # the Ring against its surface (Cato Green on Black is 4.6:1, on Dark Pine 3.2:1)
+
+
+def is_brand_ring(role: str, name: str) -> bool:
+    """True where a ring-shaped part is the Cato Ring rather than a diagram mark."""
+    return role in RING_ROLES or any(k in name for k in RING_NAMES)
 VIDEO_CT = {".mp4": "video/mp4", ".m4v": "video/mp4", ".mov": "video/quicktime", ".wmv": "video/x-ms-wmv",
             ".avi": "video/x-msvideo"}
 RT_MEDIA = "http://schemas.microsoft.com/office/2007/relationships/media"
@@ -205,8 +221,45 @@ class SlideCanvas:
               gradient: tuple | None = None, angle: float = 90, rot: float = 0, flip_h=False, container=None,
               overlap_ok=False, text_xml: str = "", anchor="ctr", shadow: bool = False, descr: str = "",
               fill_raw: str | None = None, line_raw: str | None = None, effects_raw: str | None = None,
-              flat: bool = False) -> Element:
+              flat: bool = False, band: bool = False) -> Element:
         sid = self._next_id()
+        look = self.look
+        strict = self.strict
+        ring = None
+        if prst == "donut":
+            if band or is_brand_ring(role, name):
+                # the Cato Ring: official proportion (a double or concentric band brings its own), 1:1, Cato Green flat
+                # or the Hub gradient, opaque, no outline and no effect of any kind
+                ring = "brand"
+                if not band:
+                    adj = {"adj": int(round(tokens()["ring"]["foundational"]["thickness_ratio"] * 100000))}
+                side = min(w, h)
+                x, y, w, h = x + (w - side) / 2, y + (h - side) / 2, side, side
+                fill, alpha = RING_GREEN, None
+                fill_raw = fx.linear(HUB_GRADIENT, 45) if gradient is not None else None
+                gradient, line, line_raw, effects_raw, shadow = None, None, "<a:ln><a:noFill/></a:ln>", "", False
+                flat = True
+            else:
+                # a diagram mark: the colour and weight its diagram asked for, flat, never glowing, thinner than the Ring
+                ring = "mark"
+                t = (adj or {}).get("adj", 25000) / 100000
+                if t > RING_MARK_MAX:
+                    adj = {**(adj or {}), "adj": int(RING_MARK_MAX * 100000)}
+                if fill:
+                    fill_raw, gradient = None, None
+                effects_raw, shadow, flat = "", False, True
+        elif prst == "blockArc":
+            # a ring segment (gauge, progress arc, cycle sector) is a chart mark: flat and without glow
+            if fill and fill_raw is None:
+                flat = True
+            effects_raw, shadow = "", False
+        if strict:
+            # the Cato Official look: every fill flat, no rim, no depth, no glow - the Hub's flat colour only
+            flat, shadow = True, False
+            if effects_raw is not None:
+                effects_raw = ""
+            if fill_raw is not None and "<a:gradFill" in fill_raw and fill and ring != "brand" and role != "backdrop":
+                fill_raw = None
         if fill and fill_raw is None and gradient is None and not flat and (role != "backdrop" or prst in RING_PRST):
             # nothing ships flat: shapes take light and depth from their own palette colour
             if prst in RING_PRST:
@@ -237,8 +290,11 @@ class SlideCanvas:
         resolved = None
         if fill:
             resolved = fill if (alpha is None or alpha >= 100) else mix(self.bg_hex, fill, alpha / 100)
+        meta = {"prst": prst}
+        if ring:
+            meta.update(ring=ring, ring_t=(adj or {}).get("adj", 25000) / 100000)
         return self.record(Element(sid, name, role, x, y, w, h, fill=resolved, container=container, overlap_ok=overlap_ok,
-                                   meta={"prst": prst}))
+                                   meta=meta))
 
     def custom_shape(self, x, y, w, h, path_xml: str, *, name: str, role: str = "diagram", fill_raw: str = "",
                      line_raw: str = "<a:ln><a:noFill/></a:ln>", effects_raw: str = "", overlap_ok: bool = True,
@@ -318,6 +374,21 @@ class SlideCanvas:
                                    meta={"outline": True, "decor": "type"}))
 
     @property
+    def strict(self) -> bool:
+        """True in the Cato Official look: the Brand Hub exactly - flat colour, no light, glass, glow or depth."""
+        return bool(self.look is not None and self.look.strict)
+
+    @property
+    def ring_ok(self) -> bool:
+        """Whether the Cato Ring can stand on this slide's surface. The Ring is always Cato Green (Brand Hub), so on a
+        green surface - Cato Green, Moss, Grass or the green gradient - it would all but vanish: there the slide goes
+        without it (validate/visual brand.ring holds the same line, 2.4:1 against the surface)."""
+        from ..core import contrast
+        b = self.s["background"]
+        bg = b["solid"] if "solid" in b else mix(b["gradient"][0], b["gradient"][1], 0.5)
+        return contrast(RING_GREEN, bg) >= RING_MIN_CONTRAST
+
+    @property
     def relief(self) -> bool:
         """True where the look moulds parts out of the surface: the Relief look, on a solid surface it can shade."""
         look = self.look
@@ -391,49 +462,52 @@ class SlideCanvas:
     def ring(self, cx, cy, d, *, name: str, kind: str = "foundational", color: str | None = None, alpha: int | None = None,
              role: str = "ring", overlap_ok: bool = True, thickness: float | None = None,
              gradient: tuple | None = None, effects_raw: str | None = None) -> list[Element]:
-        """Flat Cato Ring (Brand Hub). Native donut(s) so it stays editable and morphable.
-        Names prefixed '!!' make PowerPoint Morph pair the ring across slides."""
-        color = color or self.s["ring"]
+        """The Cato Ring (Brand Hub #ring), native donut(s) so it stays editable and morphable. Names prefixed '!!' make
+        PowerPoint Morph pair the ring across slides.
+
+        With role ring or backdrop (or a name that says it is the Ring) this is the brand device and the Hub decides
+        everything: one of the four forms in its official proportion (`thickness` is ignored), Cato Green flat - or the
+        Hub's green gradient where the look's hero Ring takes it - opaque and without effects (`color`, `alpha` and
+        `effects_raw` are ignored). With any other role it is a diagram mark (a node, a status mark, a track): its own
+        colour and weight, flat, without glow, and no thicker than 12% of its diameter (shape() holds both rules)."""
         rt = tokens()["ring"]
-        out = []
+        brand = is_brand_ring(role, name) or kind in ("double", "concentric")
+        look = self.look
+        hub_grad = None
+        if brand and role == "ring" and look is not None and not look.strict and \
+                (gradient is not None or look.hero_ring in ("gradient", "gradient_glow")):
+            hub_grad = HUB_GRADIENT
         if kind == "disc":
-            out.append(self.shape("ellipse", cx - d / 2, cy - d / 2, d, d, name=name, role=role, fill=color, alpha=alpha,
-                                  overlap_ok=overlap_ok, gradient=gradient))
-            return out
+            if brand:                          # the solid disc, the boldest form of the Ring
+                el = self.shape("ellipse", cx - d / 2, cy - d / 2, d, d, name=name, role=role, fill=RING_GREEN,
+                                fill_raw=fx.linear(HUB_GRADIENT, 45) if hub_grad else None, flat=True,
+                                line_raw="<a:ln><a:noFill/></a:ln>", effects_raw="", overlap_ok=overlap_ok)
+                el.meta.update(ring="brand", ring_kind="disc")
+            else:                              # a disc node in a diagram
+                el = self.shape("ellipse", cx - d / 2, cy - d / 2, d, d, name=name, role=role, fill=color or self.s["ring"],
+                                alpha=alpha, overlap_ok=overlap_ok, gradient=gradient)
+            return [el]
         if kind in ("foundational", "outline"):
-            t = thickness if thickness is not None else rt["foundational"]["thickness_ratio"]
-            fill_raw = eff = None
-            look = self.look
-            if look and gradient is None and alpha is None and color == self.s["ring"]:
-                if role == "ring" and look.hero_ring in ("gradient", "gradient_glow"):
-                    # Brand Hub "green gradient application" of the Ring, lit from the top-left
-                    stops = [("00FFCC", 0, None), ("128461", 55, None), ("006F53", 100, None)] if self.dark else \
-                            [("128461", 0, None), ("006F53", 100, None)]
-                    fill_raw = fx.linear(stops, 45)
-                    if self.relief:
-                        eff = fx.relief(d, d, self.dark)[0]                   # a lit part lifted off the surface
-                    elif look.hero_ring == "gradient_glow" and self.dark:
-                        eff = fx.effects(fx.glow("00FFCC", max(6, min(22, d * 3.2)), 26))
-                    elif not self.dark and d >= 1.0:
-                        eff = fx.effects(fx.shadow("xl" if d >= 4 else "lg", "002C28"))  # a lifted ring on white
-                elif role == "diagram" and look.node_glow and self.dark:
-                    eff = fx.effects(fx.glow(self.s["accent"], 6, 22))
-            out.append(self.shape("donut", cx - d / 2, cy - d / 2, d, d, name=name, role=role, fill=color, alpha=alpha,
-                                  adj={"adj": int(t * 100000)}, overlap_ok=overlap_ok, gradient=gradient,
-                                  fill_raw=fill_raw, effects_raw=effects_raw if effects_raw is not None else eff))
-            return out
+            t = rt["foundational"]["thickness_ratio"] if brand or thickness is None else thickness
+            el = self.shape("donut", cx - d / 2, cy - d / 2, d, d, name=name, role=role, fill=color or self.s["ring"],
+                            alpha=alpha, adj={"adj": int(t * 100000)}, overlap_ok=overlap_ok, gradient=hub_grad,
+                            effects_raw=effects_raw)
+            if brand:
+                el.meta["ring_kind"] = "foundational"
+            return [el]
         spec = rt["double" if kind == "double" else "concentric"]
         n = 2 if kind == "double" else spec["count"]
         t, g = spec["thickness_ratio"], spec["gap_ratio"]
+        out = []
         dd = d
         for i in range(n):
             th = t * d / dd  # keep absolute thickness constant as rings shrink
             out.append(self.shape("donut", cx - dd / 2, cy - dd / 2, dd, dd, name=f"{name} {i + 1}" if n > 1 else name,
-                                  role=role, fill=color, alpha=alpha, adj={"adj": int(th * 100000)}, overlap_ok=overlap_ok,
-                                  container=out[0].id if out else None))
+                                  role=role, fill=RING_GREEN, adj={"adj": int(th * 100000)}, overlap_ok=overlap_ok,
+                                  container=out[0].id if out else None, band=True, gradient=hub_grad))
+            out[-1].meta["ring_kind"] = kind
             dd -= 2 * (t + g) * d
         return out
-
 
     def arc(self, cx, cy, d, start_deg: float, end_deg: float, *, name: str, color: str, thickness: float = 0.12,
             alpha: int | None = None, role: str = "diagram", effects_raw: str | None = None) -> Element:
@@ -508,7 +582,7 @@ class SlideCanvas:
             sa = f'<a:spcAft><a:spcPts val="{int(space_after_pt * 100)}"/></a:spcAft>' if space_after_pt and i < len(paras) - 1 else ""
             if bullet:
                 bu = (f'<a:buClr><a:srgbClr val="{accent or self.s["accent"]}"/></a:buClr><a:buSzPct val="100000"/>'
-                      f'<a:buFont typeface="Arial"/><a:buChar char="{bullet}"/>')
+                      f'<a:buFont typeface="Inter"/><a:buChar char="{bullet}"/>')
                 ppr = f'<a:pPr marL="{emu(0.28)}" indent="{-emu(0.28)}" algn="{align}">{ln}{sa}{bu}</a:pPr>'
             else:
                 ppr = f'<a:pPr marL="0" indent="0" algn="{align}">{ln}{sa}<a:buNone/></a:pPr>'

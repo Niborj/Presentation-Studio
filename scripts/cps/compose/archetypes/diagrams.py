@@ -735,9 +735,10 @@ def venn(spec: dict, ctx: Ctx):
         lab.overlap_ok = True
         m.add(r, "zoom_fade", m.step if i else "after", dur=600, scale_from=0.8, level="subtle")
         m.add(lab, "fade", "with", delay=200, dur=450, level="subtle")
-    core = c.ring(cx, cy + (0.0 if len(sets) == 2 else off * 0.08), 0.95, name="!!Ring Hero", kind="disc", color=c.s["accent"], role="ring")[0]
+    # the Ring's solid disc at the centre of the sets: Cato Green (Brand Hub), so the word on it is white (4.6:1)
+    core = c.ring(cx, cy + (0.0 if len(sets) == 2 else off * 0.08), 0.95, name="!!Ring Hero", kind="disc", role="ring")[0]
     ct = c.text(cx - 0.42, cy - 0.22 + (0.0 if len(sets) == 2 else off * 0.08), 0.84, 0.44, spec.get("center", "Cato"), name="Venn Centre",
-                size=13, font_role="body_bold", color=c.ink(), align="ctr", anchor="ctr", max_lines=2, container=core.id, fit=True,
+                size=13, font_role="body_bold", color="FFFFFF", align="ctr", anchor="ctr", max_lines=2, container=core.id, fit=True,
                 min_size=10.5, line_spacing=1.0)
     ct.overlap_ok = True
     m.add(core, "zoom_fade", "after", dur=700, scale_from=0.3, level="subtle")

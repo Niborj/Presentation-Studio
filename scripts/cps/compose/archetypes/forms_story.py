@@ -429,8 +429,10 @@ def agenda_arc(spec: dict, ctx: Ctx):
     labels, spots, pitch, pt, iw = p["labels"], p["spots"], p["pitch"], p["pt"], p["iw"]
     n, lit = len(labels), _lit(c)
     active = _active(spec, n)
-    big = c.ring(ARC_X, ARC_Y, 2 * ARC_R, name="Agenda Ring", color=c.s["ring_backdrop"], alpha=c.s["ring_backdrop_alpha"],
-                 role="decor")[0]
+    # 2.1: the arc the stops sit on is a hairline track, no longer a faint tone-on-tone Ring (Brand Hub: the Ring is
+    # Cato Green and whole, never a ghost of itself)
+    big = c.ring(ARC_X, ARC_Y, 2 * ARC_R, name="Agenda Ring", color=c.s["ring_backdrop"], alpha=min(60, 2 * c.s["ring_backdrop_alpha"]),
+                 thickness=0.006, role="decor")[0]
     c.behind_content(big)
     hb = p["head_h"] + (0.2 + p["lead_h"] if p["lead_h"] else 0)
     hy = ARC_Y - hb / 2 - 0.04
@@ -747,7 +749,9 @@ def quote_pull(spec: dict, ctx: Ctx):
     span = max(qh, col_h) * 0.82
     rule = _hairline(c, COL_X - 0.48, PULL_MID - span / 2, 0, name="Quote Divider", vertical=True, length=span)
     # the lit colour of the surface: the deep brand green would sink into a dark or green hero's glow
-    ring = c.ring(COL_X + rd / 2, cy0 + rd / 2, rd, name="Quote Ring", color=lit, role="ring")[0]
+    # 2.1: the Cato Ring where it can be seen; on a green hero it is the speaker's mark instead (thin, lit, not the Ring)
+    ring = c.ring(COL_X + rd / 2, cy0 + rd / 2, rd, name="Quote Ring", color=lit, role="ring" if c.ring_ok else "diagram",
+                  thickness=0.1)[0]
     y = cy0 + rd + 0.34
     name = c.text(COL_X, y, cw, nf.height_pt / 72 + 0.06, spec["name"], name="Quote Name", size=nf.pt, min_size=18,
                   font_role="headline", line_spacing=1.0, max_lines=2)

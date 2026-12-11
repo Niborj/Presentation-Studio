@@ -5,9 +5,9 @@ each comes from, and how conflicts between sources were resolved.
 
 ## Sources and precedence
 
-1. **Cato Brand Hub** (authoritative) - catonetworks.com/blog/agent-page/cato-brand-hub,
-   retrieved 2026-10-20. Logos, the Ring, colour, type, iconography, photography,
-   writing style, product naming, design principles.
+1. **Cato Brand Hub** (authoritative) - catonetworks.com/company/brand/ (first read as the blog agent page
+   2026-10-20; the Ring and Type sections re-read 2026-12-11 for 2.1). Logos, the Ring, colour, type, iconography,
+   photography, writing style, product naming, design principles.
 2. **Official 2026 PowerPoint template** (`templates/official/Cato Presentation Template 2026.potx`) -
    layout geometry, footer conventions, light/dark modes, icon library, approved
    component artwork (marketechture, platform diagram, world map).
@@ -54,14 +54,24 @@ the meaning.
 | Statement | Archivo Medium | 60 (68 keynote), min 40 |
 | Slide headline | Archivo Medium | 34, min 26, max 2 lines, sentence case, no full stop |
 | Big numbers | Archivo Medium (Light for section numbers) | 66-160 |
-| Subhead / labels | Inter SemiBold / Inter Bold | 15-24 |
+| Subhead / labels | Inter Bold (Inter Medium for list titles) | 15-24 |
 | Body | Inter | 16 (min 12) |
-| Kicker | Inter SemiBold, caps, +1.6pt tracking | 11-12 |
+| Kicker | Inter Bold, caps, +1.6pt tracking | 11-12 |
 | Source line | Inter | 9 |
 
-Hub rule: "Archivo Medium for the primary message, Inter Bold for supporting hierarchy,
-Inter Regular for readable body copy". Fonts ship in `assets/fonts` (SIL OFL) and must
-be installed on presenting machines (see `powerpoint-compatibility.md`).
+The Hub (#type) names two families and four weights each: **Archivo** Light, Regular, Medium, Bold for headlines and
+**Inter** Light, Regular, Medium, Bold for body copy, and sets the hierarchy in use: "Archivo Medium for the primary
+message, Inter Bold for supporting hierarchy, and Inter Regular for readable body copy". No SemiBold and no italic is
+listed, so 2.1 removed both: the old `headline_semibold` role is Archivo Medium and `body_semibold` is Inter Bold, bullets
+are set in Inter (not Arial), and imported decks have Poppins, Calibri, Arial and the SemiBold faces mapped to the Hub
+faces (`media.FONT_MAP`). Every role in tokens.json resolves to a Hub face, and QA `fonts.brand` fails a deck that
+names any other face anywhere - slides, layouts, masters, charts, bullets - or sets a run in italic.
+
+The Cato Official look goes one step further and uses only the three styles of the Hub's hierarchy: every headline
+role is Archivo Medium, every emphasis role Inter Bold, every body role Inter Regular (`core.STRICT_ROLES`).
+
+Fonts ship in `assets/fonts` (SIL OFL) and must be installed on presenting machines (see
+`powerpoint-compatibility.md`).
 
 Text fitting uses the real font files with PowerPoint-calibrated metrics
 (line pitch 1.2 x size x spacing; per-face width factors) - so layout decisions match
@@ -69,20 +79,38 @@ what PowerPoint renders. Calibration data: `tests/fixtures/textfit_calibration.j
 
 ## The Ring
 
-Flat 2D only. The dimensional 3D ring used throughout the 2026 template is **retired**
-by the Brand Hub; none of it is used. Rings are native `donut` shapes (editable,
-recolourable, morphable) with official proportions:
+The Hub (#ring) calls the Ring the brand's foundational element: a family of four forms - the solid disc, the
+foundational open ring, the double ring (inner = the customer's network, outer = Cato's protection) and multiple
+concentric rings (core pillars) - "most recognizable in Cato Green" and "used consistently in this color", with a green
+gradient application. It frames imagery ("frame and silhouette"), may be cropped to reveal and build depth as long as its
+silhouette stays clearly recognisable, and the dimensional 3D treatments (front-lit, angled, tilted) are being retired:
+"the Ring should feel simple, confident, and unmistakably Cato."
 
-- Foundational ring: thickness = 21.9% of diameter (from `Cato-Ring-2026.svg`).
-- Double ring: two rings, thickness 6.85%, gap 7.26% (inner = customer network, outer = protection).
-- Concentric rings: three rings, thickness 4.05%, gap 4.45% - one per pillar (Visibility, Context, Control).
-- Solid disc: ellipse.
-- Image framed in the ring: picture cropped to donut geometry ("frame and silhouette").
-- Ring segments (`blockArc`) build cycles, gauges and progress arcs.
+Marketing found the studio had drifted from this, so 2.1 makes it a rule of the canvas rather than of each layout.
+Every ring shape is one of two things (`compose/canvas.py`, `is_brand_ring`):
 
-Use with restraint: a focal point, a frame or a backdrop; one hero ring composition per
-slide; never distorted. `!!Ring Hero` is the persistent object that Morph carries between
-slides (see `animation-rules.md`).
+**The Cato Ring** - any ring with role `ring` or `backdrop`, a name that says it is the Ring (`!!Ring Hero`, `Ring
+Echo`), or a double or concentric form. The Hub decides everything about it, whatever the layout asked for:
+
+- One of the four forms in its official proportion: foundational band 21.94% of the diameter (`Cato-Ring-2026.svg`;
+  the Hub's own images measure 21%); double 6.85% bands with a 7.26% gap; concentric 4.05% bands with 4.45% gaps
+  (the Hub's images measure the same); the disc. Always 1:1.
+- Cato Green `128461`, flat - or the Hub's green gradient `128461` to `00392F` where a look's hero Ring takes the
+  gradient application - or a photograph framed in it. Opaque. No outline, glow, shadow, soft edge, bevel, rim light
+  or perspective, and never laid in an isometric plane.
+- Whole: nothing is drawn around or over it (no echo rings, halos, tracks, bezels, terraces or construction lines),
+  nothing hides part of it, and when it is cropped by the frame its centre stays on the slide.
+- Only on a surface it stands out from: Black, Dark Pine, the neutral gradient or White (2.4:1 or more). On Cato Green,
+  Moss, Grass or the green gradient it would vanish, so green slides go without it (`canvas.ring_ok`).
+
+**A diagram mark** - every other ring (a progress track, a status dot, a gauge, a node). It keeps its diagram's colour
+but is flat, has no effects and is never wider than 12% of its diameter, so it cannot be mistaken for the Ring.
+Ring segments (`blockArc`: gauges, cycles, progress arcs) are marks too.
+
+No generated plate draws the Ring any more: the out-of-focus rings (`bokeh-*`), the ring tunnel and the stacked contour
+rings were removed, and the ambient and tone-on-tone super-graphic rings are gone from every look. QA `brand.ring`
+checks every ring on every slide against these rules and fails the deck on any miss. `!!Ring Hero` is still the
+persistent object that Morph carries between slides (see `animation-rules.md`).
 
 ## Logo
 
@@ -138,9 +166,11 @@ Validate product names with Product Marketing before customer-facing use.
 | 7 | Template icon SVGs use Office theme classes | - | Classes stripped so icons keep Hub colours on every master (they rendered invisible on Black otherwise). |
 | 8 | Template sensitivity label (MSIP) in document properties | - | Preserved - every generated deck inherits Cato's classification label. |
 | 9 | - | Two colours are both named "Moss" (green 006F53, secondary 7BCF91) | Secondary one is token `moss_light` to keep names unique; hex values unchanged. |
-| 10 | Raster glow pictures and 3D-lit rings baked into layouts | Imagery "inspired by movement, connectivity, light, data and technology", flat Ring as focal point, frame or backdrop | Template glow art stays retired. Looks add light as native, editable effects in Hub greens only (radial blooms, vignettes, glass, a glow on one emphasised object) plus generated plates of *flat* rings rendered out of focus - depth of field, never extrusion or bevel. `references/looks.md` |
-| 11 | Title, divider and closing on green | Hub previews use Black and the green gradient as solid backgrounds | Default looks keep green heroes; Aurora, Momentum, Signal and Editorial set heroes on Black and Daylight on white - all Hub-sanctioned solid surfaces. A spec `surface:` overrides. |
+| 10 | Raster glow pictures and 3D-lit rings baked into layouts | Imagery "inspired by movement, connectivity, light, data and technology", flat Ring as focal point, frame or backdrop | Template glow art stays retired. Looks add light as native, editable effects in Hub greens only (radial blooms, vignettes, glass, a glow on one emphasised object). 2.1: the plates of out-of-focus rings were removed - light never touches the Ring itself. `references/looks.md` |
+| 11 | Title, divider and closing on green | Hub previews use Black and the green gradient as solid backgrounds; the Ring is Cato Green | 2.1: a Cato Green Ring cannot stand on green, so every title and closing that carries the Ring is on Black (or white, or Dark Pine and the neutral gradient in the looks built on them); section dividers stay on the green gradient and go without the Ring. A spec `surface:` overrides. |
 | 12 | - | Small text contrast on tinted white | On light surfaces accent labels under 18.5pt use Moss `006F53` (AA over the daylight plate); `light.text_muted` is `646464`. |
 | 13 | Flat fills throughout (panels, pills, chips) | "Light" in the imagery direction; gradients are Hub-sanctioned | Every fill is a shaded tint of its own palette colour with a rim and soft depth (lumMod/lumOff, so the palette is unchanged); no bevels or 3D. |
-| 14 | Dark slides on deep green only | Solid backgrounds include Dark Pine; the neutral gradient 474747 to 000000 is a Hub gradient | Surfaces `pine` and `charcoal` added (as Robin-Video uses them); muted text on charcoal is Light Grey for contrast. |
-| 15 | - | The Ring is a focal point, frame or backdrop and is never distorted; solid backgrounds Black, Dark Pine and the neutral gradient | The 1.5 looks stay inside this. Horizon crops the flat Ring with a horizon (it is hidden by the ground, never bent). Contour's lines are perfect circles whose centres move, so nothing reads as a squashed Ring. Graphite runs on the neutral gradient with green kept for the accent, and its bezel and rim light are light and ticks, not 3D. Schematic draws construction lines around the official Ring, which stays the shaded flat Ring. Brief and Schematic set heroes on white (Daylight's precedent, conflict 11). |
+| 14 | Dark slides on deep green only | Dark Pine `002C28` is a Hub green; the Hub's solid backgrounds are Cato Green, Moss, Grass and Black; the neutral gradient 474747 to 000000 is a Hub gradient | Surfaces `pine` and `charcoal` added (as Robin-Video uses them); muted text on charcoal is Light Grey for contrast. The 2026-12-11 re-read found Dark Pine listed as a colour but not as a solid background: the expressive looks keep it, Cato Official does not use it. |
+| 15 | - | The Ring is a focal point, frame or backdrop, never distorted; 3D treatments retired | 2.1 removed what the 1.5 looks had added around the Ring: Horizon's ground no longer hides half of it (it has risen whole above the horizon), Contour's lines are irregular terrain contours instead of circles around it, Graphite's rim light and bezel and Schematic's construction drawing no longer surround it, Relief's terraces are gone. Brief and Schematic set heroes on white (Daylight's precedent, conflict 11). |
+| 16 | Studio looks interpret the brand (light, glass, glow, depth, plates) | "Simple, confident, and unmistakably Cato" | The fourteen expressive looks stay for decks that want them, inside the Ring and type rules above. The **Cato Official** look (`--look official`) follows the Hub with nothing added: Black, White and the green gradient, the flat Cato Ring, the three type styles, flat palette colour, plain layouts and fades. QA `brand.flat` proves every shape is flat Hub colour. |
+| 17 | Template theme bullets in Arial; "SemiBold" weights in the studio's type roles | Archivo and Inter, Light/Regular/Medium/Bold | 2.1: Inter bullets, SemiBold roles moved to Medium (Archivo) and Bold (Inter), QA `fonts.brand` fails anything else. |

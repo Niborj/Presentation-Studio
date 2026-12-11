@@ -202,7 +202,7 @@ each of its 77 new slide types two or three of its own: 372 layouts in all. The 
 own descriptions, and `./cps docs` puts the same words under each slide type in `references/archetypes.md`, which
 describes every layout.
 
-Every layout passes the same QA as the original in all fourteen looks (`tests/test_variety.py`,
+Every layout passes the same QA as the original in all fifteen looks (`tests/test_variety.py`,
 `tests/test_infographics.py`, `tests/test_forms.py`).
 
 ## 4. Deck DNA: the small choices that make a deck one piece

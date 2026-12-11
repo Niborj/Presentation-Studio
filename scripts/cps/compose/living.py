@@ -373,6 +373,8 @@ def packets(c, m, path: Path, *, name: str, color: str | None = None, count: int
     are only drawn - animate_packet sends them later."""
     color = color or c.s["accent"]
     loop = path.closed if loop is None else loop
+    if getattr(c, "strict", False):
+        return []                                     # Cato Official: no points of light (2.1)
     if calm(c):
         if loop:
             return []                                 # no comets circling in a calm look
@@ -444,6 +446,13 @@ def halo(c, m, el: Element, *, color: str | None = None, prst: str = "ellipse", 
     """A ring of light just outside a node, behind it, that breathes for as long as the slide is up."""
     color = color or c.s["accent"]
     s = strength(c)
+    if getattr(c, "strict", False):
+        # Cato Official draws no light: the halo stays as an empty, invisible shape so callers keep their element
+        h = c.shape(prst, el.x - pad, el.y - pad, el.w + 2 * pad, el.h + 2 * pad, name=f"{el.name} Halo", role="decor",
+                    overlap_ok=True, adj=adj, fill_raw="<a:noFill/>", line_raw="<a:ln><a:noFill/></a:ln>", effects_raw="")
+        h.container = el.container
+        c.place_before(h, el)
+        return h
     h = c.shape(prst, el.x - pad, el.y - pad, el.w + 2 * pad, el.h + 2 * pad, name=f"{el.name} Halo", role="decor",
                 overlap_ok=True, adj=adj, fill_raw="<a:noFill/>",
                 line_raw=f'<a:ln w="{int(width * 12700)}"><a:solidFill>{fx.tint(color, 60, 40, 70 if c.dark else 55)}</a:solidFill></a:ln>',

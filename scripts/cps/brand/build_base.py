@@ -199,7 +199,7 @@ def _ph_lst_style(spec_ph, surf: dict) -> str:
     if spec_ph[2] == "Section Number":
         return _lvl1(66, surf["accent"], font="+mj-lt")
     if spec_ph[2] == "Presenter":
-        return _lvl1(13, surf["text"], font="Inter SemiBold")
+        return _lvl1(13, surf["text"], font="Inter", bold=True)   # Hub subhead weight
     if spec_ph[2] == "Presenter Role":
         return _lvl1(12, surf["text_secondary"])
     if spec_ph[2] in ("Section Lead", "Contact"):
@@ -254,7 +254,7 @@ def master_xml(dark: bool, layout_rids: list[str], logo_rids: dict) -> str:
                    f'<a:latin typeface="+mj-lt"/><a:ea typeface="+mj-ea"/><a:cs typeface="+mj-cs"/></a:defRPr></a:lvl1pPr></p:titleStyle>')
 
     def lvl(n, sz, bullet, marl, indent, color="tx1"):
-        bu = (f'<a:buClr><a:srgbClr val="{s["accent"]}"/></a:buClr><a:buFont typeface="Arial"/><a:buChar char="{bullet}"/>'
+        bu = (f'<a:buClr><a:srgbClr val="{s["accent"]}"/></a:buClr><a:buFont typeface="Inter"/><a:buChar char="{bullet}"/>'
               if bullet else '<a:buNone/>')
         return (f'<a:lvl{n}pPr marL="{marl}" indent="{indent}" algn="l" defTabSz="914400" rtl="0" eaLnBrk="1" latinLnBrk="0" hangingPunct="1">'
                 f'<a:lnSpc><a:spcPct val="115000"/></a:lnSpc><a:spcBef><a:spcPts val="600"/></a:spcBef>{bu}'

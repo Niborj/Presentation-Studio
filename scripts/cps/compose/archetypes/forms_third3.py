@@ -1165,7 +1165,9 @@ def _sb_plan(spec: dict):
                              textfit.measure(f["feature"], "headline", npt, nw_full * 72, 0.95).lines) if nl == 2 else \
                     _one_line(f["feature"], "headline", npt)
                 d = min(band - 0.5, 1.25)
-                ring = d >= 0.6 and name_w + 0.6 + d + 0.2 <= nw_full
+                # 2.1: no ring emblem on the lit banner - the Brand Hub's Ring is Cato Green and would vanish on it, and a
+                # mint ring with a halo reads as an off-brand Ring
+                ring = False
                 spare = room - H
                 return {"f": f, "npt": npt, "nl": nl, "nh": nh, "band": band + min(0.3, spare * 0.3), "tag_h": tag_h,
                         "wp": wp, "sp": sp, "wh": wh, "yh": yh, "shs": shs, "colw": colw, "cols": cols, "strip": strip,
@@ -1202,13 +1204,6 @@ def spotlight_banner(spec: dict, ctx: Ctx):
     name = c.text(L + SB_PAD, wy + p["tag_h"], CW - 2 * SB_PAD, p["nh"] + 0.1, f["feature"], name="Feature Name",
                   size=p["npt"], min_size=p["npt"], font_role="headline", line_spacing=0.95, color=ink, accent=ink,
                   max_lines=p["nl"], balance=False, **on)
-    ring = None
-    if p["ring"]:
-        d = p["d"]
-        ring_c = c.s["accent"] if c.dark else ink
-        ring = c.ring(R - SB_PAD - d / 2, y0 + band / 2, d, name="Banner Ring", color=ring_c, thickness=0.16,
-                      role="diagram", effects_raw=fx.effects(fx.glow(ring_c, 10, 40 if c.dark else 30)))[0]
-        ring.container = panel.id
     # ---- what and why, two columns under the band
     cy0 = y0 + band + SB_GAP
     colw = p["colw"]
@@ -1250,9 +1245,6 @@ def spotlight_banner(spec: dict, ctx: Ctx):
     m.add(panel, "wipe", "after", direction="left", dur=700, level="subtle")
     m.add(tag, "fade", "with", delay=350, dur=400)
     m.add(name, "float_up", "with", delay=300, dur=650, offset=0.03, level="subtle")
-    if ring is not None:
-        m.add(ring, "zoom_fade", "with", delay=600, dur=600, scale_from=0.4, level="subtle")
-        living.halo(c, m, ring, color=c.s["accent"] if c.dark else ink, pad=0.09, delay=1100)
     for k, (lab, body) in enumerate(cols):
         m.add(lab, "fade", "after" if k == 0 else "with", delay=k * 260, dur=340)
         m.add(body, "fade", "with", delay=80 + k * 260, dur=450, level="subtle")

@@ -81,9 +81,10 @@ training and keynotes); the first group still auto-plays so the slide never open
    on a motion path (cinematic).
 6. **Data builds** - native charts build by category (columns/bars) or series (lines);
    doughnuts and ring gauges wheel to their values.
-7. **Morph flow** (Momentum) - every plain transition becomes Morph; `!!Ambient Ring` and
-   `!!Ambient Bloom` change position slide to slide (`looks.RING_PATH`, `BLOOM_PATH`) so
-   light glides through the whole deck (reference: Malika 460/474, Multipurpose 18/18).
+7. **Morph flow** (Momentum) - every plain transition becomes Morph; `!!Ambient Bloom` changes
+   position slide to slide (`looks.BLOOM_PATH`) so light glides through the whole deck (reference:
+   Malika 460/474, Multipurpose 18/18). 2.1 retired the `!!Ambient Ring` that travelled with it: the
+   Brand Hub keeps the Ring whole and Cato Green, never a thin ghost of itself.
 8. **Camera push-in** (`zoom_focus`) - Morph scales the focus tile to fill the frame while
    the other `!!Focus Tile` objects rush out of shot.
 9. **Orbit** (`orbit`) - the track wheels round, nodes pop in around it, then a satellite

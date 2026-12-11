@@ -43,7 +43,7 @@ class Look:
     neon: float = 1.0                   # light in diagrams (compose/living.py): glow of lit links, halos, packets
     ambient: float = 1.0                # diagram life: 1 = full; below 1 calm (slow sparse light, still halos, no radar/orbits/beams)
     bloom: float = 0.0                  # content-slide bloom intensity (0 = none)
-    ambient_ring: float = 0.0           # alpha of the persistent outline ring (0 = none)
+    ambient_ring: float = 0.0           # retired in 2.1: a faint second Ring orbiting the hero Ring is not on the Hub
     vignette: float = 0.0
     watermark: bool = False             # giant faint slide number (editorial)
     content_plate: tuple | None = None  # (plate, alpha) behind content slides
@@ -57,7 +57,7 @@ class Look:
     hero_surface: dict = field(default_factory=dict)  # archetype -> surface for hero moments (else template default)
     type_scale: float = 1.0             # hero headline scale
     cards: bool = True                  # columns (pillars) sit on material cards
-    super_ring: bool = False            # Robin-Video ring super-graphics: giant tone-on-tone bands bleeding off the frame
+    super_ring: bool = False            # retired in 2.1: tone-on-tone Rings cut by the frame lose the Ring's silhouette
     rhythm: tuple = ()                  # content surfaces cycled by chapter, e.g. ("pine", "charcoal")
     rhythm_light: tuple = ()            # the same on a light deck (meta.theme: light), when the look has a light form
     rise: bool = False                  # statements and hero headlines rise word by word from a mask
@@ -67,40 +67,40 @@ class Look:
     tab: bool = False                   # a short accent tab above every headline, as in a printed report (Brief)
     variants: dict = field(default_factory=dict)      # archetype -> the look's own composition, used the first time
     dna: dict = field(default_factory=dict)           # DNA choice -> the options this look allows (base.DNA; default: all)
+    strict: bool = False                # the Brand Hub and nothing else (Cato Official): flat fills, no light, glass or
+                                        # plates, the Hub's three type styles, plain layouts only (archetypes/base.STRICT_OFF)
 
 
 LOOKS: dict[str, Look] = {
     "obsidian": Look(
-        "obsidian", "Obsidian", "Executive calm: black canvas, soft green light, glass panels, depth-of-field rings on hero moments.",
+        "obsidian", "Obsidian", "Executive calm: black canvas, soft green light, glass panels, the flat Cato Ring on hero moments.",
         bloom=26, ambient_ring=0, vignette=55, neon=0.85,
-        hero_plates={"title": [("aurora-green.jpg", 100), ("bokeh-hero.png", 80)],
-                     "closing": [("aurora-green.jpg", 100), ("bokeh-hero.png", 80)],
-                     "section": [("aurora-green.jpg", 100), ("bokeh-hero.png", 70)],
-                     "statement": [("aurora-dark-2.jpg", 100), ("bokeh-rings-left.png", 45)],
+        hero_plates={"title": [("aurora-hero.jpg", 100)], "closing": [("aurora-hero.jpg", 100)],
+                     "section": [("aurora-green.jpg", 100)], "statement": [("aurora-dark-2.jpg", 100)],
                      "quote": [("aurora-green.jpg", 100)], "globe": [("aurora-dark-1.jpg", 100)]},
-        hero="ring", rise=True, variants={"orbit": "iso"},
+        hero="ring", rise=True, variants={"orbit": "iso"}, hero_surface={"title": "dark", "closing": "dark"},
         transitions={"content": "fade", "shift": "reveal", "open": "fade", "sequence": "push_left", "data": "wipe", "hero": "fade_black", "section": "reveal_black", "close": "fade_black"}),
     "aurora": Look(
         "aurora", "Aurora", "Living light: luminous green light fields behind every slide, flowing data lines on hero moments.",
         bloom=0, vignette=45, content_plate=("aurora-content.jpg", 100), accent_text="gradient",
 
-        hero_plates={"title": [("aurora-dark-1.jpg", 100), ("flow-lines.png", 95)],
-                     "closing": [("aurora-dark-1.jpg", 100), ("flow-lines.png", 95)],
-                     "section": [("aurora-green.jpg", 100), ("bokeh-hero.png", 70)],
+        hero_plates={"title": [("aurora-hero.jpg", 100), ("flow-lines.png", 95)],
+                     "closing": [("aurora-hero.jpg", 100), ("flow-lines.png", 95)],
+                     "section": [("aurora-green.jpg", 100)],
                      "statement": [("aurora-dark-2.jpg", 100), ("flow-lines-green.png", 70)],
-                     "quote": [("aurora-green.jpg", 100), ("bokeh-rings-left.png", 40)],
+                     "quote": [("aurora-green.jpg", 100)],
                      "globe": [("aurora-dark-2.jpg", 100)]},
         drift=True, speed=1.1, hero="flow", rise=True, hero_surface={"title": "dark", "closing": "dark"},
         variants={"hub_spoke": "lens", "section": "glass", "cta": "climb"},
         transitions={"content": "reveal", "shift": "pan_up", "open": "fade", "sequence": "push_left", "data": "wipe", "hero": "fade", "section": "circle", "close": "circle"}),
     "momentum": Look(
-        "momentum", "Momentum", "Cinematic keynote: Morph-flow on every transition, a gliding ring and light, ring tunnels, kinetic type, light sweeps.",
-        bloom=30, ambient_ring=22, vignette=60, accent_text="gradient", line_glow=True, node_glow=True,
+        "momentum", "Momentum", "Cinematic keynote: Morph-flow on every transition, gliding light, kinetic type, light sweeps.",
+        bloom=30, vignette=60, accent_text="gradient", line_glow=True, node_glow=True,
         content_plate=("particles.png", 22),
-        hero_plates={"title": [("ring-tunnel-center.png", 100)],
-                     "closing": [("ring-tunnel-center.png", 100)],
-                     "section": [("aurora-dark-2.jpg", 100), ("bokeh-hero.png", 70)],
-                     "statement": [("flow-lines.png", 85)], "quote": [("aurora-dark-1.jpg", 100), ("bokeh-rings-right.png", 45)],
+        hero_plates={"title": [("aurora-hero.jpg", 100), ("particles.png", 45)],
+                     "closing": [("aurora-hero.jpg", 100), ("particles.png", 45)],
+                     "section": [("aurora-dark-2.jpg", 100)],
+                     "statement": [("flow-lines.png", 85)], "quote": [("aurora-dark-1.jpg", 100)],
                      "globe": [("aurora-dark-1.jpg", 100), ("particles.png", 40)]},
         morph_flow=True, drift=True, sweep=True, speed=1.15, hero="portal", type_scale=1.1, neon=1.15,
         variants={"statement": "paper", "section": "chevrons"},
@@ -120,13 +120,11 @@ LOOKS: dict[str, Look] = {
         variants={"hub_spoke": "constellation", "capability_grid": "hive"},
         transitions={"content": "fade", "shift": "push_left", "open": "split", "sequence": "push_left", "data": "wipe", "hero": "fade_black", "section": "split", "close": "fade"}),
     "daylight": Look(
-        "daylight", "Daylight", "Clarity on white: soft green daylight, lifted cards with elevation, out-of-focus light rings.",
+        "daylight", "Daylight", "Clarity on white: soft green daylight, lifted cards with elevation, the Ring in the Hub's green gradient.",
         theme="light", panel="lift", hero_ring="gradient", numbers="gradient", bloom=0, vignette=0, neon=0.9,
         content_plate=("aurora-light.jpg", 100),
-        hero_plates={"title": [("aurora-light.jpg", 100), ("bokeh-rings-light.png", 75)],
-                     "closing": [("aurora-light.jpg", 100), ("bokeh-rings-light.png", 75)],
-                     "section": [("aurora-green.jpg", 100), ("bokeh-hero.png", 70)],
-                     "statement": [("aurora-light.jpg", 100), ("bokeh-rings-light.png", 70)],
+        hero_plates={"title": [("aurora-light.jpg", 100)], "closing": [("aurora-light.jpg", 100)],
+                     "section": [("aurora-green.jpg", 100)], "statement": [("aurora-light.jpg", 100)],
                      "quote": [("aurora-green.jpg", 100)], "globe": [("aurora-light.jpg", 100)]},
         hero="daylight", rise=True, hero_surface={"title": "light", "closing": "light"}, variants={"statement": "frost"},
         transitions={"content": "fade", "shift": "reveal", "open": "pan_up", "sequence": "push_left", "data": "wipe", "hero": "fade", "section": "pan_up", "close": "fade"}),
@@ -143,22 +141,20 @@ LOOKS["boardroom"] = Look(
     "boardroom", "Boardroom", "Mature calm for banks, boards and regulated audiences: Obsidian's black canvas, glass and soft "
     "light, half the neon, unhurried diagram light and no cyber devices (no grids, particles, radar, orbits or scan beams).",
     bloom=20, ambient_ring=0, vignette=50, neon=0.5, ambient=0.5,
-    hero_plates={"title": [("aurora-green.jpg", 100), ("bokeh-hero.png", 60)],
-                 "closing": [("aurora-green.jpg", 100), ("bokeh-hero.png", 60)],
-                 "section": [("aurora-green.jpg", 100), ("bokeh-hero.png", 50)],
-                 "statement": [("aurora-dark-2.jpg", 100), ("bokeh-rings-left.png", 30)],
+    hero_plates={"title": [("aurora-hero.jpg", 100)], "closing": [("aurora-hero.jpg", 100)],
+                 "section": [("aurora-green.jpg", 100)], "statement": [("aurora-dark-2.jpg", 100)],
                  "quote": [("aurora-green.jpg", 100)], "globe": [("aurora-dark-1.jpg", 100)]},
-    hero="ring", rise=False, speed=0.95, variants={"stat_row": "glass"},
+    hero="ring", rise=False, speed=0.95, variants={"stat_row": "glass"}, hero_surface={"title": "dark", "closing": "dark"},
     entrances={"kinetic_word": "fade", "kinetic_letter": "fade", "rise_word": "fade"},
     transitions={"content": "fade", "shift": "reveal", "open": "fade", "sequence": "push_left", "data": "wipe",
                  "hero": "fade_black", "section": "reveal_black", "close": "fade_black"})
 
 LOOKS["pulse"] = Look(
-    "pulse", "Pulse", "Robin-Video energy: pine and charcoal surfaces by chapter, giant ring super-graphics, ring gauges, "
+    "pulse", "Pulse", "Robin-Video energy: pine and charcoal surfaces by chapter, a giant Cato Ring on the title, ring gauges, "
     "ring-bullet lists, masked word rises, iris transitions and a progress line.",
     panel="glass", hero_ring="gradient_glow", numbers="gradient", node_glow=True, line_glow=False,
-    bloom=0, vignette=0, super_ring=True, rhythm=("pine", "charcoal"), rise=True, hero="super",
-    hero_plates={}, hero_surface={"title": "green", "closing": "green", "section": "green", "statement": "pine",
+    bloom=0, vignette=0, rhythm=("pine", "charcoal"), rise=True, hero="super",
+    hero_plates={}, hero_surface={"title": "pine", "closing": "pine", "section": "green", "statement": "pine",
                                   "quote": "charcoal"},
     variants={"stat_row": "glass"},
     transitions={"content": "fade", "shift": "push_left", "open": "circle", "sequence": "push_left", "data": "wipe",
@@ -167,13 +163,13 @@ LOOKS["pulse"] = Look(
 
 # ------------------------------------------------------------------ 1.5: five more looks
 LOOKS["horizon"] = Look(
-    "horizon", "Horizon", "Vision and kick-offs: a black canvas with dawn light on a low horizon. The title Ring rises over "
-    "it, and on content slides the lit horizon climbs a little with every slide.",
+    "horizon", "Horizon", "Vision and kick-offs: a black canvas with dawn light on a low horizon. The title Ring has risen "
+    "above it, and on content slides the lit horizon climbs a little with every slide.",
     bloom=0, vignette=40, neon=0.9, content_plate=("horizon-content.jpg", 100), horizon=True,
     hero_plates={"title": [("horizon-dawn.jpg", 100)], "closing": [("horizon-dawn.jpg", 100)],
                  # the hard horizon belongs to the title and closing, where the Ring rises behind it; elsewhere a Ring
                  # would sit in front of the horizon, so those moments get the low dawn light only
-                 "section": [("horizon-content.jpg", 100)], "statement": [("horizon-content.jpg", 100), ("bokeh-rings-right.png", 30)],
+                 "section": [("horizon-content.jpg", 100)], "statement": [("horizon-content.jpg", 100)],
                  "quote": [("horizon-content.jpg", 100)], "globe": [("horizon-content.jpg", 100)]},
     hero="horizon", rise=True, hero_surface={"title": "dark", "closing": "dark", "section": "dark", "quote": "dark"},
     variants={"roadmap": "perspective", "team": "fan", "timeline": "horizon"},
@@ -181,8 +177,8 @@ LOOKS["horizon"] = Look(
                  "hero": "fade_black", "section": "pan_up", "close": "fade_black"})
 
 LOOKS["contour"] = Look(
-    "contour", "Contour", "Territory and direction: Dark Pine slides drawn over with contour lines built from the Ring, "
-    "tight on one side and open on the other like a hill. The title Ring is the summit.",
+    "contour", "Contour", "Territory and direction: Dark Pine slides drawn over with the contour lines of a hill, tight on "
+    "one side and open on the other. The title Ring stands on the summit.",
     panel="glass", bloom=16, vignette=35, neon=0.9, rhythm=("pine",),
     content_plate=("contour-corner.png", 60),
     hero_plates={"title": [("contour-field.png", 100)], "closing": [("contour-field.png", 100)],
@@ -195,8 +191,8 @@ LOOKS["contour"] = Look(
                  "hero": "fade", "section": "circle", "close": "circle"})
 
 LOOKS["graphite"] = Look(
-    "graphite", "Graphite", "Engineered and neutral: the Hub's neutral gradient, machined metal panels, a rim-lit Ring "
-    "inside a precision bezel, and green kept for the one thing that matters.",
+    "graphite", "Graphite", "Engineered and neutral: the Hub's neutral gradient, machined metal panels, a precision bezel "
+    "turning in the corner, and green kept for the one thing that matters.",
     panel="metal", hero_ring="gradient_glow", numbers="solid", bloom=0, vignette=45, neon=0.8,
     rhythm=("charcoal",), content_plate=("graphite-sheen.png", 100), bezel=True,
     hero_plates={"title": [("graphite-sheen.png", 100)], "closing": [("graphite-sheen.png", 100)],
@@ -210,7 +206,7 @@ LOOKS["graphite"] = Look(
 
 LOOKS["schematic"] = Look(
     "schematic", "Schematic", "The drawing board: white sheets on a Cato Green drafting grid, drafted cards with "
-    "hairline borders, and the Ring set out as a construction drawing that draws itself.",
+    "hairline borders, and the flat Ring on the title sheet.",
     theme="light", panel="drafted", hero_ring="gradient", numbers="solid", bloom=0, vignette=0, neon=0.8,
     content_plate=("schematic-grid.png", 75),
     hero_plates={"title": [("schematic-grid.png", 100)], "closing": [("schematic-grid.png", 100)],
@@ -237,7 +233,7 @@ LOOKS["brief"] = Look(
 # ------------------------------------------------------------------ 1.9: from the neumorphic bundle (infographic-study.md)
 LOOKS["relief"] = Look(
     "relief", "Relief", "Soft depth moulded from one surface: cards, wells and tracks raised or pressed into Dark Pine "
-    "(Pale Grey on a light deck) by light alone, the Ring lifted on terraces, and one lit part where it matters.",
+    "(Pale Grey on a light deck) by light alone, the flat Ring above them, and one lit part where it matters.",
     panel="relief", hero_ring="gradient", numbers="gradient", bloom=0, vignette=0, neon=0.75,
     rhythm=("pine",), rhythm_light=("light",), hero="relief", rise=False,
     variants={"ring_stats": "dial", "range_bars": "faders", "roadmap": "groove", "cycle": "infinity",
@@ -247,9 +243,27 @@ LOOKS["relief"] = Look(
     transitions={"content": "fade", "shift": "reveal", "open": "fade", "sequence": "push_left", "data": "wipe",
                  "hero": "fade", "section": "fade", "close": "fade"})
 
+# ------------------------------------------------------------------ 2.1: the Brand Hub, exactly
+# Marketing asked for one look with no interpretation at all. Everything in it is on the Brand Hub
+# (catonetworks.com/company/brand): Black, White and the green gradient as surfaces, the flat Cato Green Ring in its
+# official proportion, Archivo Medium / Inter Bold / Inter Regular, outline icons, flat palette colours. No light,
+# glass, glow, plates, texture or shading; plain fades; and only the plain layouts (archetypes/base.STRICT_OFF).
+LOOKS["official"] = Look(
+    "official", "Cato Official", "The Brand Hub exactly: Black, White and Cato Green, the flat Cato Green Ring in its "
+    "official proportions, Archivo Medium, Inter Bold and Inter Regular, flat colour, plain fades. Nothing added.",
+    theme="dark", panel="satin", hero_ring="plain", numbers="solid", accent_text="solid", node_glow=False,
+    line_glow=False, neon=0.0, ambient=0.0, bloom=0, vignette=0, hero="official", rise=False, speed=1.0, strict=True,
+    cards=True, hero_surface={"title": "dark", "closing": "dark", "section": "green", "statement": "dark", "quote": "dark"},
+    dna={"corners": ("soft",), "frame": ("plain",), "progress": ("line",), "title": ("a",), "chart": ("solid",),
+         "drift": ("0",)},
+    entrances={k: "fade" for k in ("float_up", "float_down", "zoom_fade", "wheel", "glide", "kinetic_word",
+                                   "kinetic_letter", "rise_word", "wipe", "split", "zoom", "ascend", "descend")},
+    transitions={"content": "fade", "shift": "fade", "open": "fade", "sequence": "fade", "data": "fade",
+                 "hero": "fade", "section": "fade", "close": "fade"})
+
 # hero compositions drawn onto their plate (the streams, the tunnel) or onto the horizon line, and the all-type
 # title: one placement only, so the deck's title DNA has nothing to choose between
-FIXED_HEROES = {"flow", "portal", "type", "horizon"}
+FIXED_HEROES = {"flow", "portal", "type", "horizon", "official"}
 TOP_RING_HEROES = {"ring", "daylight"}          # the plain Ring heroes also hang it from the top right corner ('d')
 for _l in LOOKS.values():
     if _l.hero in FIXED_HEROES:
@@ -263,8 +277,13 @@ MODE_LOOK = {"executive": "obsidian", "pitch": "aurora", "keynote": "momentum", 
              "workshop": "schematic", "launch": "momentum"}
 
 
+ALIASES = {"cato official": "official", "cato-official": "official", "cato_official": "official", "catoofficial": "official"}
+
+
 def get(name: str | None, mode: str = "executive") -> Look:
-    return LOOKS.get(name or MODE_LOOK.get(mode, "obsidian"), LOOKS["obsidian"])
+    key = str(name).strip().lower() if name else None
+    key = ALIASES.get(key, key)
+    return LOOKS.get(key or MODE_LOOK.get(mode, "obsidian"), LOOKS["obsidian"])
 
 
 def rhythm(look: Look, theme: str) -> tuple:
@@ -281,7 +300,10 @@ def hero_surface(look: Look | None, kind: str, theme: str) -> str | None:
 
 
 # ------------------------------------------------------------------ atmosphere
-LIGHT_PLATES = {"aurora-light.jpg", "bokeh-rings-light.png", "schematic-grid.png"}
+LIGHT_PLATES = {"aurora-light.jpg", "schematic-grid.png"}
+# 2.1: plates that drew the Ring out of focus, in perspective or as stacked outlines are retired (Brand Hub: the Ring is
+# flat, whole and recognisable; "dimensional 3D treatments" are being retired). An old spec naming one gets nothing.
+RETIRED_PLATES = ("bokeh-", "ring-tunnel", "topo-rings")
 
 
 def plate_fits(file: str, surface_name: str) -> bool:
@@ -296,7 +318,7 @@ def plate_fits(file: str, surface_name: str) -> bool:
 
 def _plate(c, file: str, alpha: float, name: str, drift: bool, rec, motion_on: bool):
     p = PLATES / file
-    if not p.exists():
+    if file.startswith(RETIRED_PLATES) or not p.exists():
         return None
     el = c.image_cover(p, 0, 0, 13.333, 7.5, name=name, role="backdrop", overlap_ok=True, alpha=int(alpha),
                        descr="Brand atmosphere plate (generated)")
@@ -347,18 +369,8 @@ def atmosphere(c, look: Look, archetype: str, index: int, rec, motion_level: str
         c.shape("ellipse", bx - bd / 2, by - bd * 0.45, bd, bd * 0.9, name="!!Ambient Bloom", role="backdrop", overlap_ok=True,
                 fill_raw=fx.radial([("128461", 0, look.bloom), ("128461", 34, look.bloom * 0.42), ("128461", 68, 0), ("128461", 100, 0)]),
                 line_raw="<a:ln><a:noFill/></a:ln>")
-    if look.ambient_ring and c.surface_name != "light":
-        rx, ry, rd = RING_PATH[i]
-        hero_ring = _hero_ring_pos(look, base) if hero else None
-        if hero_ring:                   # on hero moments it orbits the hero Ring instead of crossing it
-            hx, hy, hd = hero_ring
-            rx, ry, rd = hx, hy, hd * 1.7
-
-        c.shape("donut", rx - rd / 2, ry - rd / 2, rd, rd, name="!!Ambient Ring", role="backdrop", overlap_ok=True,
-                adj={"adj": 1100}, fill_raw=fx.ring_fill("00FFCC" if hero else "128461", look.ambient_ring),
-                line_raw="<a:ln><a:noFill/></a:ln>")
-    if look.super_ring and base not in ("title", "closing", "section"):
-        super_rings(c, index + drift, rec, look.drift and motion_on, hero)
+    # 2.1: no ambient or super-graphic Rings. The Brand Hub has one Ring per moment, whole, flat and in its own
+    # proportion; faint orbiting outlines and tone-on-tone bands cut by the frame were studio inventions.
     if look.watermark and not hero and archetype != "zoom_focus:detail":   # the zoomed tile fills the frame
         # editorial folio: the slide number set like a magazine page number, top right
         c.text(11.65, 0.5, 1.08, 0.5, f"{index + 1:02d}", name="Folio", role="decor", size=30, font_role="headline_light",

@@ -614,6 +614,8 @@ def _perspective(c, els, angle: str | None) -> None:
            f'<a:camera prst="perspectiveRelaxedModerately"><a:rot lat="{rot[0] * 60000}" lon="{rot[1] * 60000}" '
            f'rev="{rot[2] * 60000}"/></a:camera>')
     for el in els:
+        if el.meta.get("ring") == "brand":
+            continue                    # 2.1: the Cato Ring is never laid in perspective (Brand Hub: no 3D treatments)
         sppr = c._find(el.id).find("{http://schemas.openxmlformats.org/presentationml/2006/main}spPr")
         node = etree.fromstring(f'<a:scene3d xmlns:a="{A_NS}">{cam}<a:lightRig rig="threePt" dir="t"/></a:scene3d>')
         after = None

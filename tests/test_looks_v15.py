@@ -37,8 +37,8 @@ def test_new_looks_build_clean(built):
         assert res["summary"]["fail"] == 0, (name, res["fails"])
 
 
-def test_fourteen_looks_and_their_plates():
-    assert len(looks.LOOKS) == 14
+def test_fifteen_looks_and_their_plates():
+    assert len(looks.LOOKS) == 15 and looks.LOOKS["official"].strict          # 2.1 added Cato Official
     for f in ("horizon-dawn.jpg", "horizon-content.jpg", "contour-field.png", "contour-corner.png",
               "graphite-sheen.png", "schematic-grid.png"):
         assert (looks.PLATES / f).exists(), f
@@ -53,13 +53,14 @@ def test_horizon_rises_over_the_deck(built):
     assert all(y > 6.95 for y in ys)                                             # and stays under the footer text
 
 
-def test_contour_draws_circles_on_pine(built):
+def test_contour_sets_the_ring_on_terrain_on_pine(built):
     _, _, m = built["contour"]
     title = m["slides"][0]
-    rings = [e for e in title["elements"] if e["name"].startswith("Contour ")]
-    assert len(rings) == 4 and all(abs(e["w"] - e["h"]) < 1e-6 for e in rings)  # perfect circles, never a distorted Ring
-    lefts = [e["x"] for e in rings]
-    assert lefts == sorted(lefts, reverse=True) and min(lefts) > 6.9             # crowd on the left, clear of the headline
+    # 2.1: the contours are the plate's irregular terrain lines; no ring is drawn around the Ring
+    assert not [e for e in title["elements"] if e["name"].startswith("Contour ")]
+    assert any((e.get("meta") or {}).get("plate") == "contour-field.png" for e in title["elements"])
+    hero = next(e for e in title["elements"] if e["name"] == "!!Ring Hero")
+    assert hero["meta"]["ring"] == "brand" and abs(hero["w"] - hero["h"]) < 1e-6
     content = [s for s in m["slides"] if s["archetype"] in ("pillars", "bento", "comparison")]
     assert content and all(s["surface"] == "pine" for s in content)
 
@@ -67,20 +68,20 @@ def test_contour_draws_circles_on_pine(built):
 def test_graphite_bezel_turns_and_panels_are_metal(built):
     d, _, m = built["graphite"]
     title = m["slides"][0]
-    assert {"Bezel", "Bezel Major", "Rim Light"} <= set(_names(title))
-    spins = [e for e in title["effects"] if e["kind"] == "spin_slow"]
-    assert len(spins) >= 2
-    xml = zipfile.ZipFile(d / "presentation.pptx").read("ppt/slides/slide1.xml").decode()
-    assert len(re.findall(r'presetID="8"[^>]*repeatCount="indefinite"', xml)) >= 2      # the bezel never stops
+    # 2.1: the title Ring stands alone (no bezel or rim light around it); the bezel turns in the corner of content slides
+    assert not {"Bezel", "Bezel Major", "Rim Light"} & set(_names(title))
     bento = next(s for s in m["slides"] if s["archetype"] == "bento")
     assert "!!Ambient Bezel" in _names(bento) and bento["surface"] == "charcoal"
+    assert any(e["kind"] == "spin_slow" for e in bento["effects"])
     assert any((e.get("meta") or {}).get("material") == "metal" for e in bento["elements"])
 
 
-def test_schematic_is_a_construction_drawing_on_a_grid(built):
+def test_schematic_is_drafted_on_a_grid(built):
     _, _, m = built["schematic"]
     title = m["slides"][0]
-    assert {"Construction Circle", "Centre Line", "Dimension Line", "Construction Ticks"} <= set(_names(title))
+    # 2.1: no construction drawing over the Ring - it stands flat and whole on the drafting sheet
+    assert not {"Construction Circle", "Centre Line", "Dimension Line", "Construction Ticks"} & set(_names(title))
+    assert "!!Ring Hero" in _names(title)
     assert title["surface"] == "light"
     # whichever layouts the deck's seed picked, its panels are drafted cards on the grid
     assert any((e.get("meta") or {}).get("material") == "drafted" for s in m["slides"] for e in s["elements"])

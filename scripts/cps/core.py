@@ -32,12 +32,36 @@ def surface(name: str) -> dict:
     return tokens()["surfaces"][name]
 
 
+# Brand Hub type (catonetworks.com/company/brand/#type): Archivo for headlines, Inter for body copy, in the weights the
+# Hub lists (Light, Regular, Medium, Bold). Every font role in tokens.json resolves to one of those. A strict deck (the
+# Cato Official look) narrows that to the Hub's "type hierarchy in use": Archivo Medium for the primary message, Inter
+# Bold for supporting hierarchy, Inter Regular for body copy - nothing else is set.
+STRICT_ROLES = {"headline": "headline", "headline_light": "headline", "headline_semibold": "headline",
+                "body": "body", "body_light": "body", "body_medium": "body_bold", "body_semibold": "body_bold",
+                "body_bold": "body_bold"}
+_TYPE = {"strict": False}
+
+
+def set_strict_type(on: bool) -> None:
+    """Set by compose() for every deck: True for a look that keeps to the Hub's three type styles."""
+    _TYPE["strict"] = bool(on)
+
+
+def strict_type() -> bool:
+    return _TYPE["strict"]
+
+
+def type_role(role: str) -> str:
+    """The font role a role is set in on this deck (itself, unless the deck keeps to the Hub's three styles)."""
+    return STRICT_ROLES.get(role, role) if _TYPE["strict"] else role
+
+
 def font_file(role: str) -> Path:
-    return SKILL_ROOT / tokens()["typography"]["families"][role]["file"]
+    return SKILL_ROOT / tokens()["typography"]["families"][type_role(role)]["file"]
 
 
 def font_face(role: str) -> tuple[str, bool]:
-    f = tokens()["typography"]["families"][role]
+    f = tokens()["typography"]["families"][type_role(role)]
     return f["name"], bool(f.get("bold"))
 
 

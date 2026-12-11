@@ -480,7 +480,10 @@ def test_third3_crowded_samples_stay_readable_and_attached():
     assert f3._wl_plan(f3._WL_TYPICAL)["lw"] == 5.0                      # a short list keeps the wide lead
     p = f3._ld_plan(f3._LD_MOST)                                         # eight players on the diagonal
     for n_, (box, _) in zip(p["nodes"], p["spots"]):
-        assert box[0] < n_["cx"] < box[2], n_["name"]                    # each name sits over or under its own Ring
+        # each name sits right against its own Ring, over, under or at a corner of it
+        gx = max(box[0] - n_["cx"], 0, n_["cx"] - box[2])
+        gy = max(box[1] - n_["cy"], 0, n_["cy"] - box[3])
+        assert (gx ** 2 + gy ** 2) ** 0.5 <= n_["rl"] + 0.25, n_["name"]
 
 
 # ------------------------------------------------------------------ criteria `total`, kpi wording for a closed period

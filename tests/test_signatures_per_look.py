@@ -33,6 +33,9 @@ def _variants(tmp_path, slides, look, name):
 
 def test_every_look_leads_with_a_form_it_can_draw():
     for name, look in LOOKS.items():
+        if look.strict:                     # Cato Official adds no form of its own to the Hub (2.1)
+            assert not look.variants, name
+            continue
         assert look.variants, name
         for arch, form in look.variants.items():
             assert form in VARIANTS[arch] + EXPLICIT.get(arch, ()), (name, arch, form)

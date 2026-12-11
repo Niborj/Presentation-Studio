@@ -1,5 +1,39 @@
 # Changelog
 
+## 2.1.0 - the Ring and the type as the Brand Hub sets them, and Cato Official (2026-12-11)
+
+Marketing's feedback: decks from the studio drifted too far from the official Cato Ring and fonts. The looks drew the
+Ring with echoes, out-of-focus copies, tunnels, bezels, construction lines and terraces, lit it with glow and tinted
+it tone-on-tone; and several type roles were set in SemiBold, a weight the Hub does not list. 2.1 holds every deck to
+the Brand Hub (catonetworks.com/company/brand, #ring and #type) and adds a look that adds nothing to it.
+
+- **The Ring, one rule everywhere.** `canvas.ring()` and `canvas.shape()` now decide the Ring, not the archetype: one
+  of the Hub's four forms (solid disc, open ring, double ring, concentric rings) in its official proportion (band
+  21.94% of the diameter), 1:1, flat Cato Green or the Hub's green gradient, opaque, with no glow, shadow, soft edge,
+  bevel or 3D, whatever colour or effect the caller passes. It is never set on a green surface (`canvas.ring_ok`,
+  2.4:1 against the surface): there the slide goes without it. A ring-shaped mark in a diagram keeps its own colour
+  but is flat and no thicker than 12% of its diameter.
+- **Retired around the Ring:** echo rings, the out-of-focus ring plates (`bokeh-*`), the ring tunnel, the stacked
+  contour rings, the ambient Ring of Momentum's Morph flow, Pulse's tone-on-tone super rings, Graphite's bezel and rim
+  light on the hero, Schematic's construction drawing, Relief's terraces, the halos behind hero Rings, the light
+  that circled the pillar marks and the glowing ring emblem on the spotlight banner. The heroes that used them now stand on light: a new `aurora-hero` plate for
+  Obsidian, Aurora, Momentum and Boardroom, terrain contour lines for Contour, flow lines that fade out before the
+  Ring for Aurora. Horizon's Ring stands whole above the horizon; Signal's Ring frames the PoP globe.
+- **Type in the Hub's three styles.** Archivo Medium for headlines and numbers, Inter Bold for supporting hierarchy
+  (labels, kickers, presenters: the roles that were SemiBold), Inter Regular for body. Bullets, tables, imported
+  decks (Poppins, Calibri, Arial, SemiBold faces) and the base template follow. Text fitting is measured in the new
+  faces.
+- **QA proves it.** `brand.ring` fails a Ring outside the Hub's form (band, ratio, colour, translucency, effects, 3D,
+  centre off the slide, a surface it disappears on) and any retired ring plate; `fonts.brand` fails a face outside
+  Archivo and Inter in the Hub's weights, SemiBold included, Arial bullets and italics.
+- **Cato Official** (`look: official`, or "Cato Official"): the Brand Hub with nothing added. Black, White and Cato
+  Green; the flat Cato Green Ring; Archivo Medium, Inter Bold and Inter Regular only; flat colour (a last pass turns
+  any other gradient into its colour, and `brand.flat` fails an effect or 3D); the plain layouts of every kind
+  (`archetypes.base.STRICT_OFF` lists the art-directed ones it never deals); fades only. The planner never picks it
+  by itself.
+- Fifteen looks: previews in `templates/looks/` are re-rendered, `tests/test_brand_hub.py` covers the rules above,
+  and the tests that asserted the retired treatments now assert their absence.
+
 ## 2.0.0 - twelve kinds of deck, and the slides real work asks for (2026-12-11)
 
 The studio made six kinds of deck well: an executive briefing, a pitch, a keynote, a strategy paper, a technical

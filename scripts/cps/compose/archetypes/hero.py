@@ -22,39 +22,42 @@ HERO_POS = {  # (cx, cy, d) of the hero ring per archetype
 }
 
 
-def _hero_ring(c, kind: str, echo: bool = True, alpha_echo: int | None = None):
+def _hero_ring(c, kind: str, echo: bool = False, alpha_echo: int | None = None):
+    """The hero Ring of a section, statement or quote. 2.1: always the one Ring, whole and flat, with nothing
+    around it (the faint concentric echo it once carried is not a Brand Hub form); `echo` is kept for old callers."""
     cx, cy, d = HERO_POS[kind]
-    out = []
-    if echo:
-        out += c.ring(cx, cy, d * 1.62, name="!!Ring Echo", kind="concentric", color=c.s["ring_backdrop"],
-                      alpha=alpha_echo if alpha_echo is not None else c.s["ring_backdrop_alpha"], role="backdrop")
-    out += c.ring(cx, cy, d, name="!!Ring Hero", color=c.s["ring"], role="ring")
-    return out[-1], out[:-1]
+    return c.ring(cx, cy, d, name="!!Ring Hero", color=c.s["ring"], role="ring")[0], []
 
 
 # Per-look hero compositions for the title and closing slides (see references/looks.md):
 # headline box (x, y, w, h), alignment, subtitle box, hero ring (cx, cy, d) and ring thickness.
+# 2.1: every composition shows the Ring whole, flat and in its official proportion (Brand Hub, The Ring), with nothing
+# drawn around or over it: no echo rings, halos, rim light, bezels, terraces, construction lines, and no horizon
+# cutting it in half. The look still sets the plate behind it and where it stands.
 HERO_LAYOUT = {
-    "ring":     dict(head=(L, 1.85, 6.5, 2.6), align="l", sub=(L, 4.65, 6.4, 0.9), ring=(10.95, 3.9, 6.9), echo=True),
+    "ring":     dict(head=(L, 1.85, 6.5, 2.6), align="l", sub=(L, 4.65, 6.4, 0.9), ring=(10.95, 3.9, 6.9)),
     "flow":     dict(head=(L, 1.5, 7.4, 2.95), align="l", sub=(L, 4.65, 7.0, 0.9), ring=(10.13, 3.75, 3.05)),
     "portal":   dict(head=(1.1, 4.05, 11.133, 1.85), align="ctr", sub=(2.2, 6.04, 8.933, 0.36), ring=(6.667, 2.55, 1.55)),
 
-    "globe":    dict(head=(L, 1.7, 5.75, 2.7), align="l", sub=(L, 4.6, 5.5, 0.9), ring=(10.4, 4.6, 8.3), thickness=0.012),
+    # Globe: the Ring frames the network globe ("frame and silhouette": imagery inside the Ring)
+    "globe":    dict(head=(L, 1.7, 5.75, 2.7), align="l", sub=(L, 4.6, 5.5, 0.9), ring=(10.25, 3.75, 5.6)),
     "daylight": dict(head=(L, 1.85, 6.6, 2.6), align="l", sub=(L, 4.65, 6.4, 0.9), ring=(10.95, 3.9, 6.1)),
     "type":     dict(head=(L, 1.3, 12.13, 3.95), align="l", sub=(L, 5.85, 6.4, 0.8), ring=(12.43, 0.92, 0.56)),
-    # Robin-Video hook: a giant tone-on-tone Ring bleeding off the top right, headline anchored low
+    # Robin-Video hook: a giant Ring cropped by the top right of the frame, headline anchored low
     "super":    dict(head=(L, 1.95, 9.4, 3.25), align="l", sub=(L, 5.35, 8.2, 0.6), ring=(11.7, 1.6, 10.2)),
-    # 1.5 looks. Horizon: the Ring half risen over a lit horizon, presenter on the ground below it
-    "horizon":  dict(head=(L, 1.25, 6.35, 2.75), align="l", sub=(L, 4.2, 6.2, 0.85), ring=(10.0, 5.35, 6.2), horizon=5.35),
-    # Contour: the Ring is the summit; contour lines crowd on its left and open to the right
+    # 1.5 looks. Horizon: the Ring has risen whole above a lit horizon, presenter on the ground below it
+    "horizon":  dict(head=(L, 1.25, 6.35, 2.75), align="l", sub=(L, 4.2, 6.2, 0.85), ring=(10.0, 3.05, 4.3), horizon=5.35),
+    # Contour: the Ring stands on the summit of the contour plate; the lines crowd on its left and open to the right
     "contour":  dict(head=(L, 1.85, 6.5, 2.6), align="l", sub=(L, 4.65, 6.4, 0.9), ring=(10.55, 3.75, 3.6)),
-    # Graphite: a rim-lit Ring inside a turning precision bezel
+    # Graphite: the Ring on the neutral gradient
     "graphite": dict(head=(L, 1.85, 6.3, 2.6), align="l", sub=(L, 4.65, 6.2, 0.9), ring=(10.2, 3.85, 4.8)),
-    # Schematic: the Ring set out as a construction drawing (centre lines, construction circle, dimension)
+    # Schematic: the Ring on the drafting sheet
     "schematic": dict(head=(L, 1.85, 6.4, 2.6), align="l", sub=(L, 4.65, 6.2, 0.9), ring=(10.35, 3.8, 4.1)),
-    # 1.9 Relief: the Ring lifted on ripple terraces moulded out of the surface (Neumorphic v1 #17)
-    "relief":   dict(head=(L, 1.85, 6.2, 2.6), align="l", sub=(L, 4.65, 6.2, 0.9), ring=(10.4, 3.8, 2.75),
-                     terraces=(5.7, 0.84, 4)),
+    # 1.9 Relief: the Ring flat on the moulded surface
+    "relief":   dict(head=(L, 1.85, 6.2, 2.6), align="l", sub=(L, 4.65, 6.2, 0.9), ring=(10.4, 3.8, 3.4)),
+    # 2.1 Cato Official: the Brand Hub banner. Logo top left, Archivo Medium headline on the left, the flat Cato Green
+    # Ring whole on the right, on Black. One placement only (looks.FIXED_HEROES).
+    "official": dict(head=(L, 1.85, 6.4, 2.6), align="l", sub=(L, 4.65, 6.2, 0.9), ring=(10.3, 3.75, 4.9)),
 }
 # The deck's title DNA (base.DNA "title"): other placements of the same composition - the Ring larger and bleeding
 # off a corner, or smaller and whole; 'd' hangs it from the top right corner (looks.TOP_RING_HEROES). 'a' is HERO_LAYOUT
@@ -63,11 +66,11 @@ HERO_ALT = {
     "ring":      {"b": dict(ring=(11.55, 5.7, 8.6)), "c": dict(ring=(10.15, 3.75, 4.5)), "d": dict(ring=(11.75, 1.35, 8.2))},
     "daylight":  {"b": dict(ring=(11.4, 5.4, 7.6)), "c": dict(ring=(10.3, 3.75, 4.4)), "d": dict(ring=(11.7, 1.45, 7.4))},
     "super":     {"b": dict(ring=(12.0, 6.7, 10.4)), "c": dict(ring=(12.7, 3.75, 8.4))},
-    "globe":     {"b": dict(ring=(10.9, 3.75, 7.2)), "c": dict(ring=(10.95, 5.3, 9.0))},
+    "globe":     {"b": dict(ring=(10.45, 3.75, 6.2)), "c": dict(ring=(10.1, 3.9, 5.0))},
     "contour":   {"b": dict(ring=(10.85, 3.9, 3.0)), "c": dict(ring=(10.5, 3.7, 3.9))},
     "graphite":  {"b": dict(ring=(10.55, 3.8, 4.1)), "c": dict(ring=(10.35, 3.75, 5.2))},
     "schematic": {"b": dict(ring=(10.6, 3.8, 3.5)), "c": dict(ring=(10.3, 3.75, 4.5))},
-    "relief":    {"b": dict(ring=(10.5, 3.8, 3.3), terraces=(6.4, 0.84, 4)), "c": dict(ring=(10.3, 3.8, 2.3), terraces=(5.0, 0.8, 5))},
+    "relief":    {"b": dict(ring=(10.5, 3.8, 3.9)), "c": dict(ring=(10.3, 3.8, 2.9))},
 }
 NOFILL = "<a:ln><a:noFill/></a:ln>"
 SUPER_TONE = {"green": "003E34", "pine": "128461", "charcoal": "464646", "dark": "128461", "light": "128461"}
@@ -166,47 +169,37 @@ def _hero_open(spec: dict, ctx: Ctx, kind: str):
     if spec.get("kicker") and hy < KICKER_TOP + KICKER_GAP:
         hh, hy = hh - (KICKER_TOP + KICKER_GAP - hy), KICKER_TOP + KICKER_GAP
 
-    # ---- the hero ring, and what each composition adds around it
+    # ---- the hero Ring, and what each composition sets behind it. 2.1: the Ring is always whole, flat and alone
+    # (Brand Hub, The Ring): nothing is drawn around or over it, so no echo, halo, rim light, bezel, terraces,
+    # contour circles or construction lines; the ground no longer hides half of it.
     cx, cy, d = G["ring"]
-    echo = []
-    if G.get("echo"):
-        echo = c.ring(cx, cy, d * 1.62, name="!!Ring Echo", kind="concentric", color=c.s["ring_backdrop"],
-                      alpha=c.s["ring_backdrop_alpha"], role="backdrop")
-    halo = None
-    if variant in ("flow", "portal"):
-        hd = d * 2.6
-        halo = c.shape("ellipse", cx - hd / 2, cy - hd / 2, hd, hd, name="Hero Halo", role="backdrop", overlap_ok=True,
-                       fill_raw=fx.radial([("00FFCC", 0, 30), ("128461", 30, 18), ("128461", 66, 0), ("128461", 100, 0)]),
-                       line_raw="<a:ln><a:noFill/></a:ln>")
+    echo, halo, contours, terraces, bez, rim, drawing = [], None, [], [], [], None, {}
     globe, pops = None, []
     if variant == "globe":
         gp = PLATES / "globe-dots.png"
         if gp.exists():
-            gd = d * 1.0
+            gd = d * 0.52                       # inside the Ring's opening (0.56 of its diameter)
             globe = c.picture(gp, cx - gd / 2, cy - gd / 2, gd, gd, name="Globe", role="backdrop", overlap_ok=True, alpha=90,
                               descr="Global network globe (generated brand plate)")
             globe.meta.update({"plate": "globe-dots.png", "alpha": 90})
-    terraces = []
-    if G.get("terraces") and c.relief:
-        # concentric plates each 0.84 of the one below, raised by the same light, so their shadows step like terraces
-        td, k_, n_ = G["terraces"]
-        for k in range(n_):
-            terraces.append(c.raised("ellipse", cx - td / 2, cy - td / 2, td, td, name=f"Terrace {k + 1}", role="backdrop",
-                                     overlap_ok=True, strength=0.8 + 0.2 * k / max(1, n_ - 1)))
-            td *= k_
-    if variant == "super":
-        tone = SUPER_TONE.get(c.surface_name, "128461")
-        hero = c.ring(cx, cy, d, name="!!Ring Hero", color=tone, alpha=55, role="ring")[0]
-        echo = c.ring(cx, cy, d * 0.7, name="Super Ring Echo", color=tone, alpha=33, role="decor", thickness=0.06)
-    else:
-        hero = c.ring(cx, cy, d, name="!!Ring Hero", color=c.s["ring"], role="ring", thickness=G.get("thickness"))[0]
+            k = gd / 8.3                        # GLOBE_POPS were set out on an 8.3in globe
+            for j, (ox, oy) in enumerate(GLOBE_POPS):
+                px, py = cx + ox * k, cy + oy * k
+                pd = max(0.16, 0.42 * k * 1.6)
+                pulse = c.shape("donut", px - pd / 2, py - pd / 2, pd, pd, name=f"PoP Pulse {j + 1}", role="decor",
+                                overlap_ok=True, adj={"adj": 9000}, fill="00FFCC", alpha=70, line_raw=NOFILL)
+                dot = c.shape("ellipse", px - 0.045, py - 0.045, 0.09, 0.09, name=f"PoP {j + 1}", role="backdrop",
+                              overlap_ok=True, fill_raw=fx.light_point("00FFCC"), line_raw=NOFILL,
+                              effects_raw="" if c.strict else fx.effects(fx.glow("00FFCC", 5, 45)))
+                pops.append((dot, pulse))
+    hero = c.ring(cx, cy, d, name="!!Ring Hero", color=c.s["ring"], role="ring")[0]
     dawn = ground = horizon = None
     if variant == "horizon":
         hz = G["horizon"]
-        dawn = c.shape("ellipse", cx - 6.4, hz - 2.7, 12.8, 5.4, name="Dawn Glow", role="backdrop", overlap_ok=True,
+        # the dawn stays low on the horizon, under the Ring, so it lights the ground and not the Ring
+        dawn = c.shape("ellipse", cx - 6.4, hz - 1.1, 12.8, 2.2, name="Dawn Glow", role="backdrop", overlap_ok=True,
                        fill_raw=fx.radial([("00FFCC", 0, 24), ("128461", 26, 20), ("128461", 72, 0), ("128461", 100, 0)]),
                        line_raw=NOFILL)
-        # the ground hides the Ring's lower half, so it sits half risen; it catches a little Dark Pine light
         ground = c.shape("rect", 0, hz, 13.333, 7.5 - hz, name="Horizon Ground", role="backdrop", overlap_ok=True,
                          fill_raw=fx.linear([("002C28", 0, None), ("000000", 45, None), ("000000", 100, None)], 90),
                          line_raw=NOFILL)
@@ -214,65 +207,17 @@ def _hero_open(spec: dict, ctx: Ctx, kind: str):
         horizon = c.shape("rect", 0, hz - 0.012, 13.333, 0.024, name="Horizon", role="backdrop", overlap_ok=True,
                           fill_raw=fx.linear([("00FFCC", 0, 0), ("00FFCC", mid - 34, 28), ("00FFCC", mid, 95), ("00FFCC", 100, 30)], 0),
                           line_raw=NOFILL, effects_raw=fx.effects(fx.glow("00FFCC", 6, 40)))
-    contours = []
-    if variant == "contour":
-        # perfect circles (never a distorted Ring): even steps on the steep left side, opening to the right
-        for k in range(1, 5):
-            left, right = cx - d / 2 - 0.32 * k, cx + d / 2 + 0.45 * k ** 1.6
-            dk = right - left
-            index = k == 2                                # the index contour, as on a map, is the bold one
-            el = c.ring(left + dk / 2, cy + 0.12 * k, dk, name=f"Contour {k}", role="backdrop",
-                        color=c.s["accent"] if index else c.s["accent_soft"], alpha=62 if index else 46 - 8 * k,
-                        thickness=(0.026 if index else 0.016) / dk,
-                        effects_raw=fx.effects(fx.glow(c.s["accent"], 4, 26)) if index else "")[0]
-            contours.append(el)
-    bez, rim = [], None
-    if variant == "graphite":
-        from ..looks import bezel
-        bez = bezel(c, rec, cx, cy, d * 1.27, name="Bezel", spin=m.on("standard"))   # whole bezel inside the frame
-        # a rim of light along the top-left edge, where the Ring's own gradient is lit from
-        rim = c.arc(cx, cy, d + 0.04, 195, 285, name="Rim Light", color="00FFCC", thickness=0.018, alpha=85, role="backdrop",
-                    effects_raw=fx.effects(fx.glow("00FFCC", 8, 40)))
-    drawing = {}
-    if variant == "schematic":
-        from ..looks import bezel
-        col, cd = c.s["brand"], d * 1.45
-        drawing["circle"] = c.shape("ellipse", cx - cd / 2, cy - cd / 2, cd, cd, name="Construction Circle", role="backdrop",
-                                    overlap_ok=True, fill_raw="<a:noFill/>", line_raw=c.line_xml(col, 0.75, "dash", alpha=50))
-        drawing["ticks"] = bezel(c, rec, cx, cy, cd, name="Construction Ticks", spin=False, minor=False, color=col, alpha=0.8)[0]
-        x0 = max(G["head"][0] + G["head"][2] + 0.25, cx - d * 0.8)
-        drawing["h"] = c.line(x0, cy, min(13.1, cx + d * 0.8), cy, name="Centre Line", color=col, width=0.6,
-                              dash="lgDashDot", alpha=60, role="decor")
-        drawing["v"] = c.line(cx, max(0.55, cy - d * 0.8), cx, min(6.95, cy + d * 0.8), name="Centre Line Vertical", color=col,
-                              width=0.6, dash="lgDashDot", alpha=60, role="decor")
-        dy = cy - d / 2 - 0.42
-        drawing["dim"] = c.line(cx - d / 2, dy, cx + d / 2, dy, name="Dimension Line", color=col, width=0.75, head="triangle",
-                                tail="triangle", alpha=85, role="decor")
-        drawing["ext"] = [c.line(x, dy - 0.12, x, cy - 0.32, name=f"Extension Line {i + 1}", color=col, width=0.5, alpha=55,
-                                 role="decor") for i, x in enumerate((cx - d / 2, cx + d / 2))]
-    if variant == "globe":
-        for j, (ox, oy) in enumerate(GLOBE_POPS):
-            px, py = cx + ox, cy + oy
-            if py > 6.6:
-                continue
-            pulse = c.shape("donut", px - 0.21, py - 0.21, 0.42, 0.42, name=f"PoP Pulse {j + 1}", role="backdrop", overlap_ok=True,
-                            adj={"adj": 7000}, fill_raw=fx.ring_fill("00FFCC", 70), line_raw="<a:ln><a:noFill/></a:ln>")
-            dot = c.shape("ellipse", px - 0.06, py - 0.06, 0.12, 0.12, name=f"PoP {j + 1}", role="backdrop", overlap_ok=True,
-                          fill_raw=fx.light_point("00FFCC"), line_raw="<a:ln><a:noFill/></a:ln>",
-                          effects_raw=fx.effects(fx.glow("00FFCC", 7, 45)))
-            pops.append((dot, pulse))
     rule = None
     if variant == "type":
         rule = c.line(L, 5.55, R, 5.55, name="Title Rule", color=c.s["rule"], width=0.75, role="decor")
     scrim = None
     if variant == "portal":
-        # seat the headline: the tunnel darkens toward the bottom of the frame
+        # seat the headline: the frame darkens toward the bottom
         scrim = c.shape("rect", 0, 3.6, 13.333, 3.9, name="Hero Scrim", role="backdrop", overlap_ok=True,
                         fill_raw=fx.linear([("000000", 0, 0), ("000000", 38, 62), ("000000", 100, 82)], 90),
                         line_raw="<a:ln><a:noFill/></a:ln>")
 
-    c.behind_content(*echo, halo, globe, dawn, *contours, *terraces, *bez, hero, rim, ground, horizon,
-                     *[x for pair in pops for x in pair], rule, scrim, drawing.get("circle"), drawing.get("ticks"))
+    c.behind_content(globe, dawn, ground, horizon, hero, *[x for pair in pops for x in pair], rule, scrim)
 
     # ---- an abstract attack path that a lit Ring interrupts (spec `path: {points: [[x, y]...], stop: k}`):
     # the steps before the stop are live (Risk nodes), the protection point is a glowing Ring, and what
@@ -296,7 +241,7 @@ def _hero_open(spec: dict, ctx: Ctx, kind: str):
         for i, (x, y) in enumerate(pp):
             if i == k:
                 path_stop = c.ring(x, y, 0.74, name="Protection Point", color=c.s["accent"], thickness=0.2, role="diagram")[0]
-                stop_glow = living.halo(c, None, path_stop, pad=0.08)
+                stop_glow = None if c.strict else living.halo(c, None, path_stop, pad=0.08)
             elif i < k:
                 path_live.append(c.ring(x, y, 0.2, name=f"Attack Step {i + 1}", kind="disc", color=c.s["risk"], role="diagram")[0])
             else:
@@ -370,16 +315,14 @@ text, x=hx, y=hy, w=hw, h=hh, size=spec.get("size", base * scale),
     p2 = _plate(c, 2) or _plate(c, 1)
     lvl = "subtle" if kind == "title" else "cinematic"
     if variant == "flow" and p2 is not None:
-        m.add(p2, "wipe", "after", direction="left", dur=2000, level="standard")      # the data streams flow into the ring
-        m.add(halo, "fade", "with", delay=1100, dur=1200)
+        m.add(p2, "wipe", "after", direction="left", dur=2000, level="standard")      # the data streams flow to the Ring
         m.add(hero, "zoom_fade", "with", delay=1100, dur=1100, scale_from=0.7, level=lvl)
     elif variant == "portal" and p2 is not None:
-        m.add(p2, "zoom_fade", "after", dur=2600, scale_from=0.62, level="standard")  # the camera falls into the tunnel
-        m.add(halo, "fade", "with", delay=900, dur=1400)
+        m.add(p2, "zoom_fade", "after", dur=2600, scale_from=0.62, level="standard")  # the camera moves into the light
         m.add(hero, "zoom_fade", "with", delay=900, dur=1300, scale_from=0.35, level=lvl)
     elif variant == "globe":
         m.add(globe, "zoom_fade", "after", dur=1800, scale_from=0.9, level="standard")
-        m.add(hero, "wheel", "with", delay=500, dur=1600, level=lvl)                   # the orbit draws itself
+        m.add(hero, "zoom_fade", "with", delay=300, dur=1300, scale_from=0.9, level=lvl)  # the Ring frames the globe
         for j, (dot, pulse) in enumerate(pops):
             m.add(dot, "zoom_fade", "with", delay=900 + j * 140, dur=500, scale_from=0.2)
             m.add(pulse, "fade", "with", delay=900 + j * 140, dur=300)
@@ -392,56 +335,17 @@ text, x=hx, y=hy, w=hw, h=hh, size=spec.get("size", base * scale),
     elif variant == "horizon":
         m.add(horizon, "split", "after", dur=900, level="standard")                  # the horizon opens from the middle
         m.add(dawn, "fade", "with", delay=300, dur=1600, level="standard")
-        m.add(hero, "float_up", "with", delay=350, dur=1900, offset=0.2, level=lvl)   # and the Ring rises over it
-    elif variant == "contour":
-        m.add(hero, "zoom_fade", "after", dur=1100, scale_from=0.82, level=lvl)
-        for k, e in enumerate(contours):
-            m.add(e, "wheel", "with", delay=400 + k * 220, dur=1200, level="standard")  # the lines draw outward
-            if m.on("standard"):
-                rec.plan.add(Effect(e.id, "travel", "with", dur_ms=16000, path=f"M 0 0 L {-0.003 * (k + 1):.3f} "
-                                    f"{0.002 * (k + 1):.3f} E", is_text_shape=True, decel=False, ambient=True))
-    elif variant == "graphite":
-        for i, e in enumerate(bez):
-            m.add(e, "wheel", "with" if i else "after", dur=1400, level="standard")
-        m.add(hero, "zoom_fade", "with", delay=300, dur=1200, scale_from=0.88, level=lvl)
-        m.add(rim, "fade", "with", delay=1200, dur=900, level="standard")
-    elif variant == "schematic":
-        # drawn the way a draughtsman would: centre lines, construction circle, the part, then its dimension
-        m.add(drawing["h"], "wipe", "after", direction="left", dur=700, level="standard")
-        m.add(drawing["v"], "wipe", "with", direction="top", delay=150, dur=700, level="standard")
-        m.add(drawing["circle"], "wheel", "with", delay=300, dur=1300, level="standard")
-        m.add(drawing["ticks"], "fade", "with", delay=1000, dur=500, level="standard")
-        m.add(hero, "zoom_fade", "with", delay=700, dur=1000, scale_from=0.9, level=lvl)
-        m.add(drawing["dim"], "wipe", "with", direction="left", delay=1300, dur=600, level="standard")
-        for e in drawing["ext"]:
-            m.add(e, "fade", "with", delay=1300, dur=500, level="standard")
-        if m.on("standard"):
-            rec.plan.add(Effect(drawing["circle"].id, "spin_slow", "with", dur_ms=36000, turn=360, repeat=-1, ambient=True,
-                                decel=False))
-    elif terraces:
-        # the terraces press up out of the surface from the outside in, the Ring last; then they breathe, a ripple
-        # that never stops (Neumorphic v2 #1, slowed and kept small)
-        for k, e in enumerate(terraces):
-            m.add(e, "zoom_fade", "after" if k == 0 else "with", delay=250 * k, dur=750, scale_from=0.9, level="standard")
-        m.add(hero, "zoom_fade", "with" if m.on("standard") else "after", delay=250 * len(terraces), dur=900,
-              scale_from=0.8, level=lvl)
-        if m.on("standard"):
-            for k, e in enumerate(terraces):
-                rec.plan.add(Effect(e.id, "breathe", "with", delay_ms=1600 + 250 * k, dur_ms=5200, repeat=-1, ambient=True,
-                                    scale_by=1.03, depth=0.0, is_text_shape=False))
+        m.add(hero, "float_up", "with", delay=350, dur=1900, offset=0.2, level=lvl)   # and the Ring rises above it
     elif variant == "super":
         m.add(hero, "zoom_fade", "after", dur=1400, scale_from=0.86, level=lvl)
-        for i, e in enumerate(echo):
-            m.add(e, "zoom_fade", "with", delay=200, dur=1400, scale_from=0.8, level="standard")
         if m.on("standard"):
-            for k, e in enumerate([hero] + list(echo)):
-                rec.plan.add(Effect(e.id, "travel", "with", dur_ms=16000, path=f"M 0 0 L {-0.01 * (k + 1):.3f} 0.008 E",
-                                    is_text_shape=True, decel=False, ambient=True))
+            rec.plan.add(Effect(hero.id, "travel", "with", dur_ms=16000, path="M 0 0 L -0.010 0.008 E",
+                                is_text_shape=True, decel=False, ambient=True))
+    elif variant == "official" or c.strict:
+        m.add(hero, "fade", "after", dur=900, level=lvl)
     else:
         m.add(hero, "zoom_fade", "after", dur=1200 if kind == "title" else 1100, scale_from=0.82 if kind == "title" else 0.9,
               level=lvl)
-        for i, e in enumerate(echo):
-            m.add(e, "fade", "with", delay=250 + i * 120, dur=1400, level="standard" if kind == "title" else "cinematic")
     m.add(kicker, "fade", "with", delay=300, dur=500, level="subtle")
     if variant == "portal" and m.on("standard"):
         m.add(head, "kinetic_word", "with", delay=1300, dur=600, word_gap_pct=14)
@@ -469,7 +373,8 @@ text, x=hx, y=hy, w=hw, h=hh, size=spec.get("size", base * scale),
         for i, el in enumerate(path_dead):
             m.add(el, "fade", "with", delay=len(segs) * 260 + 700 + i * 60, dur=600)
         # then the attack keeps coming and keeps dying at the Ring
-        living.animate_halo(m, stop_glow, delay=len(segs) * 260 + 600, period=2600)
+        if stop_glow is not None:
+            living.animate_halo(m, stop_glow, delay=len(segs) * 260 + 600, period=2600)
         living.packets(c, m, attack, name="Attack Light", color=c.s["risk"], size=0.15, tail=2, speed=2.0, rest=1200,
                        t0=0.6, delay=len(segs) * 260 + 1200)
     m.add(who, "fade", "with", delay=150, dur=600, level="subtle")
@@ -503,15 +408,15 @@ def section(spec: dict, ctx: Ctx):
         return _section_appendix(spec, ctx, rec, c, m)
     if variant != "ring":
         return _section_alt(spec, ctx, rec, c, m, variant)
-    cx, cy, d = HERO_POS["section"]
-    track = c.ring(cx, cy, d * 1.3, name="Section Track", thickness=0.018, color=c.s["accent_soft"], alpha=30, role="backdrop")[0]
-    hero, _ = _hero_ring(c, "section", echo=False)
+    # 2.1: the Ring stands alone (no track or progress arc around it), and only where it can be seen: on a green
+    # surface the divider is the Hub's solid green with the words alone. The chapter progress is a rule under them.
+    hero = _hero_ring(c, "section")[0] if c.ring_ok else None
     k, n = ctx.section_index, max(ctx.section_count, 1)
-    arc = None
+    track = arc = None
     if ctx.section_count:
-        start = 270.0
-        end = (start + 360.0 * k / n) % 360 if k < n else start - 0.1
-        arc = c.arc(cx, cy, d * 1.3 + 0.05, start, end, name="Section Progress", color=c.s["accent"], thickness=0.03)
+        track = c.shape("rect", L, 6.3, 3.6, 0.03, name="Section Track", role="decor", overlap_ok=True, fill=c.s["rule"])
+        arc = c.shape("rect", L, 6.29, max(0.25, 3.6 * k / n), 0.05, name="Section Progress", role="decor",
+                      overlap_ok=True, fill=c.s["accent"])
     num = None if spec.get("number") is False else \
         c.text(L, 1.0, 4.5, 1.75, spec.get("number") or f"{k:02d}", name="Section Number", number=True, size=120,
                font_role="headline_light", color=c.s["accent"], anchor="b", line_spacing=0.9, fit=True, min_size=90,
@@ -525,8 +430,9 @@ def section(spec: dict, ctx: Ctx):
     m.add(num, "fade", "after", dur=600, level="subtle")
     m.add(head, "float_up", "with", delay=150, dur=700, level="subtle")
     m.add(lead, "fade", "after", dur=500)
+    m.add(hero, "fade", "with", dur=700, level="subtle")
     m.add(track, "fade", "with", dur=600)
-    m.add(arc, "wheel", "with", delay=200, dur=1100)
+    m.add(arc, "wipe", "with", direction="left", delay=200, dur=900)
     rec.transition = "morph" if m.on("standard") else "fade"
     rec.transition_ms = 1500
     return rec
@@ -542,7 +448,7 @@ def _section_appendix(spec, ctx, rec, c, m):
     eyebrow = c.text(L, 0.75, 6.0, 0.3, f"{number}  /  {n:02d}" if number and ctx.section_count else (number or ""),
                      name="Section Number", size=15, font_role="body_semibold", color=c.accent_text, spacing=2.0,
                      fit=False, autofit=False) if number else None
-    hero = c.ring(12.2, 1.0, 0.8, name="!!Ring Hero", color=c.s["ring"], role="ring")[0]
+    hero = c.ring(12.2, 1.0, 0.8, name="!!Ring Hero", color=c.s["ring"], role="ring")[0] if c.ring_ok else None
     from .. import textfit
     if textfit.fit(plain(spec["headline"]), "headline", 9.6 * 72, 1.0 * 72, 44, 34, 0.95, max_lines=1).fits:
         head = c.title(spec["headline"], x=L, y=1.2, w=9.6, h=1.0, size=44, min_size=34, max_lines=1, name=name)
@@ -583,23 +489,22 @@ def _section_alt(spec, ctx, rec, c, m, variant):
     if variant == "split":
         tile = c.panel(L, 1.0, 4.6, 5.2, name="Section Tile", radius=0.2)
         cx, cy, d = L + 2.3, 3.6, 3.4
-        track = c.ring(cx, cy, d * 1.14, name="Section Track", thickness=0.018, color=c.s["accent_soft"], alpha=30,
-                       role="backdrop")[0]
-        hero = c.ring(cx, cy, d, name="!!Ring Hero", color=c.s["ring"], role="ring")[0]
-        for e in (track, hero):
-            e.container = tile.id
-        arc = c.arc(cx, cy, d * 1.14 + 0.05, 270.0, (270.0 + 360.0 * k / n) % 360 if k < n else 269.9,
-                    name="Section Progress", color=c.s["accent"], thickness=0.03) if ctx.section_count else None
+        # the chapter number in the Ring's opening (Brand Hub: the Ring frames what it holds); no track around it
+        hero = c.ring(cx, cy, d, name="!!Ring Hero", color=c.s["ring"], role="ring")[0] if c.ring_ok else None
+        if hero is not None:
+            hero.container = tile.id
+        track = None
+        arc = c.shape("rect", L + 0.5, 5.75, max(0.25, 3.6 * k / n), 0.05, name="Section Progress", role="decor",
+                      overlap_ok=True, fill=c.s["accent"], container=tile.id) if ctx.section_count else None
         num = c.text(cx - 0.95, cy - 0.62, 1.9, 1.24, number, name="Section Number", number=True, size=96, min_size=60,
                      font_role="headline_light", color=c.s["accent"], align="ctr", anchor="ctr", line_spacing=0.9,
-                     max_lines=1, autofit=False, container=hero.id) if number else None
+                     max_lines=1, autofit=False, container=hero.id if hero is not None else tile.id) if number else None
         head = c.title(spec["headline"], x=5.75, y=1.6, w=6.98, h=2.4, size=46, min_size=34, max_lines=3, name=name)
         lead = c.text(5.75, 1.6 + 2.4 + 0.3, 6.6, 1.3, spec["lead"], name="Section Lead", size=19, min_size=15,
                       color=c.s["text_secondary"], max_lines=3) if spec.get("lead") else None
         m.add(tile, "fade", "after", dur=500, level="subtle")
         m.add(hero, "zoom_fade", "with", delay=100, dur=900, scale_from=0.8, level="subtle")
-        m.add(track, "fade", "with", delay=200, dur=600)
-        m.add(arc, "wheel", "with", delay=300, dur=1100)
+        m.add(arc, "wipe", "with", direction="left", delay=300, dur=900)
         m.add(num, "fade", "with", delay=400, dur=600, level="subtle")
         m.add(head, "float_up", "with", delay=250, dur=700, level="subtle")
         m.add(lead, "fade", "after", dur=500)
@@ -607,7 +512,7 @@ def _section_alt(spec, ctx, rec, c, m, variant):
         eyebrow = c.text(L, 1.15, 6.0, 0.3, f"{number}  /  {n:02d}" if number and ctx.section_count else (number or ""),
                          name="Section Number", size=15, font_role="body_semibold", color=c.accent_text, spacing=2.0,
                          fit=False, autofit=False) if number else None
-        hero = c.ring(12.2, 1.3, 0.9, name="!!Ring Hero", color=c.s["ring"], role="ring")[0]
+        hero = c.ring(12.2, 1.3, 0.9, name="!!Ring Hero", color=c.s["ring"], role="ring")[0] if c.ring_ok else None
         # the chapter number, drawn in light at a size no slide text uses, standing on the progress rule
         numeral = c.outline_text(8.3, 1.25, R - 8.3, 3.5, number, name="Section Numeral", size=215,
                                  color=c.s["accent"] if c.dark else c.s["brand"], alpha=48 if c.dark else 60,
@@ -671,6 +576,7 @@ def statement(spec: dict, ctx: Ctx):
     if variant in ("paper", "sonar", "frost"):           # over a motion background the drawn forms step aside
         variant = rec.meta["variant"] = "ring"
     # where the words sit in each variant: (x, w, align); rule adds a lit bar, centered lifts the Ring above the words
+    ring = ring and c.ring_ok                  # 2.1: never a Cato Green Ring on a green surface
     places = {"ring": (L, 10.6 if ring else CW, "l"), "centered": (1.35, 10.63, "ctr"), "rule": (L + 0.5, 9.0, "l")}
     if not spec.get("variant"):
         # a rotated layout must hold the words: a long statement that only fits wide steps to a wider layout
@@ -687,9 +593,7 @@ def statement(spec: dict, ctx: Ctx):
         hero, echo = _hero_ring(c, "statement")
     elif ring and variant == "centered":
         hero = c.ring(6.667, 1.3, 0.85, name="!!Ring Hero", color=c.s["ring"], role="ring")[0]
-    elif ring:                                              # rule: a tone-on-tone Ring bleeding off the right edge
-        hero = c.ring(13.9, 3.75, 7.2, name="!!Ring Hero", color=c.s["ring"], alpha=40, role="ring")[0]
-        c.behind_content(hero)
+    # rule: the lit bar is the device (2.1: the faint Ring cut in half by the right edge is gone)
     if variant == "rule":
         bar = c.shape("rect", L, 1.75, 0.08, 3.3, name="Statement Bar", role="decor", overlap_ok=True, fill=c.s["accent"])
 
@@ -1277,7 +1181,7 @@ def quote(spec: dict, ctx: Ctx):
         glyph = c.text(5.867, qy - 1.45, 1.6, 1.6, "“", name="Quote Mark", role="decor", size=150, font_role="headline",
                        color=c.s["accent"], fit=False, autofit=False, line_spacing=0.8, align="ctr")
     else:
-        hero, _ = _hero_ring(c, "quote", echo=False)
+        hero = _hero_ring(c, "quote")[0] if c.ring_ok else None
         glyph = c.text(L - 0.05, qy - 1.6, 1.6, 1.75, "“", name="Quote Mark", role="decor", size=170, font_role="headline",
                        color=c.s["accent"], fit=False, autofit=False, line_spacing=0.8)
     glyph.overlap_ok = True
@@ -1290,8 +1194,10 @@ def quote(spec: dict, ctx: Ctx):
     rule = None
     if not centered:
         rule = c.shape("rect", ax, y + 0.15, 0.45, 0.03, name="Quote Rule", role="decor", overlap_ok=True,
-                       fill_raw=fx.linear([(c.s["accent"], 0, None), (c.s["brand"], 100, None)], 0),
-                       line_raw="<a:ln><a:noFill/></a:ln>")
+                       fill=c.s["accent"]) if c.strict else \
+            c.shape("rect", ax, y + 0.15, 0.45, 0.03, name="Quote Rule", role="decor", overlap_ok=True,
+                    fill_raw=fx.linear([(c.s["accent"], 0, None), (c.s["brand"], 100, None)], 0),
+                    line_raw="<a:ln><a:noFill/></a:ln>")
         ax += 0.65
     name = c.text(ax, y, 8.0 if not centered else 8.13, 0.32, spec["name"], name="Quote Name",
                   size=16, font_role="body_semibold", max_lines=1, align=align)
@@ -1299,7 +1205,7 @@ def quote(spec: dict, ctx: Ctx):
                  color=c.s["text_secondary"], max_lines=1, align=align) if role else None
     if centered:
         ry = min(6.1, y + (0.85 if role else 0.5) + 0.35)
-        hero = c.ring(6.667, ry, 0.5, name="!!Ring Hero", color=c.s["ring"], role="ring")[0]
+        hero = c.ring(6.667, ry, 0.5, name="!!Ring Hero", color=c.s["ring"], role="ring")[0] if c.ring_ok else None
     src = source_line(rec, spec.get("source"))
     m.add(glyph, "fade", "after", dur=500, level="subtle")
     m.add(q, "kinetic_word" if m.on("cinematic") else "fade", "with", delay=150, dur=700 if not m.on("cinematic") else 450,

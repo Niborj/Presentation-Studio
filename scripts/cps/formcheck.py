@@ -78,6 +78,12 @@ def spec_for(pairs: list[tuple[str, str]], look: str, dna: dict | None = None, p
 
 def check(pairs: list[tuple[str, str]], look: str, out: Path, render: bool = False, dna: dict | None = None,
           pick: int | None = None) -> dict:
+    from .compose import looks as _looks
+    from .compose.archetypes.base import STRICT_OFF
+    skipped = []
+    if _looks.get(look).strict:                  # Cato Official never deals the art-directed layouts: nothing to check
+        skipped = [f"{a}:{v}" for a, v in pairs if f"{a}:{v}" in STRICT_OFF]
+        pairs = [(a, v) for a, v in pairs if f"{a}:{v}" not in STRICT_OFF]
     spec = spec_for(pairs, look, dna, pick)
     out.mkdir(parents=True, exist_ok=True)
     p = out / f"{look}.yaml"
@@ -93,7 +99,8 @@ def check(pairs: list[tuple[str, str]], look: str, out: Path, render: bool = Fal
     asked = [(s["archetype"], s.get("variant")) for s in spec["slides"][1:-1]]
     fell_back = [f"slide {i + 2}: asked for {a}:{v}, drew {d[1] or 'the original'}" for i, ((a, v), d) in
                  enumerate(zip(asked, drawn)) if d[1] != v]
-    return {"look": look, "notes": notes, "composer": composer, "fell_back": fell_back, "out": str(out / look), "res": res}
+    return {"look": look, "notes": notes, "composer": composer, "fell_back": fell_back, "out": str(out / look), "res": res,
+            "skipped": skipped}
 
 
 def previews(pairs: list[tuple[str, str]], out: Path, pick: int | None = None, which: int = 0) -> list[Path]:
@@ -145,7 +152,8 @@ def main(argv=None) -> int:
             print(f"    previews: {n_prev} written to templates/archetypes/")
         lines = r["notes"] + r["composer"] + r["fell_back"]
         bad += len(lines)
-        print(f"[{'ok' if not lines else 'NOTES'}] {look}" + ("" if not a.render else f"  {r['out']}/slide-contact-sheet.png"))
+        print(f"[{'ok' if not lines else 'NOTES'}] {look}" + ("" if not a.render else f"  {r['out']}/slide-contact-sheet.png")
+              + (f"  ({len(r['skipped'])} art-directed layouts it never deals not checked)" if r.get("skipped") else ""))
         for l in lines:
             print("   ", l[:300])
     print("clean" if not bad else f"{bad} notes to fix")

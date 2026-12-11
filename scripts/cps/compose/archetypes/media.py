@@ -109,8 +109,11 @@ COMPONENTS = {
     "world-map": (7, 43, True, "A global private backbone, close to every user"),
     "product-features": (33, 69, False, "Product features"),
 }
-FONT_MAP = {"Poppins Medium": "Archivo Medium", "Poppins SemiBold": "Archivo SemiBold", "Poppins Light": "Inter",
-            "Poppins": "Inter", "Aptos": "Inter", "Aptos Display": "Archivo Medium"}
+FONT_MAP = {"Poppins Medium": "Archivo Medium", "Poppins SemiBold": "Archivo Medium", "Poppins Light": "Inter",
+            "Poppins": "Inter", "Aptos": "Inter", "Aptos Display": "Archivo Medium",
+            # weights the Brand Hub does not list (2.1): the nearest Hub style
+            "Archivo SemiBold": "Archivo Medium", "Inter SemiBold": "Inter", "Calibri": "Inter", "Calibri Light": "Inter",
+            "Arial": "Inter"}
 COLOR_MAP = {"light": {"158864": "128461", "38DAA8": "128461", "62E3B1": "128461", "FF715B": "FF3749", "FFC857": "FFC820",
                        "182D29": "002C28", "182E2A": "002C28", "152A26": "002C28", "9955BA": "561E9B", "55CBF2": "00D8E0",
                        "2A3033": "464646", "B5CCCB": "C8C8C8", "EFEFF0": "F0F0F0", "F6F6F7": "FFFFFF",

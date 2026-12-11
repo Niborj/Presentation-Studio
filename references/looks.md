@@ -1,9 +1,17 @@
-# Looks: fourteen visual languages inside the Brand Hub
+# Looks: fifteen visual languages inside the Brand Hub
 
 A **look** is the deck-wide art direction. Archetypes decide *what* a slide says and how
 it is laid out; the look decides how it *feels*: the atmosphere behind every slide (light,
 depth of field, texture), the materials of panels and rings, the hero compositions for
 the title and closing, and the motion personality (transitions, ambient motion, speed).
+
+**What no look changes (2.1).** Every look keeps the Cato Ring as the Brand Hub draws it: one of its four forms
+(solid disc, open ring, double ring, concentric rings), Cato Green or the Hub's green gradient, flat, whole,
+1:1 and in its official proportion (the band is 21.94% of the diameter). No look puts echo rings, out-of-focus
+rings, tunnels, bezels, construction drawings, terraces or a glow around it, and a look whose surface is green
+leaves the Ring off rather than set green on green. Type is the Hub's: Archivo Medium headlines, Inter Bold for
+supporting hierarchy, Inter Regular for body copy. `brand.ring` and `fonts.brand` fail a deck that drifts from
+either (`references/brand-system.md`).
 
 One deck uses one look. Mixing looks slide by slide breaks the art direction; vary
 archetypes instead.
@@ -12,7 +20,7 @@ archetypes instead.
 meta:
   mode: keynote
   look: momentum        # obsidian | aurora | momentum | signal | daylight | editorial | pulse | boardroom
-                        # | horizon | contour | graphite | schematic | brief | relief | none
+                        # | horizon | contour | graphite | schematic | brief | relief | official | none
 ```
 
 If you leave `look` out, the mode chooses it:
@@ -36,6 +44,9 @@ and `./cps plan` suggests the first of them the last three decks did not use: a 
 Daylight, Contour, Schematic, Boardroom and Graphite; a launch between Momentum, Pulse, Aurora, Horizon, Relief
 and Editorial.
 
+`look: official` (or `look: Cato Official`) is the Brand Hub with nothing added, for decks marketing will hold
+to the guidelines line by line. The planner never picks it by itself: ask for it by name.
+
 `look: none` gives the plain 1.0 rendering: flat template surfaces, no atmosphere. Use it
 only when a deck must match an existing flat deck.
 
@@ -44,7 +55,7 @@ only when a deck must match an existing flat deck.
 Previews: `templates/looks/<look>.png` (title, section and two content slides).
 Showcase decks: `examples/looks/` (one 19-slide story in every look) and `examples/signature/`.
 
-## The fourteen looks
+## The fifteen looks
 
 Each look leads with forms of its own: the first time the archetype appears in a deck it takes the look's form,
 when the content suits it (references/variety.md, "On request only"); later uses rotate as usual.
@@ -65,19 +76,20 @@ when the content suits it (references/variety.md, "On request only"); later uses
 | Schematic | `cycle: iso`, `converge: lock` (the isometric drawing board) |
 | Brief | `roadmap: gauge`, `cycle: rim` (where we are, at a glance) |
 | Relief | `ring_stats: dial`, `range_bars: faders`, `roadmap: groove`, `cycle: infinity`, `big_number: terraces` |
+| Cato Official | none: it keeps to the plain layouts (below) |
 
 ### Obsidian: executive calm (default for `executive`)
 
-- **Feel.** A black canvas, soft green light, glass panels, a lit hero Ring with
-  out-of-focus rings behind it. Quiet and expensive, the board-room default.
+- **Feel.** A black canvas, soft green light, glass panels and the flat Cato Ring. Quiet and expensive, the
+  board-room default.
 - **Atmosphere.**
   - Content slides: a radial bloom that moves to a different corner on every slide and a vignette.
-  - Hero slides: the green light field `aurora-green`, plus the `bokeh-hero` plate (rings at four depths, composed around the hero Ring and never inside its hole).
+  - Hero slides: the `aurora-hero` light field, green light low on the left and dark where the Ring stands.
 - **Materials.**
   - Glass panels (faint gradient body, a gradient hairline rim, soft elevation).
-  - Gradient Ring with a soft glow.
+  - The Ring flat in Cato Green.
   - Gradient hero numbers.
-- **Hero.** `ring`: the template's green title, with the Ring at the right and echo rings behind.
+- **Hero.** `ring`: a black title with the Ring at the right, whole and on its own.
 - **Motion.** Fade between content slides, reveal through black into sections, and Morph on hero moments.
 
 ### Aurora: living light (default for `pitch`)
@@ -87,20 +99,22 @@ when the content suits it (references/variety.md, "On request only"); later uses
   - Content slides: `aurora-content`, with the light kept in the corners away from text.
   - Hero slides: the streams plate `flow-lines`.
   - Slow parallax drift on the transparent plates.
-- **Hero.** `flow`: a black title.
-  - Data streams wipe in from the left and converge on the Ring at the exact point the plate's lines meet.
-  - A halo of light sits behind the Ring.
+- **Hero.** `flow`: a black title on `aurora-hero`.
+  - Data streams wipe in from the left and converge on the Ring; they fade out before they reach it, so
+    nothing crosses or traces the Ring.
 - **Motion.** Reveal transitions between content slides and an iris (circle) into sections. Speed is 1.1x.
 
 ### Momentum: cinematic keynote (default for `keynote`)
 
-- **Feel.** Every transition is a Morph, so an ambient ring and a bloom glide across the whole deck.
-  - The opening flies into a tunnel of rings.
+- **Feel.** Every transition is a Morph, so a bloom glides across the whole deck.
+  - The opening moves into a field of light.
   - Headlines get a light sweep.
   - Short statements build letter by letter.
-- **Atmosphere.** A particle network on content slides, plus a persistent thin ambient Ring (`!!Ambient Ring`) and bloom (`!!Ambient Bloom`) that change position on every slide.
-- **Hero.** `portal`: a centred composition.
-  - The camera falls into `ring-tunnel-center` (zoom from 62%) and the Ring zooms out of the vanishing point.
+- **Atmosphere.** A particle network on content slides, plus a persistent bloom (`!!Ambient Bloom`) that
+  changes position on every slide. (2.1 retired the thin ambient Ring and the ring tunnel: the Hub keeps the
+  Ring whole and in Cato Green.)
+- **Hero.** `portal`: a centred composition on `aurora-hero`.
+  - The particle field zooms in from 62% and the Ring zooms out above the headline.
   - A scrim seats the headline, which builds word by word; then light sweeps across it.
 - **Motion.** Morph flow (ADR-012) and light sweeps. Speed is 1.15x.
 - **Its own forms (1.11).** The first statement of a Momentum deck is `paper` (layers cut from the background part
@@ -114,20 +128,21 @@ when the content suits it (references/variety.md, "On request only"); later uses
   - Outline panels (dark fill, brand hairline, faint glow).
   - Glowing connectors and nodes.
   - Hub-and-spoke hubs pulse with a radar ripple loop.
-- **Hero.** `globe`: a dotted globe with a thin orbit Ring.
+- **Hero.** `globe`: the Ring frames a dotted globe.
   - Cato PoPs light up and ripple in a loop.
-  - The orbit draws itself (wheel).
+  - The globe and the Ring fade up together.
 - **Motion.** Push-left transitions (the story moves like a pipeline), with a split into sections. Speed is 0.9x, so it reads deliberate.
 
 ### Daylight: clarity on white (default for `strategy` and `training`)
 
-- **Feel.** White surfaces with soft green daylight, lifted cards with elevation, and out-of-focus light rings.
-- **Atmosphere.** `aurora-light` behind content, and `bokeh-rings-light` on heroes.
+- **Feel.** White surfaces with soft green daylight and lifted cards with elevation.
+- **Atmosphere.** `aurora-light` behind content and on heroes.
 - **Materials.**
   - Lifted cards (white with a soft Dark Pine shadow).
-  - A lifted Ring (gradient with a shadow).
+  - The Ring flat in Cato Green (no shadow: the Hub retires dimensional treatments).
   - Small accent text deepens to Moss 006F53 for AA contrast on tinted white.
-- **Hero.** `daylight`: a white title with a large lifted Ring. Sections stay green, which gives the deck a rhythm.
+- **Hero.** `daylight`: a white title with a large Ring. Sections stay green, which gives the deck a rhythm; on
+  them the Ring is left off (green on green would lose it).
 - **Motion.** Fade between slides and pan up into sections.
 
 ### Editorial: magazine restraint
@@ -152,13 +167,14 @@ when the content suits it (references/variety.md, "On request only"); later uses
 
 - **Feel.** The motion-graphics language of Cato's social videos (`references/robin-video.md`).
   - Content slides alternate pine and charcoal surfaces by chapter.
-  - Giant tone-on-tone ring super-graphics move to a new corner on every slide.
+  - (2.1 retired the giant tone-on-tone ring super-graphics: the Ring is never a ghost of itself.)
 - **Signature pieces:**
   - A ring gauge for every percentage.
   - Lists with ring bullets.
   - Statements that rise word by word from a mask.
   - A chapter eyebrow ("02 · HOW IT WORKS") and a glowing progress line.
-- **Hero.** `super`: the giant Ring *is* the title's hero Ring, the headline anchored low; Morph carries the Ring onward.
+- **Hero.** `super`: a giant Cato Green Ring on Dark Pine, the headline anchored low; it drifts slowly while
+  the slide is up.
 - **Motion.** Iris (circle) cuts on hero, section, opening and closing moments; push for a shift of subject; wipe for data.
 
 ### Horizon: vision and kick-offs
@@ -166,16 +182,16 @@ when the content suits it (references/variety.md, "On request only"); later uses
 - **Feel.** A black canvas with dawn light on a low horizon. Made for vision talks, kick-offs, annual plans
   and launches: "here is what comes next".
 - **Atmosphere.**
-  - Title and closing: the `horizon-dawn` plate, a lit horizon line and a dark ground. The ground hides the
-    lower half of the hero Ring, so the Ring sits half risen like a sun.
+  - Title and closing: the `horizon-dawn` plate, a lit horizon line and a dark ground. The whole Ring stands
+    above the horizon (2.1: the Hub lets a crop reveal the Ring, never hide half of it behind the ground).
   - Content slides: `horizon-content` (dawn light low on the right) and a thin lit horizon arc
     (`!!Ambient Horizon`) under the footer text. It climbs a little on every slide (18 steps at most), and it
     keeps its name, so when a cut is a Morph the horizon rises in front of the audience.
   - Sections, statements and quotes get the low dawn light only: a Ring in front of a hard horizon would read
     as a sun on the wrong side of it.
-- **Materials.** Glass panels, gradient Ring with glow, gradient numbers.
+- **Materials.** Glass panels, the flat Cato Green Ring, gradient numbers.
 - **Hero.** `horizon`: headline top left, presenter on the ground below the horizon.
-  - The horizon opens from the middle (split), the dawn fades up, and the Ring rises 1.5in into place.
+  - The horizon opens from the middle (split), the dawn fades up low on the ground, and the Ring rises into place.
 - **Motion.** Pan up for a shift of subject and into sections, push for sequences, fade through black on hero
   moments. Statements rise word by word.
 
@@ -186,13 +202,12 @@ when the content suits it (references/variety.md, "On request only"); later uses
 - **Atmosphere.**
   - Every content slide sits on the Hub's Dark Pine (`rhythm: pine`), with the `contour-corner` plate: a summit
     just off the bottom-right corner whose lines cross only that corner.
-  - Title and closing: `contour-field`, faint far contours that stay right of the headline.
+  - Title and closing: `contour-field`, faint terrain lines that stay right of the headline.
   - Sections are green (the Hub gradient) for rhythm.
-- **Lines, not distortion.** Contours are perfect circles. They crowd on the steep left side and open out to
-  the right because each circle's centre moves, never because a ring is squashed (the Hub forbids distorting
-  the Ring). The second contour is the index contour, brighter, as on a survey map.
-- **Hero.** `contour`: the Ring at right with four native contours around it. The Ring zooms in, the
-  contours draw outward one after another (wheel) and then drift apart slowly in parallax.
+- **Terrain, not rings.** 2.1: the contours are irregular terrain lines, as on a survey map, so none of them
+  reads as a copy of the Ring or a distorted one.
+- **Hero.** `contour`: the flat Ring at right, standing on the terrain. It fades and zooms in; nothing is drawn
+  around it.
 - **Motion.** Zoom into the first content slide, iris (circle) into sections and out at the close, reveal for
   a shift of subject.
 
@@ -206,10 +221,8 @@ when the content suits it (references/variety.md, "On request only"); later uses
   - A quarter of a precision bezel (`!!Ambient Bezel`) turns in the top-right corner, pivoting on the corner.
 - **Materials.** `metal` panels: Hub greys falling from a lit top edge to black, a bright rim along the top,
   a deep soft shadow. Satin metal, not chrome, and never a bevel.
-- **Hero.** `graphite`: the Ring inside a precision bezel (72 fine ticks, 12 major), with a rim of Highlight
-  Green along its top-left edge where the Ring's own gradient is lit. The bezel wheels in and then turns
-  for as long as the slide is up. Its pattern repeats every 30 degrees, so each 30-degree turn loops without a
-  seam.
+- **Hero.** `graphite`: the flat Ring alone on the graphite sheen. (2.1 took the bezel and rim light off the
+  hero Ring: the Hub keeps the Ring free of frames; the bezel stays in the corner of content slides.)
 - **Motion.** Push up for a shift of subject, split into sections, fade through black on hero moments.
   Statements fade in as a whole.
 
@@ -221,9 +234,8 @@ when the content suits it (references/variety.md, "On request only"); later uses
   registration marks in the corners. Sections stay green for rhythm.
 - **Materials.** `drafted` panels: white paper with a whisper of grey at the foot, a Cato Green hairline
   border and the lightest lift. On a green section they fall back to glass.
-- **Hero.** `schematic`: the Ring set out as a construction drawing, drawn the way a draughtsman would:
-  centre lines wipe in, the dashed construction circle draws itself and keeps turning slowly, its 12 ticks
-  appear, then the Ring, then a dimension line with extension lines across its diameter.
+- **Hero.** `schematic`: the flat Ring on the drafting sheet. (2.1 retired the construction drawing over the
+  Ring: centre lines, dimension lines and a dashed circle around it read as a modified Ring.)
 - **Motion.** Wipe for a shift of subject and for data, push for sequences, reveal into sections.
 
 ### Brief: made to be read
@@ -252,28 +264,48 @@ when the content suits it (references/variety.md, "On request only"); later uses
   first `roadmap` a groove pressed into the surface, the first `cycle` a figure eight (`infinity`) and the first
   `big_number` ripple terraces (`Look.variants`); later uses rotate as in any look. Off switches in
   `switchboard` are pressed wells with a raised knob.
-- **Hero.** `relief`: the Ring lifted on four ripple terraces, each 0.84 of the one below. The terraces press up
-  from the outside in on the 250 ms beat, the Ring lands, then the terraces breathe (3%, 5.2 s) for good.
+- **Hero.** `relief`: the flat Ring on the moulded surface. (2.1 retired the ripple terraces under it: the Hub
+  retires dimensional treatments of the Ring.)
 - **Motion.** Fades between content slides, reveal for a shift of subject, push for sequences. No word builds.
+
+### Cato Official: the Brand Hub, nothing added (ask for it by name)
+
+- **Feel.** Exactly what catonetworks.com/company/brand shows: Black, White and Cato Green, the flat Cato Green
+  Ring in its official proportion, Archivo and Inter. No derivation and no art direction of its own. For decks
+  marketing will check against the guidelines, and for anyone told "keep it on brand".
+- **Surfaces.** Black for content, title, closing, statements and quotes; Cato Green (the Hub's gradient) for
+  sections, where the Ring is left off.
+- **Type.** Three styles only (`core.set_strict_type`): Archivo Medium for every headline and number, Inter Bold
+  for every label, kicker and supporting line, Inter Regular for body copy. `fonts.brand` fails anything else.
+- **Materials.** Flat colour throughout: no glass, glow, bloom, vignette, plates, particles, gradients other than
+  the Hub's two, shadows or 3D. A last pass (`fx.flatten`) turns any other gradient into its main colour, and
+  `brand.flat` fails a shape that still carries an effect.
+- **Layouts.** The plain layouts of every kind. The art-directed forms (isometric, glass, terraces, dials,
+  seals and the rest in `archetypes.base.STRICT_OFF`) are never dealt; asking for one by name warns and draws the
+  plain layout.
+- **Hero.** `official`: headline left, the Ring right, whole and flat in Cato Green.
+- **Motion.** Fades only: every entrance fades and every cut is a fade. Living diagrams keep their structure but
+  no packets or halos run.
 
 ## Transition vocabulary by look
 
 The planner (`references/animation-rules.md`) names what each cut means; the look decides how it looks. Morph always wins when something genuinely travels.
 
-| cut | obsidian | aurora | momentum | signal | daylight | editorial | pulse | boardroom | horizon | contour | graphite | schematic | brief | relief |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| content | fade | reveal | Morph flow | fade | fade | fade | fade | fade | fade | fade | fade | fade | fade | fade |
-| shift (new kind of idea) | reveal | pan up | Morph flow | push | reveal | wipe | push | reveal | pan up | reveal | push up | wipe | fade | reveal |
-| open (after a hero) | fade | fade | zoom | split | pan up | fade | circle | fade | pan up | zoom | reveal | reveal | fade | fade |
-| sequence (steps, phases) | push | push | push | push | push | wipe | push | push | push | push | push | push | wipe | push |
-| data | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe |
-| hero (statement, quote, number) | fade through black | fade | fade through black | fade through black | fade | fade through black | circle | fade through black | fade through black | fade | fade through black | fade | fade | fade |
-| section | reveal through black | circle | zoom | split | pan up | fade through black | circle | reveal through black | pan up | circle | split | reveal | fade | fade |
-| close | fade through black | circle | circle | fade | fade | fade through black | circle | fade through black | fade through black | circle | fade through black | fade | fade | fade |
+| cut | obsidian | aurora | momentum | signal | daylight | editorial | pulse | boardroom | horizon | contour | graphite | schematic | brief | relief | official |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| content | fade | reveal | Morph flow | fade | fade | fade | fade | fade | fade | fade | fade | fade | fade | fade | fade |
+| shift (new kind of idea) | reveal | pan up | Morph flow | push | reveal | wipe | push | reveal | pan up | reveal | push up | wipe | fade | reveal | fade |
+| open (after a hero) | fade | fade | zoom | split | pan up | fade | circle | fade | pan up | zoom | reveal | reveal | fade | fade | fade |
+| sequence (steps, phases) | push | push | push | push | push | wipe | push | push | push | push | push | push | wipe | push | fade |
+| data | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | wipe | fade |
+| hero (statement, quote, number) | fade through black | fade | fade through black | fade through black | fade | fade through black | circle | fade through black | fade through black | fade | fade through black | fade | fade | fade | fade |
+| section | reveal through black | circle | zoom | split | pan up | fade through black | circle | reveal through black | pan up | circle | split | reveal | fade | fade | fade |
+| close | fade through black | circle | circle | fade | fade | fade through black | circle | fade through black | fade through black | circle | fade through black | fade | fade | fade | fade |
 
 ## What a look never changes
 
-- Brand rules: palette, Archivo/Inter, the flat 2D Ring (no 3D, no bevels), the logo and the footer.
+- Brand rules: palette, Archivo/Inter in the Hub's weights, the flat 2D Ring in Cato Green and its official
+  proportion (no 3D, no bevels, no echoes or frames), the logo and the footer.
 - The grid, safe areas, archetype layouts, text fitting and QA thresholds.
 - Facts and sources. A look adds no content.
 - Explicit choices in the spec: a slide's `surface`, `transition` or `motion` always wins over the look.

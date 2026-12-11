@@ -234,10 +234,9 @@ def depth(w: float, h: float, dark: bool, accent: str | None = None, glow_ok: bo
 
 
 def ring_fill(hex_: str, alpha: float | None = None) -> str:
-    """The Hub's 'green gradient application' of the flat Ring: light from the top left, no bevel."""
-    gs = (f'<a:gs pos="0">{tint(hex_, 80, 20, alpha)}</a:gs><a:gs pos="55000">{tint(hex_, 100, 0, alpha)}</a:gs>'
-          f'<a:gs pos="100000">{tint(hex_, 70, 0, alpha)}</a:gs>')
-    return f'<a:gradFill flip="none" rotWithShape="1"><a:gsLst>{gs}</a:gsLst><a:lin ang="2700000" scaled="0"/></a:gradFill>'
+    """A ring-shaped part's fill: flat (2.1). The Ring is never lit or shaded - the Hub retired every dimensional
+    treatment - and a diagram mark shaped like it is not either. The Hub's own gradient is canvas.HUB_GRADIENT."""
+    return f'<a:solidFill>{tint(hex_, 100, 0, alpha)}</a:solidFill>'
 
 
 def light_point(hex_: str) -> str:
@@ -245,3 +244,50 @@ def light_point(hex_: str) -> str:
     return radial([(hex_, 0, None), (hex_, 100, None)]).replace(
         f'<a:gs pos="0"><a:srgbClr val="{hex_}"></a:srgbClr></a:gs>',
         f'<a:gs pos="0">{tint(hex_, 40, 60)}</a:gs>', 1)
+
+
+# ------------------------------------------------------------------ 2.1: Cato Official
+HUB_GRADIENTS = ({"128461", "00392F"}, {"474747", "000000"})
+
+
+def flatten(tree) -> int:
+    """The Cato Official look's last pass over a slide: flat Brand Hub colour and nothing else. A gradient that is not
+    one of the Hub's two becomes its most opaque colour (a wash or glow with no stop above 50% goes), every effect
+    (glow, shadow, soft edge, reflection) and any 3D is removed. Returns the number of changes."""
+    from lxml import etree
+    A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+    n = 0
+    for grad in list(tree.iter(f"{A}gradFill")):
+        parent = grad.getparent()
+        if parent is None or etree.QName(parent).localname in ("bgPr", "rPr", "defRPr"):
+            continue
+        stops = []
+        for gs in grad.iter(f"{A}gs"):
+            clr = gs.find(f"{A}srgbClr")
+            if clr is None:
+                continue
+            a = clr.find(f"{A}alpha")
+            stops.append((clr.get("val").upper(), int(a.get("val")) if a is not None else 100000))
+        cols = {c for c, _ in stops}
+        if not stops or any(cols <= g for g in HUB_GRADIENTS):
+            continue
+        col, alpha = max(stops, key=lambda t: t[1])
+        if alpha < 50000:
+            new = etree.SubElement(parent, f"{A}noFill")
+        else:
+            new = etree.SubElement(parent, f"{A}solidFill")
+            clr = etree.SubElement(new, f"{A}srgbClr", val=col)
+            if alpha < 100000:
+                etree.SubElement(clr, f"{A}alpha", val=str(alpha))
+        parent.remove(new)
+        parent.replace(grad, new)
+        n += 1
+    for eff in list(tree.iter(f"{A}effectLst")):
+        for child in list(eff):
+            eff.remove(child)
+            n += 1
+    for tag in ("scene3d", "sp3d"):
+        for el in list(tree.iter(f"{A}{tag}")):
+            el.getparent().remove(el)
+            n += 1
+    return n

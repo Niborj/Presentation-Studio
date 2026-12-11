@@ -44,17 +44,17 @@ Motion:
 
 | reference technique | how the studio does it natively | where |
 |---|---|---|
-| Morph on every transition; background shapes glide (Malika, Multipurpose) | Morph flow: a persistent `!!Ambient Ring` and `!!Ambient Bloom` change position on every slide, and every plain transition becomes Morph | look `momentum`, `deck.finalize` |
+| Morph on every transition; background shapes glide (Malika, Multipurpose) | Morph flow: a persistent `!!Ambient Bloom` changes position on every slide, and every plain transition becomes Morph (the ambient ring was retired in 2.1) | look `momentum`, `deck.finalize` |
 | Soft radial light behind content | radial-gradient bloom ellipse fading to 0 alpha by 68% (no visible edge) | `looks.atmosphere`, `fx.radial` |
 | Vignette | radial vignette rectangle (the film grain that came with it was removed in 1.26: no texture over slides) | all dark looks |
-| Out-of-focus shapes for depth of field | pre-blurred ring plates at four depths. Native soft edge on thin donuts erased them in PowerPoint renders, so true optical blur is baked into transparent PNGs | `brand/plates.py` `bokeh-*` |
+| Out-of-focus shapes for depth of field | was: pre-blurred ring plates at four depths. Retired in 2.1: the Brand Hub keeps the Ring sharp and whole; depth now comes from the light fields (`aurora-hero`) | `brand/plates.py` |
 | Glass cards over imagery (Travient, i9) | glass material (gradient body, gradient rim, soft elevation) and a photo glass card | `fx.glass`, `photo_split` |
 | Giant watermark numerals | an editorial folio. Full-size watermarks behind content read as clutter in our renders, so only section numbers stay huge | look `editorial` |
 | Featured tier raised above the rest | recommended option raised, lit from inside, with a pill | `options` |
 | Bento / mixed tiles | 2-6 tile bento grid, one feature tile with brand light and a ring | `bento` |
 | World maps with glowing nodes | dotted-globe plate, native glowing PoPs with looping radar ripples, routes that draw in | `globe`, Signal title |
 | Particle networks, line fields | `particles`, `flow-lines` plates; the streams converge on the Ring | Signal, Aurora |
-| Ring tunnels / portals (keynote openers) | `ring-tunnel-center` plate with a zoom from 62% and the Ring flying out of it | Momentum title |
+| Ring tunnels / portals (keynote openers) | was: a ring tunnel plate. Retired in 2.1 (the Hub does not repeat the Ring as a pattern); the Momentum opener zooms into a field of light and the Ring comes out of it | Momentum title |
 | Device mockups for product screens | native laptop / phone / browser built from shapes, with screen glare and the Hub neutral gradient | `device` |
 | Pagination dots (Travient) | section progress dots, top right | content slides in sectioned decks |
 | Camera push-in (zoom decks) | two slides; Morph scales the focus tile to fill the frame while the others rush out of shot | `zoom_focus` |

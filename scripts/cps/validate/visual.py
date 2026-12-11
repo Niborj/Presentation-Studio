@@ -431,6 +431,125 @@ def check_brand_colors(pptx: Path) -> list[Check]:
                   f"{len(bad)} off-palette colours used", [f"#{k} x{v}" for k, v in bad.most_common(10)])]
 
 
+# ------------------------------------------------------------------ 2.1: the Cato Ring and flat colour (Brand Hub)
+# The Ring's four official forms and their band (fraction of the diameter): foundational 21.94%; double 6.85% with
+# a 7.26% gap (inner band 9.54% of its own diameter); concentric 4.05% / 4.45% gap (4.88%, 6.14% inner bands).
+RING_ADJ = (21940, 6850, 9543, 4050, 4880, 6136)
+RING_MARK_MAX = 12000           # a diagram mark (progress ring, status dot, gauge) stays thinner than the Ring
+HUB_GRADIENTS = ({"128461", "00392F"}, {"474747", "000000"})
+RETIRED_PLATES = ("bokeh-", "ring-tunnel", "topo-rings")
+_A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+_P = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
+
+
+def _sp_facts(sp) -> dict:
+    """What the Ring check needs of one p:sp: its geometry, box, adjust value, fill and effects."""
+    geo = sp.find(f".//{_A}prstGeom")
+    nv = sp.find(f"{_P}nvSpPr/{_P}cNvPr")
+    sppr = sp.find(f"{_P}spPr")
+    off = sppr.find(f"{_A}xfrm/{_A}off") if sppr is not None else None
+    ext = sppr.find(f"{_A}xfrm/{_A}ext") if sppr is not None else None
+    gd = geo.find(f"{_A}avLst/{_A}gd") if geo is not None else None
+    adj = int(gd.get("fmla").split()[-1]) if gd is not None and gd.get("fmla", "").startswith("val") else 25000
+    fill = None
+    if sppr is not None:
+        for kind in ("solidFill", "gradFill", "blipFill", "noFill", "pattFill"):
+            el = sppr.find(f"{_A}{kind}")
+            if el is not None:
+                fill = (kind, el)
+                break
+    eff = sppr.find(f"{_A}effectLst") if sppr is not None else None
+    return {"prst": geo.get("prst") if geo is not None else None, "name": nv.get("name", "") if nv is not None else "",
+            "x": int(off.get("x")) / 914400 if off is not None else 0, "y": int(off.get("y")) / 914400 if off is not None else 0,
+            "w": int(ext.get("cx")) / 914400 if ext is not None else 0, "h": int(ext.get("cy")) / 914400 if ext is not None else 0,
+            "adj": adj, "fill": fill, "effects": [c.tag.split("}")[1] for c in eff] if eff is not None else [],
+            "d3": sppr is not None and (sppr.find(f"{_A}scene3d") is not None or sppr.find(f"{_A}sp3d") is not None)}
+
+
+def _fill_colours(fill) -> tuple[str, set, bool]:
+    """(kind, colours, translucent) of a fill element."""
+    if fill is None:
+        return "none", set(), False
+    kind, el = fill
+    cols = {c.get("val").upper() for c in el.iter(f"{_A}srgbClr")}
+    alpha = any(int(a.get("val")) < 100000 for a in el.iter(f"{_A}alpha"))
+    return kind, cols, alpha
+
+
+def check_ring(pptx: Path, manifest: dict, strict: bool = False) -> list[Check]:
+    """brand.ring: every Ring on every slide is one of the Brand Hub's forms - its official band, 1:1, Cato Green
+    (flat, or the Hub's green gradient), opaque, with no glow, shadow, soft edge, bevel or 3D; its centre on the slide;
+    and on a surface it stands out from (2.4:1). Every other ring shape is a diagram mark: no wider than 12% of its
+    diameter, flat, without effects. No retired ring plate (out-of-focus rings, ring tunnel) appears.
+    brand.flat (strict decks, the Cato Official look): no gradient but the Hub's two, no effect, no 3D anywhere."""
+    from pptx import Presentation
+    from ..core import mix
+    prs = Presentation(str(pptx))
+    by_index = {s["index"]: s for s in manifest["slides"]}
+    bad, flat_bad, n_ring, n_mark = [], [], 0, 0
+    for i, slide in enumerate(prs.slides, start=1):
+        ms = by_index.get(i, {})
+        metas = {e["name"]: e.get("meta") or {} for e in ms.get("elements", [])}
+        for e in ms.get("elements", []):
+            plate = (e.get("meta") or {}).get("plate", "")
+            if plate.startswith(RETIRED_PLATES):
+                bad.append(f"slide {i}: retired ring plate {plate}")
+        try:
+            b = surface(ms.get("surface") or manifest.get("theme", "dark"))["background"]
+            bg = b["solid"] if "solid" in b else mix(b["gradient"][0], b["gradient"][1], 0.5)
+        except KeyError:
+            bg = "000000"
+        for sp in slide.shapes._spTree.iter(f"{_P}sp"):
+            f = _sp_facts(sp)
+            kind, cols, translucent = _fill_colours(f["fill"])
+            if strict:
+                if kind == "gradFill" and not any(cols == g or cols <= g for g in HUB_GRADIENTS) and \
+                        not (metas.get(f["name"]) or {}).get("plate"):
+                    flat_bad.append(f"slide {i}: '{f['name']}' gradient {'/'.join(sorted(cols))}")
+                if f["effects"] or f["d3"]:
+                    flat_bad.append(f"slide {i}: '{f['name']}' {'3D' if f['d3'] else '/'.join(f['effects'])}")
+            if f["prst"] == "blockArc":
+                if f["effects"] or f["d3"]:
+                    bad.append(f"slide {i}: ring segment '{f['name']}' carries {'/'.join(f['effects']) or '3D'}")
+                continue
+            if f["prst"] != "donut":
+                continue
+            meta = metas.get(f["name"], {})
+            brand = meta.get("ring") == "brand" or f["adj"] > RING_MARK_MAX + 100
+            where = f"slide {i}: '{f['name']}'"
+            if not brand:
+                n_mark += 1
+                if f["effects"] or f["d3"]:
+                    bad.append(f"{where} (a diagram mark) carries {'/'.join(f['effects']) or '3D'}")
+                continue
+            n_ring += 1
+            if not any(abs(f["adj"] - a) <= max(60, a * 0.02) for a in RING_ADJ):
+                bad.append(f"{where} band {f['adj'] / 1000:.2f}% is not an official Ring proportion")
+            if abs(f["w"] - f["h"]) > 0.01:
+                bad.append(f"{where} is stretched ({f['w']:.2f} x {f['h']:.2f}in)")
+            if kind == "solidFill" and cols != {"128461"} or kind == "gradFill" and not cols <= {"128461", "00392F"} \
+                    or kind not in ("solidFill", "gradFill", "blipFill"):
+                bad.append(f"{where} is {'/'.join(sorted(cols)) or kind}, not Cato Green")
+            if translucent:
+                bad.append(f"{where} is translucent")
+            if f["effects"] or f["d3"]:
+                bad.append(f"{where} carries {'/'.join(f['effects']) or '3D'}")
+            cx, cy = f["x"] + f["w"] / 2, f["y"] + f["h"] / 2
+            if not (0 <= cx <= 13.333 and 0 <= cy <= 7.5):
+                bad.append(f"{where} has its centre off the slide, so its silhouette is lost")
+            if contrast("128461", bg) < 2.4:
+                bad.append(f"{where} stands on a green surface (#{bg}) where it vanishes")
+    out = [Check("brand.ring", "fail" if bad else "pass",
+                 f"{n_ring} Cato Ring{'s' if n_ring != 1 else ''} in the Brand Hub's form (official band, 1:1, flat Cato "
+                 f"Green, no effects, on a surface it stands out from); {n_mark} diagram ring marks flat and under 12%"
+                 if not bad else f"{len(bad)} Ring problems: the Ring must stay in the Brand Hub's form", bad[:20])]
+    if strict:
+        out.append(Check("brand.flat", "fail" if flat_bad else "pass",
+                         "Cato Official: flat Brand Hub colour throughout (only the Hub's gradients, no effects or 3D)"
+                         if not flat_bad else f"{len(flat_bad)} shapes are not flat Brand Hub colour", flat_bad[:20]))
+    return out
+
+
 def _rel_lum(rgb):
     import numpy as np
     c = rgb / 255.0

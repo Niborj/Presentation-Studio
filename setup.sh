@@ -20,8 +20,8 @@ if [[ "$1" != "--no-fonts" ]]; then
 fi
 echo "== Build brand base template and icon library from the official template"
 ( cd scripts && ../.venv/bin/python -m cps.brand.build_base && ../.venv/bin/python -m cps.brand.extract_icons >/dev/null )
-if [ ! -f assets/plates/bokeh-hero.png ]; then
-  echo "== Brand plates (light fields, depth-of-field rings, textures) - about a minute"
+if [ ! -f assets/plates/aurora-hero.jpg ]; then
+  echo "== Brand plates (light fields, flow lines, terrain, textures) - about a minute"
   ( cd scripts && ../.venv/bin/python -m cps.brand.plates >/dev/null )
 fi
 

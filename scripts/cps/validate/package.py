@@ -160,15 +160,35 @@ def check_package(path: Path, expect_masters: int = 2) -> list[Check]:
     return out
 
 
+# The Brand Hub's type (catonetworks.com/company/brand/#type): Archivo and Inter in the weights it lists - Light, Regular,
+# Medium and Bold (Bold is written as the family with b="1"). A strict deck (the Cato Official look) sets only the Hub's
+# three styles: Archivo Medium, Inter Bold and Inter Regular.
+HUB_FACES = {"Archivo", "Archivo Light", "Archivo Medium", "Archivo Bold", "Inter", "Inter Light", "Inter Medium", "Inter Bold"}
+STRICT_FACES = {"Archivo Medium", "Inter"}
+
+
 def fonts_used(path: Path) -> Counter:
+    """Every face a deck names: Latin runs and defaults, bullet fonts, and complex-script faces on slides and charts.
+    Theme <a:font script=...> entries are script fallbacks, not choices, and are not counted."""
     z = zipfile.ZipFile(path)
     c = Counter()
     for n in z.namelist():
         if re.match(r"ppt/(slides|slideLayouts|slideMasters|theme|charts)/[^/]+\.xml$", n):
-            # Latin faces only: theme <a:font script=...> entries are script fallbacks, not choices
-            for f in re.findall(rb'<a:latin typeface="([^"+][^"]*)"', z.read(n)):
-                c[f.decode()] += 1
+            x = z.read(n)
+            pats = [rb'<a:latin typeface="([^"+][^"]*)"', rb'<a:buFont typeface="([^"+][^"]*)"']
+            if re.match(r"ppt/(slides|charts)/", n):
+                pats.append(rb'<a:cs typeface="([^"+][^"]*)"')
+            for pat in pats:
+                for f in re.findall(pat, x):
+                    c[f.decode()] += 1
     return c
+
+
+def italics_used(path: Path) -> int:
+    """Italic runs on slides: the Hub lists no italic style."""
+    z = zipfile.ZipFile(path)
+    return sum(len(re.findall(rb'<a:(?:rPr|defRPr|endParaRPr)[^>]* i="1"', z.read(n))) for n in z.namelist()
+               if re.match(r"ppt/slides/[^/]+\.xml$", n))
 
 
 def installed_fonts() -> set[str]:
@@ -197,14 +217,20 @@ def installed_fonts() -> set[str]:
     return names
 
 
-def check_fonts(path: Path, allowed: set[str]) -> list[Check]:
+def check_fonts(path: Path, allowed: set[str], strict: bool = False) -> list[Check]:
+    """fonts.brand fails on any face outside the Hub's families and weights (no SemiBold, no Arial bullets, no italics);
+    on a strict deck, on any face but the Hub's three styles."""
     used = fonts_used(path)
     inst = installed_fonts()
-    off_brand = {f: n for f, n in used.items() if f not in allowed and f not in ("Arial",)}
+    faces = STRICT_FACES if strict else HUB_FACES          # `allowed` (the token faces) is a subset of HUB_FACES
+    off_brand = {f: n for f, n in used.items() if f not in faces}
+    italic = italics_used(path)
     missing = [f for f in used if f not in inst]
-    out = [Check("fonts.brand", "warn" if off_brand else "pass",
-                 "only Archivo / Inter in slides, layouts, masters and charts" if not off_brand else f"non-brand fonts referenced: {sorted(off_brand)}",
-                 sorted(off_brand)[:10]),
+    what = "Archivo Medium, Inter Bold and Inter Regular only (the Hub's type hierarchy)" if strict else \
+        "only Archivo and Inter, in the weights the Brand Hub lists, in slides, layouts, masters and charts"
+    bad = [f"{f} x{n}" for f, n in sorted(off_brand.items())] + ([f"italic runs x{italic}"] if italic else [])
+    out = [Check("fonts.brand", "fail" if bad else "pass",
+                 what if not bad else f"type outside the Brand Hub: {', '.join(bad[:6])}", bad[:10]),
            Check("fonts.installed", "fail" if missing else "pass",
                  "every referenced font is installed - no substitution in this render" if not missing else f"fonts PowerPoint will substitute: {missing}",
                  missing)]

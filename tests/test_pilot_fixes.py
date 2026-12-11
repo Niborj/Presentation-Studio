@@ -504,7 +504,7 @@ def test_one_row_of_lamps_is_as_tall_as_its_words(tmp_path):
     res, els, _ = _sample(tmp_path, "switchboard", "lamps", 0, name="lamps")
     tile, text = els["Control 2 Tile"], els["Control 2 Text"]
     empty = tile["y"] + tile["h"] - (text["y"] + text["text_h"])
-    assert empty < 0.75 and els["Control 1 Title"]["size_pt"] >= 19
+    assert empty < 0.75 and els["Control 1 Title"]["size_pt"] >= 17      # 2.1: Inter Bold sets wider than SemiBold did
     assert res["summary"]["fail"] == 0
 
 

@@ -54,18 +54,15 @@ def test_a_plan_runs_down_its_spine_into_the_ask():
     assert "Step 3 Path" not in no_ask and "Step 2 Path" in no_ask
 
 
-def test_each_pillar_mark_carries_its_own_light():
-    """The rows of pillars: each concentric mark lights one ring (outer, middle, inner), and a point of light now
-    circles that ring, so the marks are alive and tell the pillars apart."""
+def test_each_pillar_mark_is_the_hubs_concentric_rings():
+    """The rows of pillars: each mark is the Brand Hub's multiple concentric rings (its form for core pillars), all
+    Cato Green. 2.1: no band is lit in another colour and no point of light circles it."""
     pills = [{"title": t, "text": "Synthetic text for the pillar."} for t in ("Visibility", "Context", "Control")]
     els = _names(_slide({"archetype": "pillars", "variant": "rows", "headline": "Three *pillars*", "pillars": pills}))
     for i in (1, 2, 3):
-        lights = [e for n, e in els.items() if f"Pillar {i} Light" in n]
-        outer = els[f"Pillar {i} Ring 1"]
-        assert lights, i
-        cx, cy = outer.x + outer.w / 2, outer.y + outer.h / 2
-        for e in lights:                                       # it rides inside the mark, not out on the slide
-            assert abs(e.x + e.w / 2 - cx) <= outer.w / 2 and abs(e.y + e.h / 2 - cy) <= outer.h / 2
+        assert not [n for n in els if f"Pillar {i} Light" in n], i
+        bands = [e for n, e in els.items() if n.startswith(f"Pillar {i} Ring ")]
+        assert len(bands) == 3 and all(e.fill == "128461" and e.meta.get("ring") == "brand" for e in bands), i
 
 
 CHAPTERS = ["Why the network got in the way", "What one platform changes", "What we ask of you"]

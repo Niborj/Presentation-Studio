@@ -6,7 +6,7 @@ animates them, and checks its own work in PowerPoint before it hands the file ov
 
 It is a Claude Skill for Cato Networks employees. You do not need to know how to code to use it.
 
-![Fourteen looks](templates/looks/overview.png)
+![Fifteen looks](templates/looks/overview.png)
 
 ## What you can ask for
 
@@ -18,6 +18,7 @@ Open Claude Code in a folder that has this skill and type what you need, the way
 - "Restyle this old deck to the 2026 brand. Keep every screenshot."
 - "Here is our RFP answer in Word. Give me the slides to present it."
 - "The pilot finished on Friday. Build the readout for their steering group."
+- "Use the Cato Official template. Marketing will check it against the brand guidelines."
 - "I need a QBR for this account. The numbers are in the spreadsheet."
 
 You can attach PDFs, Word files, PowerPoint decks, spreadsheets, Markdown, screenshots and photos. Claude reads
@@ -59,9 +60,10 @@ Every shape, chart and line of text in the deck is a real PowerPoint object. Cli
 
 A deck that looks like last week's deck reads as a template. The studio works to avoid that:
 
-- **Fourteen looks.** Each is a complete art direction: Obsidian for boards, Aurora for pitches, Momentum for
-  keynotes, Signal for architecture, Daylight for strategy, Boardroom for banks, Brief for pre-reads, and
-  seven more. Claude picks one that suits your audience and that your recent decks did not use.
+- **Fifteen looks.** Fourteen are complete art directions: Obsidian for boards, Aurora for pitches, Momentum
+  for keynotes, Signal for architecture, Daylight for strategy, Boardroom for banks, Brief for pre-reads, and
+  seven more. Claude picks one that suits your audience and that your recent decks did not use. The fifteenth,
+  **Cato Official**, is the Brand Hub with nothing added; Claude uses it only when you ask for it.
 - **Many layouts per slide type.** There are 133 kinds of slide and 372 ways to draw them. A roadmap can be a
   track, a winding road, a racetrack or a dial. A table can be a grid, a ledger, a scorecard or a set of
   cards. A risk register can be cards or a heat map, a requirement list a sheet of ticks or a row of gates. Each deck is dealt its own set of layouts, chosen from the ones that fit your content and away from
@@ -88,6 +90,7 @@ as machine-written, and will not call a deck ready while any of it remains.
 | "Keep slide 9 exactly as it is" | pins that slide's layout |
 | "Shorter. Twelve slides." | replans the story to fit |
 | "This is for a bank" | calmer motion and light, fewer effects |
+| "Use the Cato Official template" | the Brand Hub exactly: Black, White, Cato Green, the flat Ring, Archivo and Inter, plain fades |
 | "Add speaker notes" | notes written to be spoken, per slide |
 
 ## Install (macOS, once)
@@ -167,7 +170,7 @@ The command line, for when you want to drive it yourself:
 outputs. `--reshuffle` deals the deck new layouts. `forms` checks every plug-in layout in every look.
 
 **Adding a layout** is one function in one file: see `references/authoring-forms.md`. A new layout joins the
-rotation as soon as its file exists, and `./cps forms` tells you whether it is clean in all fourteen looks.
+rotation as soon as its file exists, and `./cps forms` tells you whether it is clean in all fifteen looks.
 `references/variety.md` explains how layouts and style choices are dealt, and `CHANGELOG.md` has the history.
 
 **Sharing a history.** Point `CPS_HISTORY` at a shared file and a whole team's decks steer away from each

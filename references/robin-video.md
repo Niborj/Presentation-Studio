@@ -12,7 +12,7 @@ Nothing is copied from those projects into decks: the elements are re-implemente
 
 | Robin-Video element | In the studio (native, editable) | Where |
 |---|---|---|
-| Ring super-graphics: giant tone-on-tone open rings cropped by the frame (`.ring--super`) | `looks.super_rings()`: two nested shaded bands that move to a new corner on every slide and drift slowly | Pulse look (every content and hero slide) |
+| Ring super-graphics: giant tone-on-tone open rings cropped by the frame (`.ring--super`) | Retired in 2.1 (the Brand Hub keeps the Ring Cato Green, never a tone-on-tone ghost). What remains: the giant Cato Green Ring of the Pulse title, and the Ring cropped by the right edge beside a ring list | Pulse title, `ring_list` |
 | Backgrounds `.bg-pine`, `.bg-green`, `.bg-dark` (the Hub neutral gradient) | Surfaces `pine` (002C28) and `charcoal` (474747 to 000000), alongside `green` and `dark` | `tokens.json`; Pulse alternates pine and charcoal by chapter |
 | Hook: headline anchored low under a giant Ring | Hero variant `super`: the hero Ring *is* the super-graphic, so Morph carries it to the next Ring | Pulse title and closing |
 | Masked word rise (`CatoMotion.rise`) | Effect `rise_word`: Wipe From Bottom iterated by word, so each word rises from its own baseline | Statements and hero headlines in all looks except Momentum (letters) and Editorial (fades) |

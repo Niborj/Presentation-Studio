@@ -728,7 +728,9 @@ def _progress_ring(c, cx: float, cy: float, d: float, p: float | None, *, name: 
         arc = c.arc(cx, cy, d, 270, end, name=f"{name} Arc", color=_lit(c), thickness=t,
                     effects_raw=fx.effects(fx.glow(_lit(c), 4, 30)) if c.dark else None)
         arc.container = track.id
-    txt = c.text(cx - d * 0.36, cy - d * 0.2, d * 0.72, d * 0.4, _pct_text(p), name=f"{name} Figure", size=pt, min_size=10.5,
+    # the figure spans the Ring's opening (0.8 of its diameter): Inter Bold, the Hub's supporting weight, sets wider than
+    # the SemiBold it replaced in 2.1
+    txt = c.text(cx - d * 0.39, cy - d * 0.2, d * 0.78, d * 0.4, _pct_text(p), name=f"{name} Figure", size=pt, min_size=10.5,
                  font_role="body_semibold", align="ctr", anchor="ctr", number=True, max_lines=1, fit=False, autofit=False,
                  balance=False, container=track.id)
     return track, arc, txt

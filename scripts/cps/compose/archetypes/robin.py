@@ -45,13 +45,12 @@ def ring_list(spec: dict, ctx: Ctx):
     rail = stroke(c, rail_pen, name="List Rail", color=c.s["accent"], width=1.5, alpha=35, role="decor", cap="flat") \
         if n > 1 and ys[1] - ys[0] > ring_d + 0.02 else None
     halo_ring = None
-    if not (lead or callout):
-        # nothing beside the points: the Ring as a tone-on-tone super-graphic bleeding off the right edge (Robin-Video's
-        # list scene), so the right half is composed rather than empty
-        from ..looks import SUPER_TONE
-        tone, alpha = SUPER_TONE.get(c.surface_name, ("128461", 26))
-        sd = 6.4
-        halo_ring = c.ring(12.35, 4.35, sd, name="List Super Ring", color=tone, alpha=int(alpha * 0.75), role="backdrop")[0]
+    if not (lead or callout) and c.ring_ok:
+        # nothing beside the points: the Ring cropped by the right edge (Robin-Video's list scene; Brand Hub "crop,
+        # reveal": its centre stays on the slide so the silhouette reads), so the right half is composed, not empty.
+        # 2.1: the flat Cato Green Ring itself, no longer a faint tone-on-tone copy
+        sd = 6.0
+        halo_ring = c.ring(12.2, 3.9, sd, name="List Super Ring", role="backdrop")[0]
         c.behind_content(halo_ring)
     frame_motion(m, kicker, head)
     m.add(halo_ring, "zoom_fade", "after", dur=1200, scale_from=0.9)

@@ -435,7 +435,7 @@ def _lanes_plan(spec: dict):
     x0 = L + hw                                         # the lane's name heads each band at its left
     gap = 0.38 if n <= 4 else 0.3
     cw = (R - BAND_PAD - x0 - gap * (n - 1)) / n
-    pad = 0.28 if n <= 4 else 0.18
+    pad = 0.28 if n <= 4 else 0.15                      # 2.1: Inter Bold controls ("Anti-malware") need the width
     iw = cw - 2 * pad
     for tpt, wpt, dpt in _LANE_TIERS[_LANE_START[n]:]:
         th = max(_h(s["stage"], "headline", tpt, iw, 1.02) for s in st)

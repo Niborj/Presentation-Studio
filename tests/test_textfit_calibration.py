@@ -38,11 +38,14 @@ def test_widths_are_powerpoints_own_advances(fixtures):
     """1.24.0: PowerPoint sets Archivo and Inter at their plain advances - no kerning - and its bounds add an end
     allowance past the last glyph. That model lands within 1.5% of its read-back width on every one-line record."""
     data = json.loads((fixtures / "textfit_calibration.json").read_text())["records"]
+    # the SemiBold roles were measured in Archivo/Inter SemiBold; 2.1 sets them in the Hub's Medium and Bold, so those
+    # records no longer describe the face the role uses
+    data = [r for r in data if r["font_role"] not in ("body_semibold", "headline_semibold")]
     one = [r for r in data if not r["text"].isupper() and r["ppt_text_h"] < textfit.PPT_LINE * r["size_pt"] * 1.5
            and len(textfit.wrap(r["text"], r["font_role"], r["size_pt"], r["box_w_pt"])) == 1]
     off = [r["text"] for r in one
            if abs(textfit.bounds_pt(r["text"], r["font_role"], r["size_pt"]) - r["ppt_text_w"]) > 0.015 * r["ppt_text_w"]]
-    assert len(one) > 200 and not off, off[:5]
+    assert len(one) > 150 and not off, off[:5]
 
 
 def test_a_kerned_pair_is_measured_as_powerpoint_sets_it():

@@ -55,8 +55,10 @@ def test_every_referenced_plate_exists():
             files.append(lk.content_plate[0])
         for f in files:
             assert (looks.PLATES / f).exists(), (lk.name, f)
-    for f in ("light-sweep.png", "globe-dots.png", "bokeh-hero.png", "ring-tunnel-center.png"):
+    for f in ("light-sweep.png", "globe-dots.png", "aurora-hero.jpg"):
         assert (looks.PLATES / f).exists(), f
+    # 2.1: no plate draws the Ring (out of focus, in a tunnel, or as stacked contour rings)
+    assert not [p.name for p in looks.PLATES.iterdir() if p.name.startswith(looks.RETIRED_PLATES)]
 
 
 def test_atmosphere_sits_behind_the_layout_placeholders(built):

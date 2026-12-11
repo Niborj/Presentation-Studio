@@ -1,6 +1,6 @@
 ---
 name: cato-presentation-studio
-description: "Designs and builds premium, fully branded, natively animated Cato Networks PowerPoint decks from any input: an idea, a brief, PDF, Word, PowerPoint, Excel/CSV, Markdown or several files. Twelve deck types with their own story arcs (executive, pitch, keynote, strategy, technical, training, RFP proposal, QBR review, PoC readout, competitive brief, workshop, launch). Picks from 133 kinds of slide drawn in 372 layouts (maps, gantt plans, roadmaps, requirement scorecards, risk heat maps, RACI grids, kill chains among them), deals every deck its own hand so no two look alike, and sets it in one of fourteen art-directed looks (nothing flat, no grain). Writes copy that reads like a person wrote it, uses the flat Cato Ring, Archivo/Inter and the Brand Hub palette, picks transitions by meaning with logical Morphs, then renders and checks every slide in PowerPoint. Use for any Cato deck: a pitch, board briefing, RFP response, QBR, workshop or launch, 'make this into slides', or restyling a deck to the Cato brand."
+description: "Designs and builds premium, fully branded, natively animated Cato Networks PowerPoint decks from any input: an idea, a brief, PDF, Word, PowerPoint, Excel/CSV, Markdown or several files. Twelve deck types with their own story arcs (executive, pitch, keynote, strategy, technical, training, RFP, QBR, PoC readout, competitive, workshop, launch). Picks from 133 kinds of slide drawn in 372 layouts (maps, gantt plans, roadmaps, scorecards, heat maps, RACI grids, kill chains among them), deals every deck its own hand so no two look alike, and sets it in one of fifteen looks, Cato Official among them (the Brand Hub, nothing added). Writes copy that reads like a person wrote it, keeps the Ring, Archivo/Inter and palette exactly as the Brand Hub sets them, picks transitions by meaning with logical Morphs, then renders and checks every slide in PowerPoint. Use for any Cato deck: a pitch, board briefing, RFP response, QBR, workshop or launch, 'make this into slides', or restyling a deck to the Cato brand."
 ---
 
 # Cato Presentation Studio
@@ -109,23 +109,30 @@ motion personality - layered on the same archetypes and brand rules
 
 | look | feel | best for (default for) |
 |---|---|---|
-| `obsidian` | black canvas, soft green light, glass panels, lit Ring with out-of-focus rings | C-level and executive briefings (executive) |
-| `aurora` | luminous light fields, data streams flowing into the Ring, gradient accents | customer pitches, launches (pitch) |
-| `momentum` | Morph on every transition, ring-tunnel opener, light sweeps, kinetic letters | keynotes, events (keynote) |
-| `signal` | perspective grid, particle network, outline panels, glowing nodes, PoP globe | architecture, engineering (technical) |
-| `daylight` | white, lifted cards, soft daylight and light rings | strategy, training, printed pre-reads (strategy, training) |
+| `obsidian` | black canvas, soft green light, glass panels, the flat Cato Ring on its own | C-level and executive briefings (executive) |
+| `aurora` | luminous light fields, data streams converging on the Ring, gradient accents | customer pitches, launches (pitch) |
+| `momentum` | Morph on every transition, an opening into light, light sweeps, kinetic letters | keynotes, events (keynote) |
+| `signal` | perspective grid, particle network, outline panels, glowing nodes, the Ring framing the PoP globe | architecture, engineering (technical) |
+| `daylight` | white, lifted cards, soft daylight | strategy, training, printed pre-reads (strategy, training) |
 | `editorial` | black and white, satin panels, big type, rules, folio numbers, fades only | thought leadership, analyst briefings, text-led decks |
-| `pulse` | Robin-Video energy: pine/charcoal by chapter, giant ring super-graphics, ring gauges, iris cuts, word rises | decks that sit beside a Cato social video, launches, enablement |
+| `pulse` | Robin-Video energy: pine/charcoal by chapter, a giant Cato Green Ring on the title, ring gauges, iris cuts, word rises | decks that sit beside a Cato social video, launches, enablement |
 | `boardroom` | Obsidian's black, glass and soft light with half the neon, unhurried diagram light, no grids, particles, radar or orbits | banks, boards, regulated audiences who find the full look too "cyber" |
-| `horizon` | black canvas, dawn light on a low horizon, the title Ring rising over it, a lit horizon that climbs slide by slide | vision talks, kick-offs, annual plans, launches |
-| `contour` | Dark Pine slides, contour lines built from the Ring (circles, never distorted), the Ring as the summit | strategy, regional and territory reviews, roadmaps |
-| `graphite` | the Hub's neutral gradient, machined metal panels, a rim-lit Ring in a turning precision bezel, green for the one thing that matters | product and engineering launches, partner and channel decks, hardware |
-| `schematic` | white sheets on a Cato Green drafting grid, drafted cards, the Ring drawn as a construction drawing | workshops, architecture pre-reads, printed design documents |
+| `horizon` | black canvas, dawn light on a low horizon, the whole title Ring risen above it, a lit horizon that climbs slide by slide | vision talks, kick-offs, annual plans, launches |
+| `contour` | Dark Pine slides, terrain contour lines, the flat Ring standing on the terrain | strategy, regional and territory reviews, roadmaps |
+| `graphite` | the Hub's neutral gradient, machined metal panels, a turning bezel in the corner, green for the one thing that matters | product and engineering launches, partner and channel decks, hardware |
+| `schematic` | white sheets on a Cato Green drafting grid, drafted cards, the flat Ring on the sheet | workshops, architecture pre-reads, printed design documents |
 | `brief` | white paper, satin panels, hairline rules, an accent tab over every headline, folios, fades only, no atmosphere | pre-reads, RFP/RFI responses, leave-behinds read without a presenter |
 | `relief` | soft depth moulded from one Dark Pine surface (or pale on a light deck): raised cards, pressed wells, dials and faders | product walk-throughs, operations and service reviews, decks that should feel tactile |
+| `official` (Cato Official) | the Brand Hub exactly: Black, White and Cato Green, the flat Cato Green Ring, Archivo Medium / Inter Bold / Inter Regular, flat colour, plain layouts, fades only | anything marketing will check against the guidelines; "keep it strictly on brand". Never picked by the planner: name it |
 
 Obsidian or Boardroom for a board? Boardroom when the room is a bank, a regulator or anyone who would read
-neon and grids as "cyber"; Obsidian otherwise.
+neon and grids as "cyber"; Obsidian otherwise. When someone asks for "the official template", "strictly on
+brand" or "no creativity", use `look: official`.
+
+Every look, Cato Official or not, keeps the Ring and the type as the Brand Hub sets them (2.1): the Ring flat,
+whole, 1:1, Cato Green (or the Hub's green gradient) and in its official proportion, with nothing drawn around it
+and never set on a green surface; Archivo Medium for headlines, Inter Bold for supporting hierarchy and Inter
+Regular for body. QA fails a deck that drifts (`brand.ring`, `fonts.brand`).
 
 Give the look something to work with: hero moments (title, section, statement, quote,
 closing) every 3-5 slides, and the signature archetypes - `bento`, `orbit`, `globe`,
@@ -253,8 +260,9 @@ halos on the parts that matter (`hero: true`), light descending the Cato lifelin
 ## Non-negotiables
 
 - **Brand precedence**: Brand Hub rules > 2026 template conventions > example library >
-  your judgement. Flat 2D ring only (3D is retired); Archivo Medium headlines, Inter
-  body; Brand Hub palette; official logo untouched. Details and resolved conflicts:
+  your judgement. The Ring flat, whole and Cato Green in its official proportion (no 3D, glow, echoes,
+  frames or tone-on-tone copies); Archivo Medium headlines, Inter Bold supporting hierarchy, Inter Regular body,
+  no SemiBold or italics; Brand Hub palette; official logo untouched. Details and resolved conflicts:
   `references/brand-system.md`.
 - **Use approved product names** (Cato SASE Platform, Cato SPACE, Cato Client, Cato Socket, Cato
   Network Stories for XDR ...) and the voice: clear, calmly confident, no hype or fear.
@@ -264,10 +272,11 @@ halos on the parts that matter (`hero: true`), light descending the Cato lifelin
   sentences, contractions where people use them, and details only this audience has; read each headline aloud.
   Speaker notes too. Rules: `references/storytelling-rules.md` section 5a. QA reads every line
   (`voice.machine`): the strong tells fail the build, the soft ones warn.
-- **Nothing ships flat.** Every filled shape - panels, chips, pills, tags, discs, rings,
+- **Nothing ships flat, except the Ring.** Every filled shape - panels, chips, pills, tags, discs,
   chart bars, table headers, imported template art - is shaded from its own palette colour
   (lumMod/lumOff tints), with a light-catching rim and depth (shadow on light, glow for the one
-  accent on dark). `canvas.shape()` applies it automatically; never pass `flat=True` for content.
+  accent on dark). `canvas.shape()` applies it automatically; never pass `flat=True` for content. The Ring and
+  ring-shaped marks stay flat as the Hub draws them, and Cato Official is flat throughout.
 - **Diagrams are alive, and their lines mean something.** Not every line curves: straight for a sequence or
   aligned parts, straight diagonals for spokes, elbows for grid architectures, S-curves for fans, arcs and
   ellipses for loops and orbits, loose bows only for a deliberate mess. Every diagram also has curves somewhere (Bézier links,
@@ -295,7 +304,7 @@ PowerPoint read-back, renders, copied sources; rebuildable).
 - `references/archetypes.md` - the 133 kinds of slide with previews, fields, limits, layouts, motion
 - `references/variety.md` - why decks differ: arcs, looks, the deal (layouts), deck DNA, the deck history
 - `references/authoring-forms.md` - adding a layout: the plug-in contract, the rules, `./cps forms`
-- `references/looks.md` - the fourteen looks, what each changes, mechanics, adding a look
+- `references/looks.md` - the fifteen looks, what each changes, mechanics, adding a look
 - `references/reference-study.md` - what the 912-deck reference library taught us (adopted / rejected)
 - `references/infographic-study.md` - what the Infographics + Vector bundles taught us: shapes, maps, plans, chart tricks, the 250 ms beat
 - `references/robin-video.md` - the Robin-Video motion-graphics language and how it maps to PowerPoint
