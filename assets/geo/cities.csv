@@ -1,0 +1,216 @@
+name,iso2,lat,lon
+Abu Dhabi,AE,24.45,54.38
+Accra,GH,5.60,-0.19
+Adelaide,AU,-34.93,138.60
+Ahmedabad,IN,23.02,72.57
+Algiers,DZ,36.75,3.06
+Almaty,KZ,43.24,76.89
+Amman,JO,31.95,35.93
+Amsterdam,NL,52.37,4.90
+Anchorage,US,61.22,-149.90
+Ankara,TR,39.93,32.86
+Antwerp,BE,51.22,4.40
+Asuncion,PY,-25.26,-57.58
+Athens,GR,37.98,23.73
+Atlanta,US,33.75,-84.39
+Auckland,NZ,-36.85,174.76
+Austin,US,30.27,-97.74
+Baghdad,IQ,33.31,44.36
+Baku,AZ,40.41,49.87
+Bangalore,IN,12.97,77.59
+Bangkok,TH,13.76,100.50
+Barcelona,ES,41.39,2.17
+Beijing,CN,39.90,116.41
+Beirut,LB,33.89,35.50
+Belgrade,RS,44.79,20.45
+Berlin,DE,52.52,13.40
+Bern,CH,46.95,7.45
+Bilbao,ES,43.26,-2.93
+Birmingham,GB,52.49,-1.89
+Bogota,CO,4.71,-74.07
+Boston,US,42.36,-71.06
+Brasilia,BR,-15.79,-47.88
+Bratislava,SK,48.15,17.11
+Brisbane,AU,-27.47,153.03
+Brussels,BE,50.85,4.35
+Bucharest,RO,44.43,26.10
+Budapest,HU,47.50,19.04
+Buenos Aires,AR,-34.60,-58.38
+Cairo,EG,30.04,31.24
+Calgary,CA,51.05,-114.07
+Canberra,AU,-35.28,149.13
+Cape Town,ZA,-33.92,18.42
+Caracas,VE,10.48,-66.90
+Casablanca,MA,33.57,-7.59
+Chennai,IN,13.08,80.27
+Chicago,US,41.88,-87.63
+Christchurch,NZ,-43.53,172.64
+Copenhagen,DK,55.68,12.57
+Dakar,SN,14.72,-17.47
+Dallas,US,32.78,-96.80
+Dar es Salaam,TZ,-6.79,39.21
+Delhi,IN,28.61,77.21
+Denver,US,39.74,-104.99
+Detroit,US,42.33,-83.05
+Dhaka,BD,23.81,90.41
+Doha,QA,25.29,51.53
+Dubai,AE,25.20,55.27
+Dublin,IE,53.35,-6.26
+Durban,ZA,-29.86,31.02
+Dusseldorf,DE,51.23,6.77
+Edinburgh,GB,55.95,-3.19
+Frankfurt,DE,50.11,8.68
+Fukuoka,JP,33.59,130.40
+Geneva,CH,46.20,6.14
+Glasgow,GB,55.86,-4.25
+Gothenburg,SE,57.71,11.97
+Guadalajara,MX,20.67,-103.35
+Guangzhou,CN,23.13,113.26
+Guatemala City,GT,14.63,-90.51
+Hamburg,DE,53.55,9.99
+Hanoi,VN,21.03,105.85
+Havana,CU,23.11,-82.37
+Helsinki,FI,60.17,24.94
+Ho Chi Minh City,VN,10.82,106.63
+Hong Kong,CN,22.32,114.17
+Honolulu,US,21.31,-157.86
+Houston,US,29.76,-95.37
+Hyderabad,IN,17.39,78.49
+Istanbul,TR,41.01,28.98
+Jakarta,ID,-6.21,106.85
+Jeddah,SA,21.49,39.19
+Jerusalem,IL,31.78,35.22
+Johannesburg,ZA,-26.20,28.05
+Karachi,PK,24.86,67.01
+Kathmandu,NP,27.72,85.32
+Kiev,UA,50.45,30.52
+Kyiv,UA,50.45,30.52
+Kolkata,IN,22.57,88.36
+Kuala Lumpur,MY,3.14,101.69
+Kuwait City,KW,29.38,47.99
+Lagos,NG,6.52,3.38
+Lahore,PK,31.55,74.34
+Las Vegas,US,36.17,-115.14
+Lima,PE,-12.05,-77.04
+Lisbon,PT,38.72,-9.14
+Ljubljana,SI,46.06,14.51
+London,GB,51.51,-0.13
+Los Angeles,US,34.05,-118.24
+Luanda,AO,-8.84,13.23
+Luxembourg,LU,49.61,6.13
+Lyon,FR,45.76,4.84
+Madrid,ES,40.42,-3.70
+Manama,BH,26.23,50.59
+Manchester,GB,53.48,-2.24
+Manila,PH,14.60,120.98
+Marseille,FR,43.30,5.37
+Medellin,CO,6.24,-75.58
+Melbourne,AU,-37.81,144.96
+Mexico City,MX,19.43,-99.13
+Miami,US,25.76,-80.19
+Milan,IT,45.46,9.19
+Minneapolis,US,44.98,-93.27
+Minsk,BY,53.90,27.57
+Monterrey,MX,25.69,-100.32
+Montevideo,UY,-34.90,-56.16
+Montreal,CA,45.50,-73.57
+Moscow,RU,55.76,37.62
+Mumbai,IN,19.08,72.88
+Munich,DE,48.14,11.58
+Muscat,OM,23.59,58.41
+Nagoya,JP,35.18,136.91
+Nairobi,KE,-1.29,36.82
+Naples,IT,40.85,14.27
+New York,US,40.71,-74.01
+Nice,FR,43.70,7.27
+Nicosia,CY,35.19,33.38
+Osaka,JP,34.69,135.50
+Oslo,NO,59.91,10.75
+Ottawa,CA,45.42,-75.70
+Panama City,PA,8.98,-79.52
+Paris,FR,48.86,2.35
+Perth,AU,-31.95,115.86
+Philadelphia,US,39.95,-75.17
+Phoenix,US,33.45,-112.07
+Porto,PT,41.15,-8.61
+Prague,CZ,50.08,14.44
+Pune,IN,18.52,73.86
+Quito,EC,-0.18,-78.47
+Reykjavik,IS,64.15,-21.94
+Riga,LV,56.95,24.11
+Rio de Janeiro,BR,-22.91,-43.17
+Riyadh,SA,24.71,46.68
+Rome,IT,41.90,12.50
+Rotterdam,NL,51.92,4.48
+Salt Lake City,US,40.76,-111.89
+San Diego,US,32.72,-117.16
+San Francisco,US,37.77,-122.42
+San Jose,US,37.34,-121.89
+San Jose CR,CR,9.93,-84.08
+San Juan,PR,18.47,-66.11
+Santiago,CL,-33.45,-70.67
+Santo Domingo,DO,18.49,-69.93
+Sao Paulo,BR,-23.55,-46.63
+Seattle,US,47.61,-122.33
+Seoul,KR,37.57,126.98
+Shanghai,CN,31.23,121.47
+Shenzhen,CN,22.54,114.06
+Singapore,SG,1.35,103.82
+Sofia,BG,42.70,23.32
+St Louis,US,38.63,-90.20
+Stockholm,SE,59.33,18.07
+Stuttgart,DE,48.78,9.18
+Sydney,AU,-33.87,151.21
+Taipei,TW,25.03,121.57
+Tallinn,EE,59.44,24.75
+Tashkent,UZ,41.30,69.24
+Tbilisi,GE,41.72,44.79
+Tehran,IR,35.69,51.39
+Tel Aviv,IL,32.08,34.78
+The Hague,NL,52.08,4.30
+Tokyo,JP,35.68,139.69
+Toronto,CA,43.65,-79.38
+Tunis,TN,36.81,10.18
+Turin,IT,45.07,7.69
+Vancouver,CA,49.28,-123.12
+Vienna,AT,48.21,16.37
+Vilnius,LT,54.69,25.28
+Warsaw,PL,52.23,21.01
+Washington,US,38.90,-77.04
+Wellington,NZ,-41.29,174.78
+Winnipeg,CA,49.90,-97.14
+Zagreb,HR,45.81,15.98
+Zurich,CH,47.38,8.54
+Ashburn,US,39.04,-77.49
+Lagos Island,NG,6.45,3.40
+Kigali,RW,-1.95,30.06
+Addis Ababa,ET,9.03,38.74
+Kampala,UG,0.35,32.58
+Lusaka,ZM,-15.39,28.32
+Harare,ZW,-17.83,31.05
+Maputo,MZ,-25.97,32.57
+Windhoek,NA,-22.56,17.08
+Gaborone,BW,-24.65,25.91
+Abidjan,CI,5.36,-4.01
+Douala,CM,4.05,9.77
+Kinshasa,CD,-4.32,15.31
+Islamabad,PK,33.68,73.05
+Colombo,LK,6.93,79.85
+Yangon,MM,16.84,96.17
+Phnom Penh,KH,11.56,104.92
+Ulaanbaatar,MN,47.89,106.91
+Busan,KR,35.18,129.08
+Sapporo,JP,43.06,141.35
+Hamilton,BM,32.29,-64.78
+Port of Spain,TT,10.65,-61.51
+Kingston,JM,18.02,-76.80
+La Paz,BO,-16.50,-68.15
+Cordoba,AR,-31.42,-64.18
+Porto Alegre,BR,-30.03,-51.23
+Fortaleza,BR,-3.73,-38.53
+Recife,BR,-8.05,-34.88
+Belo Horizonte,BR,-19.92,-43.94
+Curitiba,BR,-25.43,-49.27
+Mendoza,AR,-32.89,-68.84
+Valparaiso,CL,-33.05,-71.62
+Querétaro,MX,20.59,-100.39

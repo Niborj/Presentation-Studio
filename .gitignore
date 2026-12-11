@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+assets/icons/brand/
+*.pyc
+state/
+
+# built example decks: rebuild with  ./cps build examples/<name>/deck.yaml --out examples/<name>/output
+# (about 700 MB of renders and PDFs; the contact sheets stay as previews)
+examples/*/output/*
+!examples/*/output/slide-contact-sheet.png
+# scratch and caches
+.cache/
+.DS_Store

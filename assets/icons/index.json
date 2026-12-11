@@ -1,0 +1,776 @@
+[
+ {
+  "name": "consistent-policy-enforcement",
+  "label": "Consistent Policy Enforcement",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/consistent-policy-enforcement.svg",
+  "png": "light/consistent-policy-enforcement.png"
+ },
+ {
+  "name": "scalable-and-resilient-protection",
+  "label": "Scalable and Resilient Protection",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/scalable-and-resilient-protection.svg",
+  "png": "light/scalable-and-resilient-protection.png"
+ },
+ {
+  "name": "autonomous-life-cycle-management",
+  "label": "Autonomous Life Cycle Management",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/autonomous-life-cycle-management.svg",
+  "png": "light/autonomous-life-cycle-management.png"
+ },
+ {
+  "name": "unified-management",
+  "label": "Unified management",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/unified-management.svg",
+  "png": "light/unified-management.png"
+ },
+ {
+  "name": "insights",
+  "label": "Insights",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/insights.svg",
+  "png": "light/insights.png"
+ },
+ {
+  "name": "cloud-native",
+  "label": "Cloud native",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/cloud-native.svg",
+  "png": "light/cloud-native.png"
+ },
+ {
+  "name": "hybrid-work",
+  "label": "Hybrid work",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/hybrid-work.svg",
+  "png": "light/hybrid-work.png"
+ },
+ {
+  "name": "product-support",
+  "label": "Product support",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/product-support.svg",
+  "png": "light/product-support.png"
+ },
+ {
+  "name": "application",
+  "label": "Application",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/application.svg",
+  "png": "light/application.png"
+ },
+ {
+  "name": "optimization-performance",
+  "label": "Optimization / Performance",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/optimization-performance.svg",
+  "png": "light/optimization-performance.png"
+ },
+ {
+  "name": "ai-driven",
+  "label": "AI driven",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/ai-driven.svg",
+  "png": "light/ai-driven.png"
+ },
+ {
+  "name": "cloud-data",
+  "label": "Cloud Data",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/cloud-data.svg",
+  "png": "light/cloud-data.png"
+ },
+ {
+  "name": "support-all-edges",
+  "label": "Support all edges",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/support-all-edges.svg",
+  "png": "light/support-all-edges.png"
+ },
+ {
+  "name": "global-distribution",
+  "label": "Global distribution",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/global-distribution.svg",
+  "png": "light/global-distribution.png"
+ },
+ {
+  "name": "business-value",
+  "label": "Business value",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/business-value.svg",
+  "png": "light/business-value.png"
+ },
+ {
+  "name": "visibility",
+  "label": "Visibility",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/visibility.svg",
+  "png": "light/visibility.png"
+ },
+ {
+  "name": "cato-sase-cloud-platform",
+  "label": "Cato SASE Cloud Platform",
+  "variant": "light",
+  "category": "platform",
+  "source": "template slide31.xml",
+  "svg": "light/cato-sase-cloud-platform.svg",
+  "png": "light/cato-sase-cloud-platform.png"
+ },
+ {
+  "name": "cloud-dc",
+  "label": "Cloud DC",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/cloud-dc.svg",
+  "png": "light/cloud-dc.png"
+ },
+ {
+  "name": "cloud-app",
+  "label": "Cloud APP",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/cloud-app.svg",
+  "png": "light/cloud-app.png"
+ },
+ {
+  "name": "cloud",
+  "label": "Cloud",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/cloud.svg",
+  "png": "light/cloud.png"
+ },
+ {
+  "name": "desktop-office-user",
+  "label": "Desktop/ Office user",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/desktop-office-user.svg",
+  "png": "light/desktop-office-user.png"
+ },
+ {
+  "name": "data",
+  "label": "Data",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/data.svg",
+  "png": "light/data.png"
+ },
+ {
+  "name": "wfh",
+  "label": "WFH",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/wfh.svg",
+  "png": "light/wfh.png"
+ },
+ {
+  "name": "internet",
+  "label": "Internet",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/internet.svg",
+  "png": "light/internet.png"
+ },
+ {
+  "name": "users",
+  "label": "users",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/users.svg",
+  "png": "light/users.png"
+ },
+ {
+  "name": "branch-hq",
+  "label": "Branch /HQ",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/branch-hq.svg",
+  "png": "light/branch-hq.png"
+ },
+ {
+  "name": "mobile-user",
+  "label": "Mobile user",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/mobile-user.svg",
+  "png": "light/mobile-user.png"
+ },
+ {
+  "name": "user",
+  "label": "user",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/user.svg",
+  "png": "light/user.png"
+ },
+ {
+  "name": "password-protected",
+  "label": "Password protected",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/password-protected.svg",
+  "png": "light/password-protected.png"
+ },
+ {
+  "name": "mobile-laptop",
+  "label": "Mobile/ laptop",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/mobile-laptop.svg",
+  "png": "light/mobile-laptop.png"
+ },
+ {
+  "name": "mobile-byod",
+  "label": "Mobile/ BYOD",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/mobile-byod.svg",
+  "png": "light/mobile-byod.png"
+ },
+ {
+  "name": "work-from-anywhere",
+  "label": "Work from anywhere",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/work-from-anywhere.svg",
+  "png": "light/work-from-anywhere.png"
+ },
+ {
+  "name": "socket",
+  "label": "Socket",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/socket.svg",
+  "png": "light/socket.png"
+ },
+ {
+  "name": "network",
+  "label": "Network",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/network.svg",
+  "png": "light/network.png"
+ },
+ {
+  "name": "lan",
+  "label": "LAN",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/lan.svg",
+  "png": "light/lan.png"
+ },
+ {
+  "name": "wi-fi",
+  "label": "Wi-Fi",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/wi-fi.svg",
+  "png": "light/wi-fi.png"
+ },
+ {
+  "name": "iot-ot",
+  "label": "IoT/OT",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/iot-ot.svg",
+  "png": "light/iot-ot.png"
+ },
+ {
+  "name": "detection-and-response",
+  "label": "Detection and Response",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/detection-and-response.svg",
+  "png": "light/detection-and-response.png"
+ },
+ {
+  "name": "threat-prevention",
+  "label": "Threat prevention",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/threat-prevention.svg",
+  "png": "light/threat-prevention.png"
+ },
+ {
+  "name": "dem",
+  "label": "DEM",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/dem.svg",
+  "png": "light/dem.png"
+ },
+ {
+  "name": "firewall",
+  "label": "Firewall",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/firewall.svg",
+  "png": "light/firewall.png"
+ },
+ {
+  "name": "cloud-fw",
+  "label": "Cloud FW",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/cloud-fw.svg",
+  "png": "light/cloud-fw.png"
+ },
+ {
+  "name": "sandbox-security-research",
+  "label": "Sandbox/ security research",
+  "variant": "light",
+  "category": "network-security",
+  "source": "template slide32.xml",
+  "svg": "light/sandbox-security-research.svg",
+  "png": "light/sandbox-security-research.png"
+ },
+ {
+  "name": "xdr",
+  "label": "XDR",
+  "variant": "light",
+  "category": "product",
+  "source": "template slide33.xml",
+  "svg": "light/xdr.svg",
+  "png": "light/xdr.png"
+ },
+ {
+  "name": "consistent-policy-enforcement",
+  "label": "Consistent Policy Enforcement",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/consistent-policy-enforcement.svg",
+  "png": "dark/consistent-policy-enforcement.png"
+ },
+ {
+  "name": "scalable-and-resilient-protection",
+  "label": "Scalable and Resilient Protection",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/scalable-and-resilient-protection.svg",
+  "png": "dark/scalable-and-resilient-protection.png"
+ },
+ {
+  "name": "autonomous-life-cycle-management",
+  "label": "Autonomous Life Cycle Management",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/autonomous-life-cycle-management.svg",
+  "png": "dark/autonomous-life-cycle-management.png"
+ },
+ {
+  "name": "unified-management",
+  "label": "Unified management",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/unified-management.svg",
+  "png": "dark/unified-management.png"
+ },
+ {
+  "name": "support-all-edges",
+  "label": "Support all edges",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/support-all-edges.svg",
+  "png": "dark/support-all-edges.png"
+ },
+ {
+  "name": "ai-driven",
+  "label": "AI driven",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/ai-driven.svg",
+  "png": "dark/ai-driven.png"
+ },
+ {
+  "name": "cloud-native",
+  "label": "Cloud native",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/cloud-native.svg",
+  "png": "dark/cloud-native.png"
+ },
+ {
+  "name": "business-value",
+  "label": "Business value",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/business-value.svg",
+  "png": "dark/business-value.png"
+ },
+ {
+  "name": "insights",
+  "label": "Insights",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/insights.svg",
+  "png": "dark/insights.png"
+ },
+ {
+  "name": "global-distribution",
+  "label": "Global distribution",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/global-distribution.svg",
+  "png": "dark/global-distribution.png"
+ },
+ {
+  "name": "visibility",
+  "label": "Visibility",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/visibility.svg",
+  "png": "dark/visibility.png"
+ },
+ {
+  "name": "product-support",
+  "label": "Product support",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/product-support.svg",
+  "png": "dark/product-support.png"
+ },
+ {
+  "name": "optimization-performance",
+  "label": "Optimization / Performance",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/optimization-performance.svg",
+  "png": "dark/optimization-performance.png"
+ },
+ {
+  "name": "cloud-data",
+  "label": "Cloud Data",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/cloud-data.svg",
+  "png": "dark/cloud-data.png"
+ },
+ {
+  "name": "application",
+  "label": "Application",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/application.svg",
+  "png": "dark/application.png"
+ },
+ {
+  "name": "cato-sase-cloud-platform",
+  "label": "Cato SASE Cloud Platform",
+  "variant": "dark",
+  "category": "platform",
+  "source": "template slide67.xml",
+  "svg": "dark/cato-sase-cloud-platform.svg",
+  "png": "dark/cato-sase-cloud-platform.png"
+ },
+ {
+  "name": "cloud-dc",
+  "label": "Cloud DC",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/cloud-dc.svg",
+  "png": "dark/cloud-dc.png"
+ },
+ {
+  "name": "cloud-app",
+  "label": "Cloud APP",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/cloud-app.svg",
+  "png": "dark/cloud-app.png"
+ },
+ {
+  "name": "cloud",
+  "label": "Cloud",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/cloud.svg",
+  "png": "dark/cloud.png"
+ },
+ {
+  "name": "desktop-office-user",
+  "label": "Desktop/ Office user",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/desktop-office-user.svg",
+  "png": "dark/desktop-office-user.png"
+ },
+ {
+  "name": "data",
+  "label": "Data",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/data.svg",
+  "png": "dark/data.png"
+ },
+ {
+  "name": "wfh",
+  "label": "WFH",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/wfh.svg",
+  "png": "dark/wfh.png"
+ },
+ {
+  "name": "internet",
+  "label": "Internet",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/internet.svg",
+  "png": "dark/internet.png"
+ },
+ {
+  "name": "users",
+  "label": "users",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/users.svg",
+  "png": "dark/users.png"
+ },
+ {
+  "name": "branch-hq",
+  "label": "Branch /HQ",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/branch-hq.svg",
+  "png": "dark/branch-hq.png"
+ },
+ {
+  "name": "mobile-user",
+  "label": "Mobile user",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/mobile-user.svg",
+  "png": "dark/mobile-user.png"
+ },
+ {
+  "name": "user",
+  "label": "user",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/user.svg",
+  "png": "dark/user.png"
+ },
+ {
+  "name": "password-protected",
+  "label": "Password protected",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/password-protected.svg",
+  "png": "dark/password-protected.png"
+ },
+ {
+  "name": "mobile-laptop",
+  "label": "Mobile/ laptop",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/mobile-laptop.svg",
+  "png": "dark/mobile-laptop.png"
+ },
+ {
+  "name": "mobile-byod",
+  "label": "Mobile/ BYOD",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/mobile-byod.svg",
+  "png": "dark/mobile-byod.png"
+ },
+ {
+  "name": "work-from-anywhere",
+  "label": "Work from anywhere",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/work-from-anywhere.svg",
+  "png": "dark/work-from-anywhere.png"
+ },
+ {
+  "name": "socket",
+  "label": "Socket",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/socket.svg",
+  "png": "dark/socket.png"
+ },
+ {
+  "name": "lan",
+  "label": "LAN",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/lan.svg",
+  "png": "dark/lan.png"
+ },
+ {
+  "name": "wi-fi",
+  "label": "Wi-Fi",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/wi-fi.svg",
+  "png": "dark/wi-fi.png"
+ },
+ {
+  "name": "firewall",
+  "label": "Firewall",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/firewall.svg",
+  "png": "dark/firewall.png"
+ },
+ {
+  "name": "detection-and-response",
+  "label": "Detection and Response",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/detection-and-response.svg",
+  "png": "dark/detection-and-response.png"
+ },
+ {
+  "name": "threat-prevention",
+  "label": "Threat prevention",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/threat-prevention.svg",
+  "png": "dark/threat-prevention.png"
+ },
+ {
+  "name": "iot-ot",
+  "label": "IoT/OT",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/iot-ot.svg",
+  "png": "dark/iot-ot.png"
+ },
+ {
+  "name": "dem",
+  "label": "DEM",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/dem.svg",
+  "png": "dark/dem.png"
+ },
+ {
+  "name": "network",
+  "label": "Network",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/network.svg",
+  "png": "dark/network.png"
+ },
+ {
+  "name": "cloud-fw",
+  "label": "Cloud FW",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/cloud-fw.svg",
+  "png": "dark/cloud-fw.png"
+ },
+ {
+  "name": "sandbox-security-research",
+  "label": "Sandbox/ security research",
+  "variant": "dark",
+  "category": "network-security",
+  "source": "template slide68.xml",
+  "svg": "dark/sandbox-security-research.svg",
+  "png": "dark/sandbox-security-research.png"
+ }
+]

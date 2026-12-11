@@ -1,0 +1,122 @@
+# Benchmark C - 12-slide evangelism keynote built from one idea.
+# Input idea (the only brief): "In the age of AI agents, security has to move at machine speed."
+# Supporting lines are drawn from the Cato Brand Hub narrative and elevator pitch; the customer quote is
+# verbatim from the public Agentic AI Security page. No statistics are used.
+meta:
+  title: "Security at machine speed: keynote"
+  mode: keynote
+  audience: "Conference keynote for security and IT leaders"
+  objective: "Leave the room believing security must converge and move at machine speed"
+  slide_count: 12
+  theme: dark
+  motion: cinematic
+  trigger: click
+sources:
+  - id: IDEA
+    title: "Brief: In the age of AI agents, security has to move at machine speed."
+  - id: HUB
+    title: "Cato Brand Hub: narrative, elevator pitch, voice examples (retrieved 2026-10-20)"
+    path: "examples/benchmark-a-executive/source/cato-brand-platform.md"
+  - id: AGT
+    title: "Cato AI Security for Agents product page (retrieved 2026-10-20)"
+    path: "examples/benchmark-b-technical/source/cato-agentic-ai-security.md"
+facts:
+  - {id: K1, source: HUB, locator: "Elevator pitch", text: "AI is changing both sides of cybersecurity... defending against agentic attackers operating autonomously."}
+  - {id: K2, source: HUB, locator: "Elevator pitch", text: "Legacy security tools were built for a slower world... managed appliance by appliance and AI moves too fast for that model."}
+  - {id: K3, source: HUB, locator: "Elevator pitch", text: "Protection is created once and enforced globally in seconds."}
+  - {id: K4, source: HUB, locator: "Brand narrative", text: "Employees are adopting AI applications, and agents are taking on tasks across business systems."}
+  - {id: K5, source: HUB, locator: "Positioning", text: "Brings networking and security together as one intelligent system."}
+  - {id: K6, source: HUB, locator: "Voice in use", text: "Complexity out. Clarity in."}
+  - {id: K7, source: AGT, locator: "Customer stories", text: "Doug Innocenti, CIO/CSO, MoonPay - verbatim quote."}
+  - {id: K8, source: AGT, locator: "Runtime control", text: "Agents act at machine speed, without human-level judgment."}
+  - {id: A1, assumption: true, text: "The 'eras' on the timeline are an editorial framing of how the attack surface grew, not dated claims."}
+slides:
+  - archetype: title
+    kicker: Keynote
+    headline: "Security at *machine speed*"
+    subtitle: "Why the age of AI agents needs protection created once and enforced everywhere"
+    presenter: "Cato Networks"
+    role: "Keynote"
+    date: "2026"
+    facts: [K3]
+    notes: "Let the ring land. Say nothing for two seconds."
+
+  - archetype: statement
+    text: "Agents now act at *machine speed.*"
+    facts: [K8]
+    notes: "They act without human judgment. So do the attackers using AI."
+
+  - archetype: statement
+    surface: green
+    text: "Most defences still move at *appliance speed.*"
+    ring: false
+    facts: [K2]
+    notes: "Deployed, updated and managed one box at a time."
+
+  - archetype: timeline
+    headline: "Every era added *a new edge* to secure"
+    events:
+      - {date: "Cloud", title: "Applications left the data center"}
+      - {date: "Mobile", title: "Users left the office"}
+      - {date: "GenAI", title: "Employees adopted AI apps"}
+      - {date: "Agents", title: "Software started acting on its own", highlight: true}
+    facts: [K4, A1]
+    notes: "Click through the eras. Land on agents."
+
+  - archetype: before_after
+    before:
+      headline: "Each edge brought *another tool*"
+      items: ["SWG", "CASB", "Firewall", "SD-WAN", "ZTNA", "DLP", "IPS", "AI guard"]
+      caption: "Every tool came with its own console and its own update cycle"
+    after:
+      headline: "Converge them into *one intelligent system*"
+      center: "Cato SASE Platform"
+      caption: "Networking and security together, in one cloud-native architecture"
+    facts: [K2, K5]
+    notes: "This Morph is the turn of the talk."
+
+  - archetype: statement
+    surface: green
+    kicker: The new rule
+    text: "Create protection *once.* Enforce it *everywhere,* in seconds."
+    ring: false
+    facts: [K3]
+
+  - archetype: flow
+    headline: "Every engine inspects the traffic *in one pass*"
+    sources:
+      - {title: "Branch office", icon: branch}
+      - {title: "Remote user", icon: mobile}
+      - {title: "AI agent", icon: ai}
+    core:
+      title: "Cato SPACE"
+      items: ["FWaaS", "SWG", "IPS", "CASB", "DLP", "ZTNA"]
+    destinations:
+      - {title: "Internet", icon: internet}
+      - {title: "SaaS apps", icon: saas}
+      - {title: "AI tools", icon: application}
+    facts: [K5]
+    notes: "Watch the packet. It takes one path, and every engine looks at it on the way."
+
+  - archetype: venn
+    headline: "Networking, security and AI *become one system*"
+    lead: "Put the three on one platform and visibility, context and control come from the same place."
+    sets: ["Networking", "Security", "AI"]
+    center: "Cato"
+    facts: [K5]
+
+  - archetype: quote
+    quote: "We're now securing AI across our employees, our internal tools, and the AI features we ship to customers - with the same level of rigor throughout."
+    name: "Doug Innocenti"
+    role: "CIO/CSO"
+    company: "MoonPay"
+    source: "Cato AI Security for Agents product page, customer stories"
+    facts: [K7]
+
+  - archetype: statement
+    text: "Complexity out. *Clarity in.*"
+    facts: [K6]
+
+  - archetype: closing
+    headline: "Effortless command over *networking and security*"
+    contact: "catonetworks.com"

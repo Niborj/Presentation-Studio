@@ -1,0 +1,125 @@
+# Benchmark A - 10-slide executive briefing built from a document.
+# Source: the Cato Brand Platform (Brand Hub), genuine Cato material. No statistics are used because the
+# source contains none - claims are qualitative and each is cited to its section.
+meta:
+  title: "Securing productivity in the AI era: executive briefing"
+  mode: executive
+  audience: "CIO, CISO and executive committee"
+  objective: "Agree that converging networking and security is the precondition for safe AI adoption, and sponsor an assessment"
+  slide_count: 10
+  theme: dark
+  motion: subtle
+  trigger: auto
+sources:
+  - id: S1
+    title: "The Cato Brand Platform (Cato Brand Hub, retrieved 2026-10-20)"
+    path: "examples/benchmark-a-executive/source/cato-brand-platform.md"
+facts:
+  - {id: N1, source: S1, locator: "section 6", text: "Employees are adopting AI applications, and agents are taking on tasks across business systems."}
+  - {id: N2, source: S1, locator: "section 6", text: "Attackers are using AI to accelerate how they find and exploit weaknesses."}
+  - {id: N3, source: S1, locator: "section 6", text: "Disconnected tools leave teams with partial visibility, incomplete context, and inconsistent control. Adding another AI security silo compounds the problem."}
+  - {id: N4, source: S1, locator: "section 6", text: "Cato is the converged networking and security cloud that delivers unified visibility, context, and control across users, applications, data, and AI agents."}
+  - {id: P1, source: S1, locator: "section 7", text: "Legacy security tools were built for a slower world. Protections had to be deployed, updated, and managed appliance by appliance."}
+  - {id: P2, source: S1, locator: "section 7", text: "A cloud-native SASE architecture where protection is created once and enforced globally in seconds."}
+  - {id: P3, source: S1, locator: "section 7", text: "AI is changing both sides of cybersecurity."}
+  - {id: B1, source: S1, locator: "section 8", text: "Cato helps organizations simplify operations, strengthen resilience, modernize securely, and innovate faster without adding complexity or risk."}
+  - {id: BP, source: S1, locator: "sections 4-5", text: "Brand promise: effortless command over networking and security. Pillars: visibility, context, control."}
+  - {id: A1, assumption: true, text: "The three next steps on the call-to-action slide are editorial recommendations, not from the source."}
+slides:
+  - archetype: title
+    kicker: Executive briefing
+    headline: "AI ambitions have outgrown *fragmented security*"
+    subtitle: "Why converging networking and security is now a leadership decision"
+    presenter: "Cato Networks"
+    role: "Executive briefing"
+    date: "October 2026"
+    facts: [N3]
+    notes: "Open on the thesis. The rest of the briefing proves it and ends with one decision."
+
+  - archetype: exec_summary
+    kicker: The answer first
+    headline: "Converging networking and security lets the business pursue AI *with confidence*"
+    points:
+      - {title: "AI is expanding what the enterprise can do", text: "Employees adopt AI applications and agents take on tasks across business systems."}
+      - {title: "Attackers are using AI too", text: "They accelerate how they find and exploit weaknesses."}
+      - {title: "Fragmented tools cannot keep pace", text: "Partial visibility, incomplete context and inconsistent control. Another AI silo compounds it."}
+      - {title: "One converged cloud restores command", text: "Unified visibility, context and control across users, applications, data and AI agents."}
+    facts: [N1, N2, N3, N4]
+    notes: "Pyramid principle: the whole argument on one slide. Each row is expanded later."
+
+  - archetype: statement
+    text: "AI is changing *both sides* of cybersecurity."
+    kicker: The shift
+    facts: [P3]
+    notes: "Pause. Securing AI inside the company, and defending against attackers who use it."
+
+  - archetype: comparison
+    headline: "Legacy tools were built for a *slower world*"
+    left:
+      tag: "Built for the past"
+      label: "Appliance by appliance"
+      points:
+        - "Protections deployed, updated and managed one box at a time"
+        - "Partial visibility across disconnected tools"
+        - "Incomplete context for every decision"
+        - "Inconsistent control, compounded by each new silo"
+    right:
+      tag: "Built for AI speed"
+      label: "One cloud-native platform"
+      points:
+        - "Protection created once and enforced globally in seconds"
+        - "Unified visibility across users, applications, data and AI"
+        - "Shared context to see which risks matter"
+        - "Consistent control that stops attacks in real time"
+    facts: [P1, P2, N3]
+    notes: "Read the left column briefly; spend the time on the right."
+
+  - archetype: before_after
+    before:
+      kicker: Today
+      headline: "Every new AI risk invites *another silo*"
+      items: ["SWG", "CASB", "Firewall", "SD-WAN", "ZTNA", "DLP", "IPS", "AI security"]
+      caption: "Disconnected tools: partial visibility, incomplete context, inconsistent control"
+    after:
+      kicker: With Cato
+      headline: "One converged cloud for *networking and security*"
+      center: "Cato SASE Platform"
+      caption: "One cloud-native architecture, bringing protection closer to everywhere work happens"
+    facts: [N3, N4]
+    notes: "The Morph is the argument: every tool snaps into one platform. Let it play before speaking."
+
+  - archetype: pillars
+    kicker: The promise
+    headline: "Effortless command over *networking and security*"
+    pillars:
+      - {title: "Visibility", text: "See what is happening across the network: every user, application, data flow and AI agent."}
+      - {title: "Context", text: "Understand which risks matter, with shared context across users, applications, data and AI interactions."}
+      - {title: "Control", text: "Act consistently and automatically stop attacks in real time, all from one platform."}
+    facts: [BP, N4]
+    notes: "Three ideas the board can repeat."
+
+  - archetype: bento
+    headline: "What convergence changes *for the business*"
+    tiles:
+      - {title: "Simpler operations", text: "One platform and one policy instead of a stack of point products.", icon: management, feature: true}
+      - {title: "Stronger resilience", text: "Protection enforced consistently everywhere work happens.", icon: resilience}
+      - {title: "Secure modernisation", text: "Adopt cloud and AI without reopening the security model.", icon: cloud}
+      - {title: "Faster innovation", text: "Try new AI tools without adding complexity or risk.", icon: ai}
+    facts: [B1]
+    notes: "Tie each outcome to a current priority of this audience."
+
+  - archetype: cta
+    kicker: The decision
+    headline: "Three steps *before the next AI rollout*"
+    steps:
+      - {title: "Map where AI already touches the business", owner: "CIO and CISO", when: "This quarter"}
+      - {title: "Assess the security stack for convergence", owner: "Security architecture", when: "Next 6 weeks"}
+      - {title: "Pilot one converged platform", owner: "Network and security", when: "Following quarter"}
+    ask: "Decision today: sponsor the convergence assessment"
+    facts: [A1]
+    notes: "Editorial recommendation (assumption A1). Adapt owners and timing to the customer."
+
+  - archetype: closing
+    headline: "Pursue AI ambitions *with confidence*"
+    contact: "catonetworks.com"
+    facts: [N4]

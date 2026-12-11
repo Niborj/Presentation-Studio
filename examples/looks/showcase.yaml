@@ -1,0 +1,138 @@
+# One story in every look. It covers the compositions a look changes most: the hero moments, chapters
+# (agenda, sections, eyebrows), panels (bento, pillars, comparison), living diagrams (hub and spoke, orbit, flow,
+# process), data (big number, chart, ring stats), a timeline and the ask.
+# Wording comes from the Cato Brand Hub. Every number is a synthetic placeholder and says so on the slide.
+meta:
+  title: "Look showcase"
+  mode: pitch
+  motion: standard
+facts:
+  - {id: F1, text: "Synthetic placeholder 73%", value: "73%", assumption: true}
+  - {id: F2, text: "Synthetic chart values 12 18 27 41", value: "12 18 27 41", assumption: true}
+  - {id: F3, text: "Synthetic coverage values 100% 85% 60%", value: "100 85 60", assumption: true}
+  - {id: A1, text: "The rollout phases and the three next steps are editorial examples.", assumption: true}
+  - {id: H1, source: HUB, locator: "Brand narrative", text: "Disconnected tools leave teams with partial visibility, incomplete context, and inconsistent control."}
+  - {id: H2, source: HUB, locator: "Elevator pitch", text: "Protection is created once and enforced globally in seconds."}
+sources:
+  - {id: HUB, title: "Cato Brand Hub (retrieved 2026-10-20)"}
+slides:
+  - archetype: title
+    kicker: Look showcase
+    headline: "AI changed the attack surface. *Security has to change with it.*"
+    subtitle: "The same story, told in each Cato look"
+    presenter: "Cato Presentation Studio"
+    date: "2026"
+  - archetype: agenda
+    headline: "Where we're going"
+    items: ["Why the old model breaks", "How the platform works", "What changes for you"]
+  - archetype: section
+    headline: "Why the old model breaks"
+    lead: "Security was built one appliance at a time. AI doesn't wait for that."
+  - archetype: statement
+    text: "More threats don't have to mean *more tools.*"
+  - archetype: big_number
+    kicker: Example metric
+    headline: "Most teams run a separate tool *at every edge*"
+    value: "73%"
+    label: "of teams run separate tools for each edge (synthetic)"
+    context: "A placeholder that shows how a single number is set. Use a sourced figure in a real deck."
+    source: "Synthetic placeholder"
+    facts: [F1]
+  - archetype: comparison
+    headline: "From a pile of point products to *one platform*"
+    left: {label: "Point products", points: ["A console per tool", "Policies drift apart", "Updates go box by box"]}
+    right: {label: "Cato SASE Platform", points: ["One management application", "One policy everywhere", "Created once, global in seconds"]}
+    facts: [H1, H2]
+  - archetype: section
+    headline: "How the platform works"
+    lead: "Every edge connects to the same cloud and the same policy."
+  - archetype: hub_spoke
+    headline: "Every edge connects to *one platform*"
+    hub: "Cato SASE Platform"
+    spokes:
+      - {title: "Branches", icon: branch}
+      - {title: "Remote users", icon: remote}
+      - {title: "Data centers", icon: datacenter}
+      - {title: "Cloud apps", icon: saas}
+      - {title: "IoT and OT", icon: iot}
+      - {title: "AI agents", icon: ai}
+  - archetype: flow
+    headline: "Traffic is inspected *once, in a single pass*"
+    sources:
+      - {title: "Branch office", icon: branch}
+      - {title: "Remote user", icon: mobile}
+      - {title: "AI agent", icon: ai}
+    core:
+      title: "Cato SPACE"
+      items: ["FWaaS", "SWG", "IPS", "CASB", "DLP", "ZTNA"]
+    destinations:
+      - {title: "Internet", icon: internet}
+      - {title: "SaaS apps", icon: saas}
+      - {title: "Data center", icon: datacenter}
+  - archetype: process
+    headline: "A protection is written once and *enforced everywhere*"
+    steps:
+      - {title: "Discover", text: "Find every user, site and agent"}
+      - {title: "Decide", text: "Write the policy once"}
+      - {title: "Enforce", text: "Every PoP picks it up in seconds"}
+      - {title: "Prove", text: "XDR shows where it worked"}
+    facts: [H2]
+  - archetype: bento
+    headline: "Everything the platform does, *on one page*"
+    tiles:
+      - {title: "One converged cloud", text: "Networking and security together as one intelligent system.", icon: cloud, feature: true}
+      - {title: "Visibility", text: "See what is happening across the network.", icon: visibility}
+      - {title: "Context", text: "Understand which risks matter.", icon: analytics}
+      - {title: "Control", text: "Stop attacks in real time.", icon: shield}
+      - {title: "AI agents", text: "Secure new connections and data flows.", icon: ai}
+  - archetype: section
+    headline: "What changes for you"
+    lead: "Fewer consoles to watch, and one policy to get right."
+  - archetype: pillars
+    headline: "Effortless command over networking and security"
+    pillars:
+      - {title: "Visibility", text: "See what is happening across users, applications, data and AI agents."}
+      - {title: "Context", text: "Understand which risks matter, with shared context from one platform."}
+      - {title: "Control", text: "Act consistently and automatically, everywhere work happens."}
+  - archetype: chart
+    headline: "The tool count keeps climbing. *Visibility doesn't.*"
+    chart:
+      type: column
+      categories: ["2023", "2024", "2025", "2026"]
+      series: [{name: "Security tools (synthetic)", values: [12, 18, 27, 41]}]
+      highlight: 4
+    insight: {value: "41", text: "Synthetic values, here to show how a chart sits in each look."}
+    source: "Synthetic placeholder data"
+    facts: [F2]
+  - archetype: ring_stats
+    headline: "Most of the estate already runs on *one policy*"
+    stats:
+      - {percent: 100, value: "100%", label: "of sites under one policy (synthetic)"}
+      - {percent: 85, value: "85%", label: "of remote users moved over (synthetic)"}
+      - {percent: 60, value: "60%", label: "of old appliances switched off (synthetic)", highlight: false}
+    source: "Synthetic placeholders"
+    facts: [F3]
+  - archetype: roadmap
+    headline: "Three phases, each useful *on its own*"
+    current: 1
+    phases:
+      - {label: "Phase 1", timeframe: "Weeks 0-6", title: "Connect", items: ["Sites and users", "Baseline policy"]}
+      - {label: "Phase 2", timeframe: "Weeks 6-12", title: "Secure", items: ["Retire SWG and VPN", "Turn on DLP"]}
+      - {label: "Phase 3", timeframe: "Quarter 2", title: "Optimise", items: ["AI security controls", "XDR operations"]}
+    facts: [A1]
+  - archetype: quote
+    quote: "Security is complex. Securing it shouldn't be."
+    name: "Cato Brand Hub"
+    role: "Voice principle"
+    source: "Cato Brand Hub"
+  - archetype: cta
+    headline: "Three steps to *get started*"
+    steps:
+      - {title: "Map today's stack", owner: "Security architecture", when: "Week 1"}
+      - {title: "Pilot two sites and remote users", owner: "Network team", when: "Weeks 2-6"}
+      - {title: "Plan what to switch off", owner: "CISO office", when: "Week 8"}
+    ask: "Decision today: approve the pilot"
+    facts: [A1]
+  - archetype: closing
+    headline: "Effortless command over *networking and security*"
+    contact: "catonetworks.com"

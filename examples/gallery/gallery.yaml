@@ -1,0 +1,2397 @@
+# Archetype gallery: one slide per archetype, used as the rendered preview library.
+# SYNTHETIC SAMPLE CONTENT: numbers below are placeholders flagged as assumptions, not Cato claims.
+meta:
+  title: "Cato Presentation Studio archetype gallery"
+  mode: pitch
+  look: obsidian
+  theme: dark
+  motion: cinematic
+  trigger: auto
+sources:
+  - id: HUB
+    title: "Cato Brand Hub: brand platform, boilerplates and product names (retrieved 2026-10-20)"
+    url: "https://www.catonetworks.com/blog/agent-page/cato-brand-hub/"
+facts:
+  - {id: F1, text: "Example value 73% (synthetic placeholder)", value: "73%", assumption: true}
+  - {id: F2, text: "Example values 4, 60, 3 (synthetic placeholders)", value: "4 60 3", assumption: true}
+  - {id: F3, text: "Example chart values (synthetic): 12 18 27 41 / 9 11 12 14", value: "12 18 27 41 9 11 12 14", assumption: true}
+  - {id: F4, text: "Example outcome values (synthetic): 40% 3 weeks 1", value: "40% 3 1", assumption: true}
+  - {id: F5, text: "Example coverage values (synthetic): 100% 85% 60%", value: "100 85 60", assumption: true}
+  - {id: F6, text: "Example unit chart (synthetic): 1,000 alerts, 50 real, 5%", value: "1,000 50 5%", assumption: true}
+  - {id: F7, text: "Example latency ranges (synthetic): 10-35, 60-500, 150-350 ms", value: "10 35 60 500 150 350", assumption: true}
+  - {id: F8, text: "Example triage funnel (synthetic): 1.2M events, 3,400 alerts, 26 stories, 3 decisions", value: "1.2M 3,400 26 3", assumption: true}
+  - {id: F9, text: "Sample values on the 2.0 slide kinds (synthetic placeholders)", value: "", assumption: true}
+slides:
+  - archetype: title
+    kicker: Archetype gallery
+    headline: "AI changed the attack surface. *Security has to change with it.*"
+    subtitle: "Every slide composition in the Cato Presentation Studio"
+    presenter: "Cato Presentation Studio"
+    role: "Synthetic sample content"
+    date: "October 2026"
+  - archetype: agenda
+    headline: "Agenda"
+    lead: "Four stops. Set active: and the same slide works as a progress recap later on."
+    items: ["Why the old model breaks", "The converged platform", "Proof in practice", "The path forward"]
+    active: 2
+  - archetype: statement
+    text: "More threats don't have to mean *more tools.*"
+
+    attribution: "From the voice examples in the Cato Brand Hub"
+    facts: [HUB]
+  - archetype: exec_summary
+    kicker: Executive summary
+    headline: "Fragmented security is what *slows AI adoption down*"
+    points:
+      - {title: "AI adoption outpaces the controls built for it", text: "Employees and agents create new connections, interactions and data flows faster than appliance-based tools can follow."}
+      - {title: "Disconnected tools leave partial visibility", text: "Each silo sees a fragment, so teams lack the context to act consistently."}
+      - {title: "Convergence restores visibility, context and control", text: "One policy, applied everywhere work happens.", metric: "One platform"}
+    facts: [HUB]
+  - archetype: section
+    number: "01"
+    headline: "Why the old model breaks"
+    lead: "Appliance-by-appliance security cannot keep pace with AI"
+  - archetype: big_number
+    kicker: Example metric
+    headline: "Most teams already feel the strain"
+    value: "73%"
+    label: "of respondents in a sample survey (synthetic)"
+    context: "Placeholder statistic used to demonstrate the big-number composition. Replace with a sourced figure from the fact ledger."
+    source: "Synthetic placeholder, not a Cato claim"
+    facts: [F1]
+  - archetype: stat_row
+    kicker: Example evidence
+    headline: "Three numbers from a typical stack"
+    stats:
+      - {value: "4", label: "separate consoles in a typical stack (synthetic)"}
+      - {value: "60", label: "days to roll out a new protection (synthetic)", highlight: true}
+      - {value: "3", label: "teams involved in every policy change (synthetic)"}
+    source: "Synthetic placeholders"
+    facts: [F2]
+  - archetype: comparison
+    headline: "From fragmented tools to *one converged platform*"
+    left:
+      label: "Point products"
+      points: ["A console per tool", "Policies drift between products", "Updates appliance by appliance", "Partial visibility and context"]
+    right:
+      label: "Cato SASE Platform"
+      points: ["One management application", "One policy, enforced everywhere", "Protection created once, global in seconds", "Shared context across users, apps, data and AI"]
+    facts: [HUB]
+  - archetype: before_after
+    before:
+      headline: "Today: every new risk adds *another tool*"
+      items: ["SWG", "CASB", "Firewall", "SD-WAN", "ZTNA", "DLP", "IPS", "RBI"]
+      caption: "Each product brings its own policy and keeps its own data"
+    after:
+      headline: "With Cato: *one platform* and one policy"
+      center: "Cato SASE Platform"
+      caption: "Converged networking and security in one cloud-native architecture"
+    facts: [HUB]
+  - archetype: pillars
+    kicker: Brand pillars
+    headline: "Effortless command over networking and security"
+    pillars:
+      - {title: "Visibility", text: "See what is happening across users, applications, data and AI agents."}
+      - {title: "Context", text: "Understand which risks matter, with shared context from one platform."}
+      - {title: "Control", text: "Act consistently and automatically, everywhere work happens."}
+    facts: [HUB]
+  - archetype: process
+    headline: "Protection is created once and *enforced everywhere*"
+    steps:
+      - {title: "Threat discovered", text: "A new technique is identified"}
+      - {title: "Protection created", text: "One engine, one policy object"}
+      - {title: "Enforced globally", text: "Every PoP, user and site"}
+      - {title: "Proven in context", text: "XDR shows where it was blocked"}
+    facts: [HUB]
+  - archetype: cycle
+    headline: "Security that *adapts* as risk changes"
+    lead: "Each pass feeds the next, so policy keeps up with the risk."
+    center: "Cato SASE Platform"
+    stages:
+      - {title: "See"}
+      - {title: "Understand"}
+      - {title: "Act"}
+      - {title: "Learn"}
+  - archetype: layers
+    headline: "One architecture from the edge to the policy"
+    layers:
+      - {title: "Management", items: ["Cato Management Application", "Policy", "Analytics"]}
+      - {title: "Security", items: ["FWaaS", "SWG", "IPS", "CASB", "DLP", "ZTNA"], highlight: true}
+      - {title: "Network", items: ["Global private backbone", "Cato PoPs", "Optimisation"]}
+      - {title: "Edges", items: ["Sites", "Users", "Cloud", "AI agents"]}
+  - archetype: hub_spoke
+    headline: "Every edge connects to *one platform*"
+    hub: "Cato SASE Platform"
+    spokes:
+      - {title: "Branches", icon: branch}
+      - {title: "Remote users", icon: remote}
+      - {title: "Data centers", icon: datacenter}
+      - {title: "Cloud apps", icon: saas}
+      - {title: "IoT and OT", icon: iot}
+      - {title: "AI agents", icon: ai}
+  - archetype: flow
+    headline: "Every flow is inspected *once, in a single pass*"
+    sources:
+      - {title: "Branch office", icon: branch}
+      - {title: "Remote user", icon: mobile}
+      - {title: "AI agent", icon: ai}
+    core:
+      title: "Cato SPACE"
+      items: ["FWaaS", "SWG", "IPS", "CASB", "DLP", "ZTNA"]
+    destinations:
+      - {title: "Internet", icon: internet}
+      - {title: "SaaS apps", icon: saas}
+      - {title: "Data center", icon: datacenter}
+  - archetype: timeline
+    headline: "How the attack surface expanded"
+    events:
+      - {date: "2016", title: "Cloud apps move work off-site"}
+      - {date: "2020", title: "Remote work becomes the default"}
+      - {date: "2023", title: "Employees adopt GenAI apps"}
+      - {date: "2025", title: "AI agents act across systems", highlight: true}
+      - {date: "2026", title: "Attackers automate with AI"}
+  - archetype: roadmap
+    headline: "Three phases, each useful *on its own*"
+    current: 1
+    phases:
+      - {label: "Phase 1", timeframe: "Weeks 0-6", title: "Connect", items: ["Sites and users", "Baseline policy"]}
+      - {label: "Phase 2", timeframe: "Weeks 6-12", title: "Secure", items: ["Retire SWG and VPN", "Enable DLP"]}
+      - {label: "Phase 3", timeframe: "Quarter 2", title: "Optimise", items: ["AI security controls", "XDR operations"]}
+  - archetype: chart
+    variant: classic
+    headline: "Example trend: tools grow, *visibility does not*"
+    chart:
+      type: column
+      categories: ["2023", "2024", "2025", "2026"]
+      series: [{name: "Security tools (synthetic)", values: [12, 18, 27, 41]}]
+      highlight: 4
+    insight: {value: "41", text: "Synthetic example values used to demonstrate the chart archetype."}
+    source: "Synthetic placeholder data"
+    facts: [F3]
+  - archetype: ring_stats
+    headline: "Example coverage: *one policy* across most of the estate"
+    stats:
+      - {percent: 100, value: "100%", label: "of sites under one policy (synthetic)"}
+      - {percent: 85, value: "85%", label: "of remote users migrated (synthetic)"}
+      - {percent: 60, value: "60%", label: "of legacy appliances retired (synthetic)", highlight: false}
+    source: "Synthetic placeholders"
+    facts: [F5]
+  - archetype: venn
+    headline: "Networking, security and AI *become one system*"
+    lead: "Cato sits where the three overlap: one engine and one policy for all of them."
+    sets: ["Networking", "Security", "AI"]
+    center: "Cato"
+  - archetype: matrix
+    headline: "Where convergence pays back *fastest*"
+    lead: "Prioritise the work that removes the most tools for the least effort."
+    x_label: "Effort"
+    y_label: "Impact"
+    highlight: 1
+    quadrants:
+      - {title: "Start here", text: "Retire VPN and SWG first"}
+      - {title: "Plan next", text: "Data center firewall consolidation"}
+      - {title: "Quick wins", text: "Unified policy for remote users"}
+      - {title: "Later", text: "Long-tail legacy appliances"}
+  - archetype: capability_grid
+    headline: "Each capability runs as a service on *the same platform*"
+    items:
+      - {title: "Cato FWaaS", text: "Firewall as a service for every edge", icon: firewall}
+      - {title: "Cato SWG", text: "Secure web access for users anywhere", icon: internet}
+      - {title: "Cato CASB", text: "Visibility and control of SaaS", icon: saas}
+      - {title: "Cato DLP", text: "Protect sensitive data in motion", icon: dlp}
+      - {title: "Cato IPS", text: "Stop exploits inline", icon: threat}
+      - {title: "Cato XDR", text: "Detect and respond with context", icon: xdr}
+  - archetype: table
+    headline: "What changes for the security team"
+    columns: ["Capability", "Today", "With Cato"]
+    rows:
+      - ["Policy", "Per product", "One policy"]
+      - ["Updates", "Appliance by appliance", "Created once, global"]
+      - ["Visibility", "Per console", "One view"]
+      - ["AI traffic", "Partial", "Inspected inline"]
+    highlight_column: 3
+  - archetype: quote
+    quote: "Security is complex. Securing it shouldn't be."
+    name: "Brand Hub"
+    role: "Voice principle: clear, not complicated"
+    source: "Cato Brand Hub"
+    facts: [HUB]
+  - archetype: case_study
+    customer: "Example customer (synthetic)"
+    industry: "Manufacturing"
+    headline: "One platform replaced a stack of point products"
+    challenge: "Synthetic example: sites, plants and remote users secured by separate tools and policies."
+    solution: "Synthetic example: converged on the Cato SASE Platform with one policy across every edge."
+    outcomes:
+      - {value: "40%", label: "less time on policy changes (synthetic)"}
+      - {value: "3 weeks", label: "to connect all sites (synthetic)"}
+    source: "Synthetic example, not a customer claim"
+    facts: [F4]
+  - archetype: demo
+    headline: "One view of every site, user and threat"
+    callouts:
+      - {title: "Global map", text: "Every site and PoP in one view", x: 0.25, y: 0.35}
+      - {title: "Story timeline", text: "Related events grouped into a story", x: 0.62, y: 0.55}
+      - {title: "Policy", text: "One rule base for every edge", x: 0.4, y: 0.8}
+  - archetype: image_ring
+    headline: "Built for the *real teams* who run security"
+    text: "The Brand Hub frames industry imagery inside the Cato Ring. Supply a licensed, high-resolution image to replace the gradient ring."
+  - archetype: template_slide
+    component: marketechture
+    headline: "Reused from the official template: the marketechture"
+  - archetype: bento
+    headline: "One platform, *every capability in view*"
+    tiles:
+      - {title: "One converged cloud", text: "Networking and security together as one intelligent system.", icon: cloud, feature: true}
+      - {title: "Visibility", text: "See what is happening across the network.", icon: visibility}
+      - {title: "Context", text: "Understand which risks matter.", icon: analytics}
+      - {title: "Control", text: "Stop attacks in real time.", icon: shield}
+      - {title: "AI agents", text: "Secure new connections and data flows.", icon: ai}
+  - archetype: orbit
+    variant: ring             # the original; obsidian would lead with iso
+    headline: "Everything connects to *one platform*"
+    center: "Cato SASE Platform"
+    lead: "Cato brings networking and security together in one cloud-native architecture, so teams see risk, understand what matters and act consistently."
+    items:
+      - {label: "Branches", icon: branch}
+      - {label: "Remote users", icon: remote}
+      - {label: "Data centers", icon: datacenter}
+      - {label: "Cloud apps", icon: saas}
+      - {label: "IoT and OT", icon: iot}
+      - {label: "AI agents", icon: ai}
+  - archetype: globe
+    kicker: Global by design
+    headline: "Created once, *enforced globally in seconds*"
+    text: "A cloud-native SASE architecture enforces protection everywhere at once. Nobody updates appliances one by one."
+    source: "Cato Brand Hub, elevator pitch"
+  - archetype: options
+    headline: "Three ways *to start*"
+    options:
+      - {name: "Network first", tagline: "Replace MPLS and appliances at the edge", points: ["SD-WAN to the Cato Cloud", "Global private backbone", "Security added per site"]}
+      - {name: "Converged SASE", tagline: "Networking and security as one", recommended: true, points: ["One management application", "One policy everywhere", "Visibility, context and control"]}
+      - {name: "Security first", tagline: "Secure users and AI apps today", points: ["ZTNA for remote users", "SSE for cloud and web", "Expand to sites later"]}
+  - archetype: device
+    headline: "One management application *for everything*"
+    device: laptop
+    text: "Supply a real screenshot with image:. Without one, a labelled placeholder shows."
+    points:
+      - {title: "See", text: "Users, applications, data and AI agents."}
+      - {title: "Understand", text: "Shared context across every engine."}
+      - {title: "Act", text: "Enforce once, everywhere."}
+  - archetype: photo_split
+    kicker: Customer story
+    headline: "Security that keeps up with *how work happens*"
+    text: "Supply an approved photograph with image:. Without one, a brand light field stands in. Never stock photos or generated people."
+  - archetype: zoom_focus
+    headline: "Three pillars, *one platform*"
+    focus: 1
+    items:
+      - {title: "Visibility", icon: visibility}
+      - {title: "Context", icon: analytics}
+      - {title: "Control", icon: shield}
+    detail:
+      headline: "Context: *know which risks matter*"
+      text: "Context is shared across users, applications, data and AI interactions, so you can tell which signals to act on."
+      points: ["One data lake for every engine", "Risk ranked by business impact", "Action from the same console"]
+  - archetype: ring_list
+    headline: "What changes for the team"
+    items:
+      - {title: "One policy everywhere", text: "Created once and enforced globally in seconds."}
+      - {title: "One view of every edge", text: "Users, applications, data and AI agents."}
+      - {title: "One engine to tune", text: "Shared context instead of a console per tool."}
+  - archetype: dot_matrix
+    headline: "Most alerts are *false positives*"
+    total: 1000
+    count: 50
+    value: "5%"
+    label: "of 1,000 daily alerts need a human (synthetic)"
+    caption: "Each dot is one alert"
+    source: "Synthetic placeholder"
+    facts: [F6]
+  - archetype: range_bars
+    headline: "Latency budget: *the engine stays in the low range*"
+    unit: "ms"
+    max: 500
+    ticks: [0, 100, 200, 300, 400, 500]
+    lower_is_better: true
+    ranges:
+      - {label: "Cato engine", min: 10, max: 35, highlight: true}
+      - {label: "Commercial services", min: 60, max: 500}
+      - {label: "Open-source models", min: 150, max: 350}
+    source: "Synthetic placeholder"
+    facts: [F7]
+  - archetype: source_page
+    headline: "Show the page *the number came from*"
+    image: "tests/fixtures/sample-page.png"
+    focus: [0.08, 0.1, 0.84, 0.25]
+    tag: "The finding"
+    text: "A real page from the source with the key region framed. Pages come from ./cps ingest (pages/)."
+    source: "Sample report (test fixture), p.1"
+  - archetype: screen
+    headline: "Show the real capture, *framed on the stage*"
+    image: "tests/fixtures/sample-page.png"
+    points:
+      - {title: "Screenshots or a recording", text: "image:, images: (two, cascaded) or video:"}
+      - {title: "A recording plays on click", text: "It grows from its frame to fill the slide"}
+    source: "Sample page (test fixture)"
+  - archetype: build_step
+    kicker: "Rollout · Step 2 of 3"
+    headline: "Each step adds *its own parts*"
+    steps: [Identity, Client, Apps]
+    current: 2
+    hub: {title: Cato SASE Platform, rows: ["Default policies", {text: "Client policy", new: true}]}
+    nodes:
+      - {id: idp, title: Identity provider, text: "SSO and SCIM", side: right, slot: 0}
+      - {id: devices, title: Managed devices, text: "Cato Client", side: left, slot: 0, new: true}
+    panel:
+      title: "Roll out the client"
+      sections:
+        - {label: What you do, items: ["Package the client", "Assign it to devices"]}
+        - {label: What you get, items: ["Secure access from day one"]}
+  - archetype: topology
+    headline: "Every edge meets *one cloud*"
+    zones:
+      - {id: cloud, title: "Cato SASE Platform", tone: cato, x: 5.0, y: 2.0, w: 4.8, h: 3.9}
+      - {id: dc, title: "Data centre", x: 10.2, y: 2.0, w: 2.53, h: 3.9}
+    nodes:
+      - {id: branch, title: "Branch", x: 0.9, y: 2.4, w: 2.2, h: 0.6}
+      - {id: remote, title: "Remote users", x: 0.9, y: 3.6, w: 2.2, h: 0.6}
+      - {id: cloudapps, title: "Cloud apps", x: 0.9, y: 4.8, w: 2.2, h: 0.6}
+      - {id: pop, title: "Cato PoP", subtitle: "SPACE engine", tone: cato, hero: true, x: 5.6, y: 2.4, w: 3.6, h: 3.0}
+      - {id: apps, title: "Private apps", x: 10.45, y: 3.6, w: 2.03, h: 0.6}
+    brackets:
+      - {id: edges, x: 0.72, y1: 2.4, y2: 5.4}
+    links:
+      - {from: branch, to: pop}
+      - {from: remote, to: pop}
+      - {from: cloudapps, to: pop}
+      - {from: pop, to: apps, step: 2}
+    annotations:
+      - {id: policy, text: "One policy for every edge", x: 0.9, y: 5.75, w: 2.6, to: [[4.2, 5.1]], step: 2}
+  - archetype: sequence
+    headline: "Every request is *inspected before it leaves*"
+    participants:
+      - {id: user, title: "User"}
+      - {id: client, title: "Cato Client", cato: true}
+      - {id: pop, title: "Cato PoP", cato: true}
+      - {id: app, title: "SaaS app"}
+    messages:
+      - {from: user, to: client, text: "Open app"}
+      - {from: client, to: pop, text: "Tunnel traffic"}
+      - {note: "Inspect", at: pop}
+    outcomes:
+      - guard: allowed
+        messages:
+          - {from: pop, to: app, text: "Forward request"}
+          - {from: app, to: user, text: "Response", return: true}
+      - guard: blocked
+        risk: true
+        messages:
+          - {from: pop, to: user, text: "Block page", return: true, risk: true}
+    legend: {other: "User and app"}
+  - archetype: team
+    headline: "The team behind *your account*"
+    people:
+      - {name: "Account Executive", role: "Owns the relationship"}
+      - {name: "Sales Engineer", role: "Designs and proves the architecture"}
+      - {name: "Customer Success", role: "Drives adoption after go-live"}
+    note: {title: "How we work", text: "One team, working to your requirements (synthetic sample content)"}
+  - archetype: cta
+    headline: "Three steps to *start converging*"
+    steps:
+      - {title: "Map today's stack", owner: "Security architecture", when: "Week 1"}
+      - {title: "Pilot two sites and remote users", owner: "Network team", when: "Weeks 2-6"}
+      - {title: "Plan the retirement path", owner: "CISO office", when: "Week 8"}
+    ask: "Decision today: approve the pilot"
+  - archetype: map
+    kicker: Real geography
+    headline: "Branches in three regions reach *the nearest PoP*"
+    view: world
+    highlight: [United Kingdom, Germany, Singapore, Brazil]
+    legend: "Countries with branches (synthetic sample)"
+    sites:
+      - {city: London, label: London}
+      - {city: Frankfurt, label: Frankfurt}
+      - {city: New York, label: New York}
+      - {city: Sao Paulo, label: São Paulo}
+      - {city: Singapore, label: Singapore, kind: hub}
+      - {city: Sydney, label: Sydney}
+    routes: [[london, new york], [frankfurt, singapore], [singapore, sydney], [new york, são paulo]]
+  - archetype: gantt
+    kicker: Rollout plan
+    headline: "Twelve weeks from kickoff to the *last branch*"
+    columns: [W1, W2, W3, W4, W5, W6, W7, W8, W9, W10, W11, W12]
+    phases:
+      - {name: Prepare, span: [1, 3]}
+      - {name: Migrate, span: [4, 9], current: true}
+      - {name: Optimise, span: [10, 12]}
+    rows:
+      - {label: Design and policy, start: 1, end: 3, state: done, note: Signed off}
+      - {label: Pilot sites, start: 3, end: 5, state: done}
+      - {label: Branch waves, bars: [{start: 5, end: 7, state: active, label: Waves 1-2}, {start: 8, end: 9.5, state: planned, label: Wave 3}]}
+      - {label: Remote users, start: 6, end: 9, state: active, note: ZTNA rollout}
+      - {label: MPLS exit, start: 9, end: 11, state: risk, note: Contract notice}
+    milestones:
+      - {at: 3, label: Policy signed off}
+      - {at: 9, label: Last branch live}
+    today: 6.5
+  - archetype: single_pass
+    kicker: Single-pass inspection
+    headline: "Every packet is inspected *once*, by every engine"
+    input: {label: Branch and remote traffic}
+    output: {label: Clean traffic out}
+    steps:
+      - {title: Firewall, text: "Application-aware rules for every port", icon: firewall}
+      - {title: SWG, text: "URL and content policy on web traffic", icon: internet}
+      - {title: IPS, text: "Signatures and behaviour against attacks", icon: threat prevention, highlight: true}
+      - {title: Anti-malware, text: "Files scanned in line", icon: sandbox}
+      - {title: DLP, text: "Sensitive data stopped on the way out", icon: data}
+  - archetype: converge
+    headline: "Six point products become *one platform*"
+    inputs:
+      - {title: MPLS, icon: network}
+      - {title: SD-WAN appliances, icon: branch}
+      - {title: Firewalls, icon: firewall}
+      - {title: VPN concentrators, icon: password}
+      - {title: Secure web gateway, icon: internet}
+      - {title: CASB, icon: cloud app}
+    hub: {title: Cato SASE Platform}
+    outputs:
+      - {title: One policy, text: "Written once for every edge", icon: consistent policy}
+      - {title: One console, text: "Every event in one place", icon: unified management, highlight: true}
+      - {title: One network, text: "The backbone carries it all", icon: global distribution}
+  - archetype: funnel
+    headline: "A day of events becomes *three decisions*"
+    facts: [F8]
+    stages:
+      - {value: "1.2M", title: Events, text: "Everything the sensors see in a day"}
+      - {value: "3,400", title: Alerts, text: "Events a rule thinks matter"}
+      - {value: "26", title: Stories, text: "Alerts correlated into incidents with context"}
+      - {value: "3", title: Decisions, text: "Stories an analyst acts on today", highlight: true}
+  - archetype: maturity
+    headline: "Most of the estate is at step two; the plan reaches *step four*"
+    lead: "Each step keeps what the last one built."
+    current: 2
+    target: 4
+    levels:
+      - {title: Separate tools, text: "A box per team"}
+      - {title: Consolidated edge, text: "SD-WAN and firewall together"}
+      - {title: Cloud security, text: "SWG and CASB as a service"}
+      - {title: Converged SASE, text: "One policy for every edge"}
+      - {title: Autonomous ops, text: "AI closes routine incidents"}
+  - archetype: switchboard
+    headline: "Phase one switches on *five controls* and leaves two for later"
+    items:
+      - {title: Application firewall, text: "By app and user", state: "on"}
+      - {title: Threat prevention, text: "IPS and anti-malware", state: "on"}
+      - {title: Web filtering, text: "One category policy", state: "on"}
+      - {title: ZTNA for contractors, text: "Identity and posture", state: "on"}
+      - {title: CASB inline, text: "Sanctioned SaaS", state: "on"}
+      - {title: DLP, text: "After Legal signs off", state: "off"}
+      - {title: RBI, text: "After the pilot", state: "off"}
+  - archetype: tree
+    headline: "A Sev 1 reaches *Cato engineering* in three steps"
+    highlight: Tier 3 engineering
+    root:
+      title: Executive sponsor
+      subtitle: Customer CIO
+      children:
+        - title: Account team
+          subtitle: AE, SE and CSM
+          children:
+            - {title: Customer success, subtitle: Monthly review}
+            - {title: Solution design, subtitle: Design authority}
+        - title: Cato support
+          subtitle: Around the clock
+          children:
+            - title: Tier 1 support
+              subtitle: First response
+              children:
+                - {title: Tier 3 engineering, subtitle: R&D on call}
+            - {title: Tier 2 support, subtitle: Diagnostics}
+        - title: Customer PMO
+          subtitle: Programme office
+          children:
+            - {title: Network team}
+            - {title: Security team}
+  - archetype: calendar
+    headline: "March holds the cutover, with a freeze around *quarter end*"
+    month: March
+    year: 2026
+    events:
+      - {date: 3, label: "Design workshop with the network team", kind: workshop}
+      - {from: 9, to: 13, label: "Wave 1 change window: UK branches", kind: window}
+      - {date: 16, label: "Policy cut-over signed off", kind: milestone}
+      - {from: 17, to: 20, label: "Wave 2 change window: EMEA", kind: window, active: true}
+      - {from: 26, to: 31, label: "Quarter-end change freeze", kind: freeze}
+    note: "Weekends stay out of every window."
+  - archetype: acronym
+    headline: "What SASE actually means, *letter by letter*"
+    letters:
+      - {term: Secure, text: "Every flow inspected inline"}
+      - {term: Access, text: "Users, sites and agents reach what they need"}
+      - {term: Service, text: "Delivered from the cloud, not boxes"}
+      - {term: Edge, text: "Enforced at the PoP nearest each user", highlight: true}
+  - archetype: roadmap
+    variant: perspective
+    headline: "From today's estate to *the platform we want*"
+    current: 1
+    phases:
+      - {label: "Now", timeframe: "Weeks 0-6", title: "Connect", items: ["Sites and users", "Baseline policy"]}
+      - {label: "Next", timeframe: "Weeks 6-12", title: "Secure", items: ["Retire SWG and VPN", "Enable DLP"]}
+      - {label: "Later", timeframe: "Quarter 2", title: "Optimise", items: ["AI security controls", "XDR operations"]}
+      - {label: "Vision", timeframe: "Next year", title: "Autonomous", items: ["AI closes routine incidents"]}
+  - archetype: hub_spoke
+    variant: lens
+    headline: "Everything meets in *one platform*"
+    hub: "Cato SASE Platform"
+    highlight: 2
+    spokes:
+      - {title: "Branches", icon: branch, text: "Sites on SD-WAN"}
+      - {title: "Remote users", icon: remote, text: "Office, home, the road"}
+      - {title: "Data centers", icon: datacenter, text: "Private apps"}
+      - {title: "Cloud apps", icon: saas, text: "IaaS and SaaS"}
+      - {title: "AI agents", icon: ai, text: "Governed like users"}
+  - archetype: roadmap
+    variant: road
+    shape: switchback
+    headline: "Four phases down *one road*"
+    current: 2
+    phases:
+      - {label: "Now", timeframe: "Weeks 0-6", title: "Connect", items: ["Sites and users", "Baseline policy"]}
+      - {label: "Next", timeframe: "Weeks 6-12", title: "Secure", items: ["Retire SWG and VPN", "Enable DLP"]}
+      - {label: "Later", timeframe: "Quarter 2", title: "Optimise", items: ["AI security controls", "XDR operations"]}
+      - {label: "Vision", timeframe: "Next year", title: "Autonomous", items: ["AI closes routine incidents"]}
+  - archetype: device
+    headline: "One experience on *every screen*"
+    devices:
+      - {kind: monitor}
+      - {kind: tablet}
+      - {kind: phone}
+    text: "Supply a real screenshot for each device with image:. Without one, a labelled placeholder shows."
+    points:
+      - {title: "Desktop", text: "The full console for the admin team."}
+      - {title: "Mobile", text: "The client on every device."}
+  - archetype: cycle
+    variant: iso
+    headline: "Every flow passes *the same five stages*"
+    lead: "Decrypt once, inspect once, enforce once. The loop never changes, wherever the traffic starts."
+    stages:
+      - {title: "Decrypt"}
+      - {title: "Classify"}
+      - {title: "Inspect", highlight: true}
+      - {title: "Enforce"}
+      - {title: "Log"}
+  - archetype: hub_spoke
+    variant: constellation
+    headline: "Every edge on *one backbone*"
+    hub: "Cato SASE Platform"
+    spokes:
+      - {title: "Branches", icon: branch, text: "Sites on SD-WAN"}
+      - {title: "Remote users", icon: remote, text: "Office, home, the road"}
+      - {title: "Data centers", icon: datacenter, text: "Private apps"}
+      - {title: "Cloud apps", icon: saas, text: "IaaS and SaaS"}
+      - {title: "IoT and OT", icon: iot, text: "Every device"}
+      - {title: "AI agents", icon: ai, text: "Governed like users"}
+  - archetype: converge
+    variant: lock
+    headline: "Networking, security, access and operations *become one*"
+    lead: "The teams that used to meet only in the incident review now work from the same platform."
+    hub: {title: "Cato SASE Platform", text: "One policy across every edge"}
+    inputs:
+      - {title: "Networking", text: "SD-WAN and the backbone"}
+      - {title: "Security", text: "SWG, CASB, DLP, IPS"}
+      - {title: "Access", text: "ZTNA for every user"}
+      - {title: "Operations", text: "XDR and one data lake"}
+  - archetype: layers
+    variant: glass
+    headline: "Four layers, *one platform*"
+    layers:
+      - {title: "Management", items: ["One console", "One policy", "One data lake"]}
+      - {title: "Security engines", items: ["SWG", "CASB", "DLP", "ZTNA", "IPS"], highlight: true}
+      - {title: "Global private backbone", items: ["PoPs on every continent"]}
+      - {title: "Edges", items: ["Sites", "Users", "Cloud", "Devices"]}
+  - archetype: orbit
+    variant: iso
+    headline: "Five services, *one platform under them*"
+    center: "Cato SASE Platform"
+    items:
+      - {label: "SD-WAN", text: "Every site on the backbone"}
+      - {label: "SSE", text: "SWG, CASB, DLP and ZTNA"}
+      - {label: "XDR", text: "Detection across every edge"}
+      - {label: "AI security", text: "Prompts and agents in policy"}
+      - {label: "Digital experience", text: "What users actually feel"}
+  - archetype: cycle
+    variant: belt
+    headline: "Operations that *never stop*"
+    center: "One loop"
+    stages:
+      - {title: "Detect"}
+      - {title: "Correlate"}
+      - {title: "Respond", highlight: true}
+      - {title: "Recover"}
+      - {title: "Improve"}
+  - archetype: process
+    variant: serpentine
+    headline: "Five steps from *box to backbone*"
+    steps:
+      - {title: "Ship the Socket", text: "Pre-configured, plugged in on site"}
+      - {title: "Connect", text: "Tunnels to the nearest PoP"}
+      - {title: "Apply policy", text: "One rule base, already written", highlight: true}
+      - {title: "Move traffic", text: "Cut over one segment at a time"}
+      - {title: "Retire MPLS", text: "Switch off the old circuit"}
+  - archetype: section
+    variant: glass
+    headline: "What changes *for you*"
+    lead: "The same policy everywhere, and a single place to see the whole estate."
+  - archetype: tree
+    variant: bilateral
+    headline: "One platform, *two families of control*"
+    highlight: "AI security"
+    root:
+      title: "Cato SASE Platform"
+      subtitle: "One policy engine"
+      children:
+        - {title: "Networking", side: left, children: [{title: "SD-WAN"}, {title: "Global backbone"}, {title: "Digital experience"}]}
+        - {title: "Access", side: left, children: [{title: "ZTNA"}, {title: "Remote users"}]}
+        - {title: "Security", side: right, children: [{title: "SWG and CASB"}, {title: "DLP"}, {title: "AI security"}]}
+        - {title: "Operations", side: right, children: [{title: "XDR"}, {title: "One data lake"}]}
+  - archetype: hub_spoke
+    variant: beacon
+    headline: "One engine, *every decision*"
+    hub: "Single-pass engine"
+    spokes:
+      - {title: "Firewall", text: "Every port and protocol"}
+      - {title: "SWG and CASB", text: "Web and SaaS"}
+      - {title: "DLP", text: "Data in motion"}
+      - {title: "ZTNA", text: "Private apps"}
+      - {title: "IPS", text: "Threats in the stream"}
+      - {title: "AI security", text: "Prompts and agents"}
+  - archetype: cycle
+    variant: knot
+    headline: "Five engines, *one pass*"
+    stages:
+      - {title: "Firewall"}
+      - {title: "SWG"}
+      - {title: "DLP", highlight: true}
+      - {title: "ZTNA"}
+      - {title: "IPS"}
+  - archetype: topology
+    projection: iso
+    headline: "Every edge meets *one platform*"
+    zones:
+      - {id: edges, title: "Your edges"}
+      - {id: cloud, title: "Cato SASE Platform", tone: cato}
+      - {id: dc, title: "Data centre"}
+    nodes:
+      - {id: branch, title: "Branch", zone: edges, icon: branch}
+      - {id: remote, title: "Remote users", zone: edges, icon: remote}
+      - {id: iot, title: "IoT and OT", zone: edges, icon: iot}
+      - {id: pop, title: "Cato PoP", subtitle: "SPACE engine", zone: cloud, tone: cato, hero: true, icon: cloud}
+      - {id: apps, title: "Private apps", zone: dc, icon: datacenter}
+      - {id: saas, title: "Cloud apps", zone: dc, icon: saas}
+    links:
+      - {from: branch, to: pop}
+      - {from: remote, to: pop}
+      - {from: iot, to: pop}
+      - {from: pop, to: apps, step: 2}
+      - {from: pop, to: saas, step: 2, both: true}
+  - archetype: roadmap
+    variant: gauge
+    headline: "Halfway through *Secure*"
+    current: 2
+    phases:
+      - {label: "Phase 1", timeframe: "Weeks 0-6", title: "Connect", items: ["Sites and users", "Baseline policy"]}
+      - {label: "Phase 2", timeframe: "Weeks 6-12", title: "Secure", items: ["Retire SWG and VPN", "Enable DLP"]}
+      - {label: "Phase 3", timeframe: "Quarter 2", title: "Optimise", items: ["AI security controls", "XDR operations"]}
+  - archetype: cycle
+    variant: rim
+    headline: "We are in *stage three*"
+    lead: "Every customer goes round the same loop. This quarter we are inspecting, with the next two stages planned."
+    stages:
+      - {title: "Connect"}
+      - {title: "Classify"}
+      - {title: "Inspect", highlight: true}
+      - {title: "Enforce"}
+      - {title: "Learn"}
+  - archetype: device
+    device: laptop
+    crop: right
+    headline: "The console at *real size*"
+    text: "Supply a real screenshot with image:. Without one, a labelled placeholder shows."
+    points:
+      - {title: "See", text: "Every flow from every edge."}
+      - {title: "Act", text: "Change policy once."}
+  - archetype: statement
+    variant: frost
+    kicker: "The promise"
+    text: "Securing it *shouldn't be* hard"
+    attribution: "One platform for networking, security and access"
+  - archetype: statement
+    variant: sonar
+    kicker: "Detection"
+    text: "If it moves on your network, *we see it*"
+    attribution: "Every flow, every edge, inspected once"
+  - archetype: stat_row
+    variant: glass
+    headline: "Example results, *on glass*"
+    facts: [F3]
+    source: "Synthetic placeholder data"
+    stats:
+      - {value: "41", label: "security tools in the example estate", trend: [12, 18, 27, 41], source: "Synthetic example"}
+      - {value: "1", label: "platform after consolidation", highlight: true}
+      - {value: "12", label: "tools in the first year of the example", source: "Synthetic example"}
+  - archetype: capability_grid
+    variant: hive
+    headline: "Many services, *one platform* under them"
+    items:
+      - {title: "Cato FWaaS", text: "Firewall as a service for every edge", icon: firewall}
+      - {title: "Cato SWG", text: "Secure web access for users anywhere", icon: internet}
+      - {title: "Cato CASB", text: "Visibility and control of SaaS", icon: saas, highlight: true}
+      - {title: "Cato DLP", text: "Protect sensitive data in motion", icon: dlp}
+      - {title: "Cato IPS", text: "Stop exploits inline", icon: threat}
+      - {title: "Cato XDR", text: "Detect and respond with context", icon: xdr}
+  - archetype: team
+    variant: fan
+    headline: "Three people, *one account*"
+    people:
+      - {name: "Account Executive", role: "Owns the relationship"}
+      - {name: "Sales Engineer", role: "Designs and proves the architecture"}
+      - {name: "Customer Success", role: "Drives adoption after go-live"}
+    note: {title: "How we work", text: "One team, working to your requirements (synthetic sample content)"}
+  - archetype: timeline
+    variant: horizon
+    headline: "How the attack surface *kept expanding*"
+    events:
+      - {date: "2016", title: "Cloud apps move work off-site"}
+      - {date: "2020", title: "Remote work becomes the default"}
+      - {date: "2023", title: "Employees adopt GenAI apps"}
+      - {date: "2025", title: "AI agents act across systems", highlight: true}
+      - {date: "2026", title: "Attackers automate with AI"}
+  - archetype: cta
+    variant: climb
+    headline: "Three steps, *one decision*"
+    steps:
+      - {title: "Map today's stack", owner: "Security architecture", when: "Week 1"}
+      - {title: "Pilot two sites and remote users", owner: "Network team", when: "Weeks 2-6"}
+      - {title: "Plan the retirement path", owner: "CISO office", when: "Week 8"}
+    ask: "Decision today: approve the pilot"
+  - archetype: roadmap
+    headline: "A year from the first site to *one platform*"
+    current: 5
+    milestones:
+      - {label: Jan, title: Kick-off, text: "Design workshop, success criteria"}
+      - {label: Feb, title: Pilot sites, text: "Two branches on the backbone"}
+      - {label: Mar, title: ZTNA pilot, text: "Remote staff on the client"}
+      - {label: Apr, title: Wave 1, text: "UK branches"}
+      - {label: May, title: Policy cut-over, text: "Firewall rules move across"}
+      - {label: Jun, title: Wave 2, text: "EMEA branches"}
+      - {label: Jul, title: CASB, text: "Sanctioned apps in policy"}
+      - {label: Aug, title: Wave 3, text: "Americas branches"}
+      - {label: Sep, title: DLP, text: "Data rules on web and SaaS"}
+      - {label: Oct, title: MPLS exit, text: "Circuits switched off"}
+      - {label: Nov, title: XDR, text: "Detection across every edge"}
+      - {label: Dec, title: Handover, text: "One console, one policy"}
+  - archetype: kpi
+    headline: The quarter closed ahead on *three of four* measures
+    kicker: Q3 scorecard
+    kpis:
+    - label: Sites on the platform
+      value: '41'
+      target: '45'
+      trend: up
+      good: true
+      spark:
+      - 22
+      - 26
+      - 29
+      - 33
+      - 38
+      - 41
+    - label: Service uptime
+      value: 99.95%
+      target: 99.9%
+      trend: flat
+      good: true
+      spark:
+      - 99.93
+      - 99.96
+      - 99.94
+      - 99.95
+      - 99.96
+      - 99.95
+    - label: Open tickets
+      value: '12'
+      target: '10'
+      trend: down
+      good: true
+      spark:
+      - 31
+      - 27
+      - 22
+      - 19
+      - 15
+      - 12
+    - label: Days to add a site
+      value: '6'
+      target: '3'
+      trend: up
+      good: false
+      spark:
+      - 3
+      - 3
+      - 4
+      - 4
+      - 5
+      - 6
+    facts:
+    - F9
+  - archetype: retro
+    headline: What the first wave of sites taught us
+    kicker: Rollout review
+    went_well:
+    - Every site cut over on its planned night
+    - The help desk took fewer calls than a normal week
+    - One policy now covers stores and offices
+    to_improve:
+    - Circuits were ordered after the hardware shipped
+    - Store managers heard about the change late
+    - Two printers needed rules nobody had listed
+    next:
+    - Order circuits eight weeks ahead
+    - Brief each region a fortnight before
+    - Add a device survey to the site checklist
+    facts:
+    - F9
+  - archetype: waterfall
+    headline: Where the network budget goes *after the move*
+    kicker: Annual run rate
+    start:
+      label: Run rate today
+      value: 4.2
+    deltas:
+    - label: Cato subscription
+      value: 1.1
+    - label: MPLS circuits ended
+      value: -1.6
+    - label: Firewall refresh avoided
+      value: -0.9
+    - label: Support contracts dropped
+      value: -0.4
+    end:
+      label: Run rate after
+    unit:
+      prefix: $
+      suffix: M
+    note: Annual figures from the finance model, in millions.
+    facts:
+    - F9
+  - archetype: heatmap
+    headline: Rollout by region shows *where the next wave goes*
+    kicker: Readiness by control
+    across:
+    - Firewall
+    - Web gateway
+    - Threat prevention
+    - Remote access
+    - Data controls
+    down:
+    - label: Northern Europe
+      values:
+      - 4
+      - 4
+      - 4
+      - 3
+      - 2
+    - label: Southern Europe
+      values:
+      - 4
+      - 3
+      - 3
+      - 2
+      - 1
+    - label: North America
+      values:
+      - 4
+      - 4
+      - 3
+      - 3
+      - 1
+    - label: Asia Pacific
+      values:
+      - 2
+      - 2
+      - 1
+      - 1
+      - 0
+    scale:
+    - Not started
+    - In pilot
+    - Live
+    facts:
+    - F9
+  - archetype: findings
+    headline: What four weeks of pilot traffic *showed*
+    kicker: Pilot readout
+    findings:
+    - title: Guest Wi-Fi can reach the tills
+      severity: high
+      evidence: Nine of twelve stores had no rule between the networks.
+      action: Segment the tills this month
+    - title: Files leave through personal accounts
+      severity: medium
+      evidence: Forty uploads a day went to storage nobody approved.
+      action: Switch on the upload policy
+    - title: Old VPN client on finance laptops
+      severity: low
+      evidence: Fourteen devices, all due for replacement.
+      action: Swap them next quarter
+    facts:
+    - F9
+  - archetype: recommendation
+    headline: We would start with *the stores*
+    kicker: Recommendation
+    recommend: Roll out to all 140 stores in three waves, starting with the north.
+    because:
+    - Pilot stores cut help desk calls by a third
+    - Store hardware is due for refresh anyway
+    - The data centres can follow once stores are stable
+    by: 30 June
+    facts:
+    - F9
+  - archetype: swot
+    headline: Why this is *the year* to change
+    kicker: Where we stand
+    strengths:
+    - Strong network team
+    - Clean address plan
+    - Budget already approved
+    weaknesses:
+    - Five consoles for one policy
+    - VPN for every remote user
+    opportunities:
+    - Three contracts end this year
+    - Store refresh is planned
+    - New sites need no hardware
+    threats:
+    - Appliances leave support in 2027
+    - A second acquisition is likely
+    facts:
+    - F9
+  - archetype: gap
+    headline: One step up on *every measure* by year end
+    kicker: Maturity assessment
+    scale:
+    - Ad hoc
+    - Automated
+    gaps:
+    - label: Site connectivity
+      now: 3
+      target: 4
+      note: MPLS at nine sites
+    - label: Remote access
+      now: 1.5
+      target: 4
+      note: VPN for everyone
+    - label: Threat prevention
+      now: 2
+      target: 3.5
+      note: Tuned per appliance
+    - label: Visibility
+      now: 2.5
+      target: 4
+      note: Three consoles
+    facts:
+    - F9
+  - archetype: exercise
+    headline: Map one site before we redesign it
+    kicker: Exercise 1
+    task: Pick a branch you know well and draw how its traffic leaves the building.
+    minutes: 15
+    groups: Groups of four
+    steps:
+    - List every box between the users and the internet
+    - Mark who looks after each one
+    - Circle the part that breaks most often
+    output: One sketch per group, with the weak spot circled
+    facts:
+    - F9
+  - archetype: quiz
+    headline: Where is the policy *enforced*?
+    kicker: Knowledge check
+    question: A user in Lisbon opens a SaaS app. Where is the traffic inspected?
+    choices:
+    - On the laptop
+    - At the nearest PoP
+    - In the head office
+    - At the app
+    answer: 2
+    explain: Every flow is inspected at the PoP it enters, close to the user.
+    facts:
+    - F9
+  - archetype: persona
+    headline: Talk to the network lead about *her nights*
+    kicker: Buyer profile
+    persona:
+      name: Maria Costa
+      role: Head of network, retail
+      about: Runs 300 stores with a team of six.
+    cares:
+    - Stores open on time
+    - A calm on-call rota
+    - Clear change windows
+    pains:
+    - Firewalls patched by hand
+    - Four vendors to chase
+    say:
+    - A new store is live in a day
+    - One policy reaches every site
+    avoid:
+    - Talking price first
+    - Product names
+    facts:
+    - F9
+  - archetype: do_dont
+    headline: How to run the discovery *workshop*
+    kicker: Field guide
+    do:
+    - Start with the sites they worry about
+    - Write their words on the board
+    - Agree the next step
+    dont:
+    - Read the slides aloud
+    - Argue about the incumbent
+    - Leave without a date
+    facts:
+    - F9
+  - archetype: whats_new
+    headline: What changed in the *spring release*
+    kicker: Release notes
+    changes:
+    - title: Policy search
+      tag: new
+      text: Find any rule by user, site or app in a second.
+    - title: Site health view
+      tag: new
+      text: Every link and tunnel on one screen, live.
+    - title: Mobile tunnel setup
+      tag: improved
+      text: Laptops and phones connect in about half the time.
+    - title: Faster log search
+      tag: improved
+      text: A month of events comes back in seconds.
+    - title: Exports keep filters
+      tag: fixed
+      text: A saved report opens the way you left it.
+    facts:
+    - F9
+  - archetype: spotlight
+    headline: Every site's health on *one screen*
+    feature: Site health
+    tag: New this spring
+    what: A live view of each site's links, tunnels and nearest PoP.
+    why: The network team sees a failing link before the store does, and knows which carrier to call.
+    how:
+    - Open Monitoring and choose Site health
+    - Pin the sites you watch most
+    facts:
+    - F9
+  - archetype: positioning
+    headline: How we say it *in one sentence*
+    audience: IT teams at growing retailers
+    need: need each new store online on day one
+    product: Cato SASE Platform
+    category: one cloud service for network and security
+    benefit: puts a store online with a socket and a policy
+    unlike: a firewall and a router shipped to every branch
+    difference: run every check once, at the nearest PoP
+    facts:
+    - F9
+  - archetype: talk_track
+    headline: The demo in *four beats*
+    kicker: Talk track
+    beats:
+    - say: 'Start with the problem they named: sites that take weeks to bring online.'
+      ask: How long did the last store take?
+      show: The site list, empty
+      time: 2 min
+    - say: Add a site with a socket and one policy, live.
+      show: The new site turning green
+      time: 4 min
+    - say: Put a remote user on the same rules as the office.
+      ask: Who manages remote access today?
+      show: One rule for both
+      time: 3 min
+    - say: Close on the single console and the single bill.
+      ask: What would you retire first?
+      time: 1 min
+    facts:
+    - F9
+  - archetype: poll
+    headline: Most of the room wants the *branches* moved first
+    kicker: Show of hands
+    question: Which group should move to the new network first?
+    votes:
+    - label: Branch offices
+      value: 19
+    - label: Remote and hybrid staff
+      value: 11
+    - label: The two data centres
+      value: 6
+    - label: Leave it to the pilot results
+      value: 0
+    total: 36
+    facts:
+    - F9
+  - archetype: decisions
+    headline: What we agreed today, and *who owns it*
+    kicker: Decision log
+    decisions:
+    - title: Nine sites move in the first wave
+      by: Network team
+      when: Week 2
+    - title: One policy for users and sites from day one
+      by: IT security
+      when: Week 2
+      highlight: true
+    - title: The old firewalls stay on standby for a month
+      by: Operations
+      when: Week 6
+    - title: The service desk gets a runbook before go-live
+      by: Service desk
+      when: Week 4
+    facts:
+    - F9
+  - archetype: takeaways
+    headline: What to remember from *today's session*
+    kicker: Takeaways
+    takeaways:
+    - title: One policy covers users and sites
+      text: Rules are written once and follow people wherever they connect.
+    - title: The pilot proves it in weeks
+      text: Nine sites, chosen with the regions, before any wider rollout.
+    - title: The service desk is ready first
+      text: Runbooks and training land before the first cutover night.
+    facts:
+    - F9
+  - archetype: day_in_life
+    headline: Where a remote engineer's *day slows down*
+    kicker: A day in the life
+    moments:
+    - time: 8am
+      title: Signs in from home
+      text: The VPN needs a restart.
+      pain: true
+    - time: '10:00'
+      title: Pulls a build
+      text: Routed via head office.
+    - time: 1:30 pm
+      title: Joins a call from a cafe
+      text: Guest Wi-Fi blocks it.
+      pain: true
+    - time: '16:00'
+      title: Opens a supplier file
+      text: Scanned first.
+    - time: '19:00'
+      title: Hands over to the night team
+      text: Same rules.
+    facts:
+    - F9
+  - archetype: battlecard
+    headline: Where we beat the incumbent *after day one*
+    kicker: Competitive brief
+    against: The incumbent SD-WAN vendor
+    win:
+    - A new site is live in a day, with the security already on it
+    - Remote users get the same policy as the offices
+    - Upgrades happen in the cloud, during the working week
+    watch:
+    - Their appliances are already on the floor
+    - The network team knows their console
+    ask:
+    - Who patches the firewalls, and how often?
+    - What does a remote user connect to?
+    - How many consoles show one incident?
+    proof: Nine pilot sites went live in three weeks, with no change freeze.
+    facts:
+    - F9
+  - archetype: harvey
+    headline: How far each option *covers* the five things the customer asked for
+    vendors:
+    - Today
+    - Vendor A
+    - Vendor B
+    - Cato
+    highlight: 4
+    capabilities:
+    - label: Private access without a VPN
+      scores:
+      - 1
+      - 3
+      - 2
+      - 4
+    - label: Threat prevention on every flow
+      scores:
+      - 2
+      - 3
+      - 3
+      - 4
+    - label: One policy for sites and users
+      scores:
+      - 0
+      - 2
+      - 1
+      - 4
+    - label: Firewall inside the data centre
+      scores:
+      - 3
+      - 4
+      - 2
+      - 2
+    - label: A new site live in a day
+      scores:
+      - 0
+      - 1
+      - 3
+      - 4
+    facts:
+    - F9
+  - archetype: objections
+    headline: What the room will say, and *what to say back*
+    kicker: Objection handling
+    objections:
+    - they: A cloud service adds latency.
+      you: Traffic joins the backbone at the nearest PoP, a few milliseconds from the user.
+      proof: Pilot latency report, week three
+    - they: We signed a three-year hardware deal.
+      you: Run the service beside it. Each site moves when its contract line ends.
+      proof: Co-existence design in the rollout plan
+    - they: Security belongs with the security vendor.
+      you: The same engines inspect every flow, and one team writes the policy.
+      proof: Single-pass architecture brief
+    facts:
+    - F9
+  - archetype: landscape
+    headline: The market splits on *how it is delivered*, and we sit where the two meet
+    kicker: Positioning
+    x_axis:
+      low: A box at each site
+      high: One cloud service
+      label: How it is delivered
+    y_axis:
+      low: Network only
+      high: Network and security
+      label: What it covers
+    players:
+    - name: Cato
+      x: 88
+      y: 86
+      us: true
+      note: One service, one policy
+    - name: The incumbent
+      x: 16
+      y: 78
+      note: Strong firewall, box by box
+    - name: Vendor A
+      x: 38
+      y: 58
+      note: Appliances with a cloud console
+    - name: Vendor B
+      x: 78
+      y: 30
+      note: Cloud network, security bolted on
+    - name: Carrier MPLS
+      x: 30
+      y: 12
+      note: A managed circuit
+    facts:
+    - F9
+  - archetype: decision_tree
+    headline: The *data centre* link depends on its traffic
+    kicker: Design choice
+    question: How much traffic still has to reach the data centre?
+    branches:
+    - answer: Most of it
+      then: Keep both circuits, add a Socket to each
+      note: Safe, and the bill stays.
+    - answer: About half
+      then: One circuit plus internet, two Sockets
+      note: Cuts cost, keeps a fallback.
+      recommended: true
+    - answer: Very little
+      then: Internet only, apps moved to the cloud
+      note: Cheapest once the apps move.
+    facts:
+    - F9
+  - archetype: scenarios
+    headline: What the move could save over *three years*
+    kicker: Business case
+    scenarios:
+    - name: Fast rollout
+      text: All sites live by the end of the year
+      value: +34%
+      likelihood: 25
+    - name: Planned rollout
+      text: Sites move as their contracts end
+      value: +22%
+      likelihood: 55
+      base: true
+    - name: Slow rollout
+      text: The renewals slip into next year
+      value: +9%
+      likelihood: 20
+    facts:
+    - F9
+  - archetype: forces
+    headline: The case for moving the *branches* this year
+    kicker: Force field
+    change: Move the branches to SASE
+    driving:
+    - text: Renewals due in March
+      weight: 3
+    - text: Fewer consoles to run
+      weight: 2
+    - text: New sites open faster
+      weight: 1
+    restraining:
+    - text: Staff time at each site
+      weight: 2
+    - text: The circuit contract runs to June
+      weight: 3
+    facts:
+    - F9
+  - archetype: spectrum
+    headline: We keep the *policy* and hand over the running
+    kicker: Operating model
+    poles:
+    - Run it ourselves
+    - Fully managed
+    positions:
+    - label: Today
+      at: 12
+      note: Six tools, all run in house
+    - label: Co-managed
+      at: 55
+      note: We set policy, the provider runs it
+      highlight: true
+    - label: Managed SOC
+      at: 88
+      note: Everything handed over
+    facts:
+    - F9
+  - archetype: pyramid
+    headline: Most sites only need the *bottom two layers*
+    kicker: How the rollout stacks up
+    tiers:
+    - title: Custom rules
+      text: Written for the few sites with special needs.
+    - title: Regional controls
+      text: Local breakout and data rules for each region.
+    - title: Shared policy
+      text: One rule base every branch inherits on day one.
+      highlight: true
+    - title: The backbone
+      text: Every site on the private network through its nearest PoP.
+    facts:
+    - F9
+  - archetype: iceberg
+    headline: What the firewall estate really costs
+    kicker: Total cost of ownership
+    above:
+    - title: Hardware refresh
+      text: Boxes replaced every five years.
+    - title: Support contracts
+      text: Renewed per appliance, per site.
+    below:
+    - title: Patching windows
+      text: Weekend work at every site, four times a year.
+    - title: Rule sprawl
+      text: Thousands of rules nobody dares to delete.
+    - title: Backhauled traffic
+      text: Cloud apps routed through the data centre.
+    - title: Audit prep
+      text: Weeks of evidence gathering before each review.
+    facts:
+    - F9
+  - archetype: bullseye
+    headline: The pilot works from the *centre out*
+    kicker: Pilot scope
+    rings:
+    - title: Finance team
+      text: Thirty users on the apps that close the quarter.
+    - title: Head office
+      text: Every user in the main building, on the office socket.
+    - title: Branches
+      text: Two sites with the most help-desk tickets about speed.
+    facts:
+    - F9
+  - archetype: fishbone
+    headline: Four reasons the VPN gets the blame
+    kicker: Root cause review
+    effect: Remote users say the VPN is slow
+    causes:
+    - title: Backhaul
+      subs:
+      - All traffic via head office
+      - Cloud apps take the long way
+    - title: Capacity
+      subs:
+      - Concentrator at its limit
+      - No spare for peaks
+    - title: Home networks
+      subs:
+      - Shared Wi-Fi
+      - Old routers
+    - title: Client
+      subs:
+      - Three versions in use
+      - Reconnects after sleep
+    facts:
+    - F9
+  - archetype: north_star
+    headline: The network plan has *one aim* this year
+    goal: Any office can open in a day and run the same rules as head office
+    measures:
+    - title: Days to open a site
+      value: '1'
+      text: Lease signed to first user online.
+    - title: Sites on one policy
+      value: '140'
+      text: Every branch, warehouse and shop.
+    - title: Firewalls to patch
+      value: '0'
+      text: The last go when leases end.
+    source: Network plan, sample
+    facts:
+    - F9
+  - archetype: change_impact
+    headline: Who the branch cutover touches, and *how much*
+    change: Moving 40 branches onto Cato
+    impacts:
+    - who: Branch managers
+      what_changes: One night of downtime per site, booked a month ahead.
+      level: 2
+      support: A cutover calendar and a named contact
+    - who: Network team
+      what_changes: Rules move from forty boxes to one console.
+      level: 3
+      support: Two weeks of hands-on training
+    - who: Store staff
+      what_changes: Nothing visible, apart from a faster till.
+      level: 1
+      support: A note from the regional lead
+    - who: Finance
+      what_changes: Circuit contracts end over two quarters.
+      level: 1
+      support: A schedule of exit dates
+    source: Rollout plan, sample
+    facts:
+    - F9
+  - archetype: standards
+    headline: The design covers most of the *standards you report on*
+    frameworks:
+    - name: ISO 27001
+      state: covered
+      note: Controls mapped in the design pack.
+    - name: NIS2
+      state: covered
+      note: Logging and incident reports in scope.
+    - name: PCI DSS
+      state: partial
+      note: Card zones need a segment review.
+    - name: SOC 2
+      state: roadmap
+      note: Evidence pack planned for next year.
+    source: 'Placeholder: confirm with the compliance team'
+    facts:
+    - F9
+  - archetype: benefits
+    headline: What each person in the room *gets from it*
+    benefits:
+    - for: CIO
+      title: A network that keeps pace
+      text: New sites open in days on the same rules.
+    - for: Security team
+      title: One policy, seen in one place
+      text: Each flow is checked once and logged there.
+    - for: Service desk
+      title: Fewer tickets about access
+      text: Users sign in once, and the VPN calls stop.
+    source: Discovery notes, sample
+    facts:
+    - F9
+  - archetype: anatomy
+    headline: What sits inside a *Cato PoP*
+    kicker: Under the hood
+    subject: Cato PoP
+    parts:
+    - title: Routing
+      text: Picks the best path across the backbone.
+    - title: Security engines
+      text: Firewall and IPS look at traffic in one pass.
+    - title: Policy
+      text: The same rules for every site and user.
+    - title: Logging
+      text: Every flow lands in one data lake.
+    facts:
+    - F9
+  - archetype: equation
+    headline: What the pilot *added up to* by week six
+    kicker: The pilot
+    terms:
+    - title: Nine sites
+      text: Moved onto Sockets over three weekends.
+    - title: 400 users
+      text: Swapped the old VPN for the Client.
+    - title: One policy
+      text: Written once and applied everywhere.
+    result:
+      title: Everything runs from one console
+      text: Three tools retired by the end of the quarter.
+    facts:
+    - F9
+  - archetype: myths
+    headline: Most rooms hold the same *three beliefs*
+    kicker: Clearing the air
+    myths:
+    - myth: It only suits big companies.
+      fact: A retailer with twelve stores went live in a week.
+    - myth: Remote users still need a VPN.
+      fact: The Client links them to the nearest PoP.
+    - myth: We lose control of our policy.
+      fact: Your team writes every rule in one console.
+    facts:
+    - F9
+  - archetype: glossary
+    headline: '*The architecture* rests on five words'
+    kicker: Glossary
+    definitions:
+    - term: SASE
+      meaning: Networking and security sold as one cloud service.
+    - term: ZTNA
+      meaning: Access to one app at a time, checked on every request.
+    - term: SWG
+      meaning: The gateway that filters web traffic for every user.
+    - term: CASB
+      meaning: Controls that see which cloud apps people use.
+    - term: DLP
+      meaning: Rules that keep sensitive data where it belongs.
+    facts:
+    - F9
+  - archetype: storyboard
+    headline: A remote engineer's Monday, *start to finish*
+    frames:
+    - title: Opens the laptop
+      text: The client finds the nearest PoP before the kettle boils.
+      icon: mobile-laptop
+    - title: Reaches the build server
+      text: Private access to the data centre, with no VPN.
+      icon: cloud-dc
+    - title: Uploads to a new app
+      text: The file is checked inline and held for review.
+      icon: cloud-app
+    - title: Gets on with the day
+      text: Security can read the whole session later in one log.
+      icon: visibility
+      highlight: true
+    facts:
+    - F9
+  - archetype: principles
+    headline: How we run the *security programme*
+    principles:
+    - title: Inspect everything, everywhere
+      text: Traffic from an office or a phone meets the same engine.
+    - title: Least access by default
+      text: People reach the apps their role needs and nothing else.
+    - title: One place to look
+      text: Network and security events share one log.
+    - title: Change without a ticket queue
+      text: A new site goes live from the console in minutes.
+    facts:
+    - F9
+  - archetype: impact_chain
+    headline: How one unpatched VPN becomes *a board-level problem*
+    chain:
+    - title: Patch slips a month
+      text: The appliance needs a maintenance window.
+    - title: Attacker gets in
+      text: A known flaw opens the remote access gateway.
+    - title: Ransomware spreads
+      text: Flat network, nothing in the way.
+    - title: Operations stop
+      text: Plants and warehouses go offline for days.
+    facts:
+    - F9
+  - archetype: use_cases
+    headline: Where teams start with *Cato SASE*
+    cases:
+    - title: Replace MPLS
+      who: Retail
+      text: 200 stores move to internet lines.
+      result: WAN cost down by a third
+    - title: Retire the VPN
+      who: Finance
+      text: Advisers reach trading apps anywhere.
+      result: Logins in seconds
+    - title: Secure the plants
+      who: Manufacturing
+      text: OT networks sit behind one policy.
+      result: Every device visible
+    - title: Merge two networks
+      who: Healthcare
+      text: An acquired group joins in weeks.
+      result: Access from day one
+    facts:
+    - F9
+  - archetype: swimlanes
+    headline: A policy change passes through *three teams*
+    kicker: Change process
+    across:
+    - Request
+    - Review
+    - Build
+    - Release
+    lanes:
+    - name: Security
+      cells:
+      - ''
+      - Checks the risk
+      - Writes the rule
+      - ''
+    - name: Network
+      cells:
+      - ''
+      - ''
+      - Tests it on the pilot
+      - Pushes it to every PoP
+    - name: App owner
+      cells:
+      - Asks for access
+      - ''
+      - ''
+      - Confirms it works
+    facts:
+    - F9
+  - archetype: kanban
+    headline: The rollout is *halfway* and nothing is stuck
+    kicker: Rollout status
+    board:
+    - title: Next
+      cards:
+      - Austin
+      - Denver
+      - title: Mexico City
+        tag: New ISP
+    - title: In progress
+      cards:
+      - Lyon
+      - title: Madrid
+        tag: This week
+    - title: Live
+      cards:
+      - Rotterdam
+      - Leeds
+      - Porto
+      - Gdansk
+    facts:
+    - F9
+  - archetype: day_plan
+    headline: The workshop day, *hour by hour*
+    kicker: Onsite agenda
+    slots:
+    - time: 09:00
+      title: Welcome and goals
+      text: What the pilot has to prove by June.
+    - time: 09:30
+      title: How traffic reaches the nearest PoP
+    - time: '10:45'
+      title: Coffee
+      kind: break
+    - time: '11:00'
+      title: Write a policy for the finance team
+      kind: exercise
+      text: Small groups, one laptop each.
+    - time: '12:30'
+      title: Lunch
+      kind: break
+    - time: '13:30'
+      title: Read the events from the pilot sites
+    end: '15:00'
+    facts:
+    - F9
+  - archetype: dependencies
+    headline: The *identity provider* holds up three teams
+    kicker: Rollout order
+    dependencies:
+    - title: Identity provider linked
+    - title: Remote user rollout
+      needs:
+      - Identity provider linked
+    - title: Site policies
+      needs:
+      - Identity provider linked
+    - title: Admin roles
+      needs:
+      - Identity provider linked
+    - title: Pilot sign-off
+      needs:
+      - Site policies
+      - Remote user rollout
+    facts:
+    - F9
+  - archetype: status
+    headline: Two workstreams need a *decision* this month
+    kicker: Programme status
+    workstreams:
+    - name: Branch cutover
+      state: on_track
+      progress: 64
+      note: Wave 2 sites are booked for March
+    - name: Remote access
+      state: done
+      progress: 100
+      note: All 4,000 users are off the old VPN
+    - name: Data centre links
+      state: at_risk
+      progress: 40
+      note: The second circuit is three weeks late
+    - name: Cloud connectors
+      state: on_track
+      progress: 55
+      note: Two of four regions are live
+    - name: Policy migration
+      state: off_track
+      progress: 15
+      note: The rule review waits on security
+    facts:
+    - F9
+  - archetype: okrs
+    headline: Three measures tell us whether the move worked
+    kicker: Q3 objective
+    objective: Give every office the same secure path to the cloud
+    key_results:
+    - title: Branch sites on Cato sockets
+      progress: 64
+      value: 38 of 60 sites
+    - title: Users on ZTNA instead of VPN
+      progress: 82
+      value: 4,100 of 5,000 users
+    - title: Median days to open a new site
+      progress: 40
+      value: 12 days, aiming for 5
+    facts:
+    - F9
+  - archetype: waves
+    headline: Wave two is under way and the largest group comes last
+    kicker: Migration plan
+    waves:
+    - name: Pilot
+      when: Jan
+      count: 4
+      state: done
+    - name: UK offices
+      when: Mar to Apr
+      count: 18
+      state: now
+    - name: Europe
+      when: May to Jul
+      count: 26
+      state: next
+    - name: Americas
+      when: Q4
+      count: 31
+      state: next
+    facts:
+    - F9
+  - archetype: countdown
+    headline: The renewal window closes before the next board meeting
+    kicker: Contract renewal
+    deadline: Renewal on 1 October
+    days: 47
+    of: 120
+    marks:
+    - when: 12 Aug
+      label: Proposal to procurement
+      done: true
+    - when: 2 Sep
+      label: Security review signed off
+    - when: 20 Sep
+      label: Board approval
+    facts:
+    - F9
+  - archetype: open_questions
+    headline: '*Five things* stay open as the room leaves'
+    kicker: Open questions
+    unresolved:
+    - question: Do branch firewalls stay until the pilot ends?
+      owner: Network team
+      by: Week 2
+      lead: true
+    - question: Which users go first?
+      owner: HR and IT
+      by: Week 1
+    - question: Who staffs the help desk on cutover night?
+    - question: Is the old VPN switched off or left idle?
+      owner: Security lead
+    - question: When do we tell the regional teams?
+      owner: Comms
+      by: Friday
+    facts:
+    - F9
+  - archetype: breakout_groups
+    headline: Each table owns *one piece* of the plan
+    kicker: Breakout groups
+    breakouts:
+    - name: Sites
+      task: Agree the first wave of branches
+      people: Ana, Joe
+      room: Hall A
+    - name: Users
+      task: Pick the pilot group
+      people: HR and IT
+      room: Hall A
+    - name: Policy
+      task: Draft the first ten rules
+      people: Sam, Priya
+    - name: Support
+      task: Plan cutover night
+      room: Hall B
+    - name: Budget
+      task: Map the contract renewals
+      people: Lee
+      room: Hall C
+    facts:
+    - F9
+  - archetype: parking_lot
+    headline: What we set aside *this morning*
+    kicker: Parking lot
+    parked:
+    - title: Branch printers on the old VLAN
+      raised_by: Ana
+      next: Check with the print vendor
+    - title: A second PoP for the Asia offices
+      raised_by: Network team
+      next: Latency test in May
+    - title: Training for the help desk
+      next: Book after the pilot
+    - title: Who pays for the extra circuits
+      raised_by: Finance
+    - title: Logging to the current SIEM
+      raised_by: SecOps
+      next: Demo the integration
+    facts:
+    - F9
+  - archetype: pros_cons
+    headline: '*The pros* tip the scale'
+    kicker: Pros and cons
+    subject: Putting remote users on the platform this quarter
+    pros:
+    - text: One client replaces the VPN
+      weight: 3
+    - text: One policy, office or home
+      weight: 2
+    - text: Help desk sees every session
+      weight: 1
+    cons:
+    - text: Laptops need a new client
+      weight: 2
+    - text: Training before rollout
+      weight: 1
+    verdict: Go ahead, starting with the sales team in May
+    facts:
+    - F9
+  - archetype: plans
+    headline: Every plan runs on *the same platform*
+    kicker: Pricing
+    per: per site per month
+    plans:
+    - name: Essentials
+      price: $400
+      for: Branches that need a secure link
+      includes:
+      - SD-WAN and the private backbone
+      - Firewall as a service
+      - One console
+    - name: Professional
+      price: $650
+      for: Most retail and office estates
+      recommended: true
+      includes:
+      - SD-WAN and the private backbone
+      - Threat prevention on every flow
+      - Secure web access for users
+      - One console
+    - name: Enterprise
+      price: $900
+      for: Regulated and global estates
+      includes:
+      - Everything in Professional
+      - Data protection for SaaS apps
+      - Managed detection and response
+      - A named success manager
+    source: Sample content for the form check
+    facts:
+    - F9
+  - archetype: tco
+    headline: Over three years, the platform costs *a third less*
+    kicker: Total cost of ownership
+    unit:
+      prefix: $
+      suffix: k
+      label: Three-year cost, USD thousands
+    costs:
+    - name: Today
+      parts:
+      - label: MPLS circuits
+        value: 1200
+      - label: Firewall appliances
+        value: 600
+      - label: VPN and remote access
+        value: 300
+      - label: Operations staff
+        value: 900
+    - name: Refresh in place
+      parts:
+      - label: MPLS circuits
+        value: 1100
+      - label: Firewall appliances
+        value: 800
+      - label: VPN and remote access
+        value: 300
+      - label: Operations staff
+        value: 800
+    - name: With Cato
+      parts:
+      - label: Internet circuits
+        value: 500
+      - label: Cato service
+        value: 900
+      - label: Operations staff
+        value: 500
+    source: Sample content for the form check
+    facts:
+    - F9
+  - archetype: bom
+    headline: Everything the rollout needs, *in one order*
+    kicker: Bill of materials
+    lines:
+    - item: Cato Socket X1600
+      qty: 40
+      note: Branch sites, high availability pairs
+    - item: Cato Socket X1700
+      qty: 4
+      note: Data centres and regional hubs
+    - item: SASE users
+      qty: 2,000
+      note: Remote access and secure web
+    - item: Threat prevention
+      qty: All sites
+      note: IPS, anti-malware and DNS security
+    - item: Professional services
+      note: Design, migration and handover
+    total:
+      label: Annual total
+      value: $480,000
+    source: Sample content for the form check
+    facts:
+    - F9
+  - archetype: commitments
+    headline: What we commit to, *in writing*
+    kicker: Service levels
+    commitments:
+    - metric: 99.999%
+      title: Backbone availability
+      text: Measured monthly across every point of presence
+    - metric: 15 min
+      title: Response to a critical case
+      highlight: true
+      text: Around the clock, with an engineer on the line
+    - metric: 4h
+      title: Hardware on site
+      text: Replacement sockets at every listed site
+    source: Sample content for the form check
+    facts:
+    - F9
+  - archetype: radar
+    headline: After the pilot the gaps *close on every axis*
+    kicker: Readiness review
+    axes:
+    - Remote access
+    - Branch security
+    - Cloud apps
+    - Data protection
+    - Visibility
+    - Operations
+    series:
+    - name: After the pilot
+      values:
+      - 88
+      - 76
+      - 72
+      - 64
+      - 90
+      - 70
+    - name: Today
+      values:
+      - 52
+      - 48
+      - 30
+      - 26
+      - 35
+      - 55
+    facts:
+    - F9
+  - archetype: treemap
+    headline: Where the network budget goes *each year*
+    kicker: Current spend
+    unit: $k
+    parts:
+    - label: MPLS circuits
+      value: 940
+    - label: Branch firewalls
+      value: 410
+    - label: VPN concentrators
+      value: 220
+    - label: Web proxy
+      value: 150
+    - label: Support contracts
+      value: 120
+    facts:
+    - F9
+  - archetype: trend
+    headline: Sites on the new network, *month by month*
+    kicker: Rollout
+    trend:
+    - 4
+    - 9
+    - 15
+    - 15
+    - 22
+    - 31
+    - 38
+    - 44
+    - 52
+    - 60
+    - 66
+    - 72
+    labels:
+    - Jan
+    - Dec
+    marks:
+    - at: 3
+      note: Holiday freeze, no cutovers
+    facts:
+    - F9
+  - archetype: pictogram
+    headline: Most stores are live, *the depots come next*
+    kicker: Rollout
+    counts:
+    - label: Stores on the new network
+      value: 38
+      of: 50
+    - label: Depots on the new network
+      value: 0
+      of: 12
+    facts:
+    - F9
+  - archetype: criteria
+    headline: Where the response stands on *security requirements*
+    kicker: RFP section 4
+    criteria:
+    - text: Single policy for sites and remote users
+      state: met
+      note: One rule base
+    - text: Inline inspection of TLS traffic
+      state: met
+      note: Exceptions by category
+    - text: Data controls for the main SaaS apps
+      state: partial
+      note: Two apps in phase two
+    - text: Logs kept for twelve months
+      state: met
+    - text: Private access without a VPN client
+      state: met
+      note: Agent or browser
+    - text: On-premises log collector
+      state: open
+      note: Proposed as cloud export
+    - text: Support for the old proxy chain
+      state: na
+      note: Retired by the customer
+    tally: false
+    facts:
+    - F9
+  - archetype: scope
+    headline: What this proposal *covers*
+    kicker: Scope of work
+    in_scope:
+    - Forty branch sites onto one network
+    - Remote access for 2,000 users
+    - Firewall and web policy rebuilt in the console
+    - Training for the network team
+    - Ninety days of hands-on support after cutover
+    out_of_scope:
+    - Replacing the store Wi-Fi
+    - The two warehouses in phase two
+    - Changes to the ERP system
+    assumptions:
+    - Circuits at every site are ordered by the customer
+    - One change window a week is available
+    facts:
+    - F9
+  - archetype: risks
+    headline: The risks we see, and *what holds each one down*
+    kicker: Delivery risks
+    risks:
+    - title: Circuits arrive late at rural stores
+      likelihood: high
+      impact: medium
+      mitigation: 5G links carry those stores until the fibre is in
+      owner: Network team
+    - title: A legacy rule hides an app dependency
+      likelihood: medium
+      impact: high
+      mitigation: Two weeks of traffic review before each wave
+      owner: Cato engineer
+    - title: Users ignore the new client prompt
+      likelihood: medium
+      impact: medium
+      mitigation: Pushed by device management, no user step
+      owner: Desktop team
+    - title: Change freeze over the holidays
+      likelihood: high
+      impact: low
+      mitigation: No waves planned in December
+      owner: Programme lead
+    - title: Logs needed in-country for audit
+      likelihood: low
+      impact: medium
+      mitigation: Nightly export to the customer's own store
+      owner: Security team
+    facts:
+    - F9
+  - archetype: raci
+    headline: One owner for every task in the rollout
+    kicker: Roles and responsibilities
+    roles:
+    - Customer IT
+    - Cato
+    - Partner
+    - Store managers
+    tasks:
+    - title: Order and install circuits
+      roles:
+        Customer IT: A
+        Partner: R
+        Cato: I
+    - title: Design the network and policy
+      roles:
+        Customer IT: A
+        Cato: R
+        Partner: C
+    - title: Ship and fit the sockets
+      roles:
+        Partner: R
+        Customer IT: A
+        Store managers: I
+    - title: Run each cutover night
+      roles:
+        Partner: R
+        Cato: C
+        Customer IT: A
+        Store managers: I
+    - title: Train the network team
+      roles:
+        Cato: R
+        Customer IT: A
+    - title: Sign off each wave
+      roles:
+        Customer IT: A
+        Cato: C
+        Partner: C
+        Store managers: C
+    facts:
+    - F9
+  - archetype: faq
+    headline: What buyers ask us *before they sign*
+    kicker: Questions and answers
+    questions:
+    - q: How long does a site take to go live?
+      a: Most sites are passing traffic within an hour of the socket being plugged in.
+    - q: Where is our traffic inspected?
+      a: At the nearest PoP. Every engine runs there, in one pass, for every flow.
+    - q: Can we keep our current identity provider?
+      a: Yes. Users sign in the way they do today, and groups come across as they are.
+    - q: Who do we call when something breaks?
+      a: Our support team, around the clock. Your named engineer stays with you for the first ninety days.
+    facts:
+    - F9
+  - archetype: kill_chain
+    headline: Where the ransomware attempt *broke*
+    kicker: Incident review
+    attack:
+    - stage: Phishing email
+      what: An invoice arrives with a link to a lookalike domain.
+    - stage: Loader runs
+      what: A script on the laptop pulls the next stage down.
+    - stage: Call home
+      what: The malware tries to reach its control server.
+      stopped_by: Threat prevention
+    - stage: Spread
+      what: It would scan the branch for file shares.
+    - stage: Encrypt
+      what: Files on the shares would be locked.
+    facts:
+    - F9
+  - archetype: policy_rule
+    headline: Payroll files stay off personal drives
+    kicker: Data protection
+    rule:
+      who: Finance team
+      what: Personal cloud storage
+      where: Any site
+      then: Block uploads
+    examples:
+    - A finance laptop uploads payroll.xlsx to a personal drive
+    - A salary report heads for a private sync folder
+    facts:
+    - F9
+  - archetype: incident
+    headline: A stolen login was caught in 40 minutes
+    kicker: Incident review
+    entries:
+    - time: 08:47
+      title: Phishing email opened
+      text: A finance user enters a password on a lookalike page.
+    - time: 09:12
+      title: Sign-in from a new country
+    - time: 09:27
+      title: Alert raised by the SOC
+      state: detect
+      text: Impossible travel flagged against the user's last session.
+    - time: 09:41
+      title: Account locked, sessions cut
+      state: contain
+    - time: '11:30'
+      title: Password reset, user back at work
+      state: recover
+    facts:
+    - F9
+  - archetype: site_profile
+    headline: The Rotterdam warehouse runs on two circuits
+    kicker: Site survey
+    profile:
+      name: Rotterdam warehouse
+      type: Warehouse
+      users: 120
+      circuits:
+      - 1 Gbps fibre
+      - 4G backup
+      kit:
+      - Cato Socket, HA pair
+      - Six Wi-Fi access points
+    facts:
+    - F9
+  - archetype: stakeholders
+    headline: The CFO is the one *to win over* before the board meets
+    kicker: Account plan
+    decision: Move the branch network to SASE this year
+    stakeholders:
+    - name: Sample Name
+      role: CIO
+      stance: champion
+      influence: 3
+    - name: Alex Sample
+      role: Head of Network
+      stance: champion
+      influence: 2
+    - name: Sam Example
+      role: CFO
+      stance: sceptic
+      influence: 3
+    - name: Jo Placeholder
+      role: CISO
+      stance: neutral
+      influence: 3
+    - name: Kim Sample
+      role: Procurement lead
+      stance: neutral
+      influence: 1
+    - name: Lee Example
+      role: Regional IT manager
+      stance: supporter
+      influence: 1
+    facts:
+    - F9
+  - archetype: customer_journey
+    headline: The low point is the *first support call*, and we can fix it
+    kicker: Customer experience
+    journey:
+    - stage: Evaluate
+      doing: Reads the docs and runs a short trial
+      feeling: 1
+    - stage: Buy
+      doing: Waits for legal to clear the order form
+      feeling: -1
+      fix: A standard order form legal has already seen
+    - stage: Deploy
+      doing: Moves the first sites over a weekend
+      feeling: 1
+    - stage: First call
+      doing: Repeats the problem to three different people
+      feeling: -2
+      fix: One named engineer who owns the case to the end
+    - stage: Renew
+      doing: Reviews a year of uptime with the account team
+      feeling: 2
+    facts:
+    - F9
+  - archetype: voices
+    headline: What the pilot users told us *after a month*
+    kicker: Pilot feedback
+    voices:
+    - quote: Remote access used to take three clicks and a prayer. Now it is just there.
+      name: Sam Example
+      role: Field engineer
+    - quote: I can see every site on one screen and answer the board in a sentence.
+      name: Jo Placeholder
+      role: Head of IT
+      highlight: true
+    - quote: Tickets about the VPN dropped to almost none in the second week.
+      name: Kim Sample
+      role: Service desk lead
+    - quote: We moved a site on a Friday afternoon and nobody noticed on Monday.
+      name: Lee Example
+      role: Network engineer
+    facts:
+    - F9
+  - archetype: contacts
+    headline: Your team at Cato, and *what to ask each of us*
+    kicker: Kickoff
+    contacts:
+    - name: Sample Name
+      role: Customer success manager
+      for: The plan, the dates, escalations
+      email: sample.name@example.com
+      phone: +1 555 0100
+      primary: true
+    - name: Alex Sample
+      role: Sales engineer
+      for: Design questions and the site survey
+      email: alex.sample@example.com
+      phone: +1 555 0101
+    - name: Sam Example
+      role: Professional services lead
+      for: Cutover windows and runbooks
+      email: sam.example@example.com
+      phone: +1 555 0102
+    - name: Jo Placeholder
+      role: Account executive
+      for: Licences, orders and renewals
+      email: jo.placeholder@example.com
+      phone: +1 555 0103
+    facts:
+    - F9
+  - archetype: closing
+    headline: "Effortless command over *networking and security*"
+    contact: "catonetworks.com"

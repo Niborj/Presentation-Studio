@@ -1,0 +1,119 @@
+# Benchmark B - 10-slide technical briefing on AI agent security with architecture diagrams and progressive reveals.
+# Source: Cato AI Security for Agents public product page (genuine Cato material, retrieved 2026-10-20).
+# The flow and layer diagrams are conceptual renderings of the capabilities described in the source, not product schematics.
+meta:
+  title: "Securing AI agents: technical briefing"
+  mode: technical
+  audience: "Security architects and platform engineers"
+  objective: "Explain how Cato discovers, assesses and controls AI agents, step by step"
+  slide_count: 10
+  theme: dark
+  motion: standard
+  trigger: click
+sources:
+  - id: S1
+    title: "Cato AI Security for Agents product page (catonetworks.com/platform/agentic-ai-security, retrieved 2026-10-20)"
+    path: "examples/benchmark-b-technical/source/cato-agentic-ai-security.md"
+facts:
+  - {id: C1, source: S1, locator: "Today's challenges", text: "Prompt injection via untrusted inputs; autonomous data exfiltration; over-privileged, misconfigured agents; unauthorized actions with no audit trail."}
+  - {id: C2, source: S1, locator: "Our approach", text: "Discover agents across systems, tools and MCP interactions; monitor prompts, tool calls and actions; enforce runtime controls before execution."}
+  - {id: C3, source: S1, locator: "How it works - Agent discovery", text: "Discovers local, custom and managed agents, their tools, MCP servers, data access and execution paths."}
+  - {id: C4, source: S1, locator: "How it works - Posture & exposure", text: "Surfaces agent activity, tools and MCP usage; spots over-privileged access and unsafe integrations; defines safe operating boundaries."}
+  - {id: C5, source: S1, locator: "How it works - AI Red Teaming", text: "Tests the models agents use with contextual attack scenarios powered by Cato AI Labs; prioritizes risks; builds policies for safe operating boundaries."}
+  - {id: C6, source: S1, locator: "How it works - AI Security Engine", text: "Detects AI-native risk with high precision and recall and low latency, evaluating context across the full interaction."}
+  - {id: C7, source: S1, locator: "How it works - Runtime control", text: "Inspects prompts, responses, tool calls and tool actions; blocks risky actions before they execute; contains the blast radius."}
+  - {id: Q1, source: S1, locator: "Customer stories", text: "Nithin Reddy, VP Security, Dayforce - verbatim quote."}
+  - {id: H1, source: S1, locator: "headline", text: "Agents act on their own. Keep them in bounds."}
+slides:
+  - archetype: title
+    kicker: Technical briefing
+    headline: "Agents act on their own. *Keep them in bounds.*"
+    subtitle: "How Cato discovers, assesses and controls local, custom and managed AI agents"
+    presenter: "Cato Networks"
+    role: "Security architecture"
+    date: "October 2026"
+    facts: [H1]
+
+  - archetype: statement
+    kicker: The problem
+    text: "Agents can act on their own. *So can whoever hijacks them.*"
+    facts: [C1]
+    notes: "Agents act with real autonomy and real privileges. A prompt injection borrows both."
+
+  - archetype: capability_grid
+    headline: "Four ways an agent's autonomy can be *turned against you*"
+    items:
+      - {title: "Prompt injection", text: "An instruction hidden in untrusted input steers the agent.", icon: threat}
+      - {title: "Data exfiltration", text: "Agents access and transmit sensitive data without clear boundaries.", icon: dlp}
+      - {title: "Over-privilege", text: "Excessive permissions make any misconfiguration a breach path.", icon: identity}
+      - {title: "No audit trail", text: "Actions across tools, APIs and MCP with no consistent record.", icon: insights}
+    facts: [C1]
+    notes: "Each risk maps to a control later in the deck."
+
+  - archetype: process
+    headline: "Find the agents first, then *control what they do*"
+    steps:
+      - {title: "Discover agents", text: "Across systems, tools and MCP interactions", icon: visibility}
+      - {title: "Monitor behaviour", text: "Prompts, tool calls and actions, every interaction logged", icon: insights}
+      - {title: "Enforce runtime controls", text: "Stop unauthorised or unsafe actions before execution", icon: policy}
+    facts: [C2]
+    notes: "Click through: discovery, then monitoring, then enforcement."
+
+  - archetype: flow
+    headline: "Every agent action is inspected *before it executes*"
+    sources:
+      - {title: "Local coding agents", icon: laptop}
+      - {title: "Custom agents", icon: application}
+      - {title: "Managed agents", icon: cloud}
+    core:
+      title: "Cato AI Security"
+      items: ["Prompts", "Responses", "Tool calls", "Tool actions"]
+    destinations:
+      - {title: "MCP servers", icon: network}
+      - {title: "Tools and APIs", icon: app}
+      - {title: "Enterprise data", icon: data}
+    facts: [C6, C7]
+    notes: "Conceptual view: Cato controls prompts, responses, tool calls and tool actions before agents create business impact."
+
+  - archetype: layers
+    headline: "Four layers of control, *built from the bottom up*"
+    layers:
+      - {title: "Runtime control", items: ["Inspect prompts and responses", "Inspect tool calls", "Block risky actions", "Contain blast radius"], highlight: true}
+      - {title: "AI Security Engine", items: ["AI-native risk detection", "High precision and recall", "Full-interaction context"]}
+      - {title: "Posture and exposure", items: ["Agent activity", "Tools and MCP usage", "Over-privilege", "Safe boundaries"]}
+      - {title: "Agent discovery", items: ["Local agents", "Custom agents", "Managed agents", "Execution paths"]}
+    facts: [C3, C4, C6, C7]
+    notes: "Build from discovery upward: you cannot govern agents you cannot see."
+
+  - archetype: cycle
+    headline: "Red teaming turns findings into *safe operating boundaries*"
+    lead: "Cato AI Labs attack scenarios test the models your agents use before behaviour becomes action."
+    center: "Safe operating boundaries"
+    stages:
+      - {title: "Test models"}
+      - {title: "Map exposure"}
+      - {title: "Prioritise risk"}
+      - {title: "Build policy", highlight: true}
+    facts: [C5]
+
+  - archetype: quote
+    quote: "If you can control access and the data the agent accesses, the agent can't cause much harm if it goes rogue."
+    name: "Nithin Reddy"
+    role: "VP Security"
+    company: "Dayforce"
+    source: "Cato AI Security for Agents product page, customer stories"
+    facts: [Q1]
+
+  - archetype: cta
+    headline: "Where to start with *agent security*"
+    steps:
+      - {title: "Discover every agent and MCP server", text: "Inventory local, custom and managed agents and what they can reach."}
+      - {title: "Define safe operating boundaries", text: "Remove over-privilege and unsafe integrations."}
+      - {title: "Turn on runtime controls", text: "Inspect and block risky actions before they execute."}
+    ask: "Next step: a live demo with your agents"
+    facts: [C3, C4, C7]
+
+  - archetype: closing
+    headline: "See every agent. *Govern every action.*"
+    contact: "catonetworks.com/platform/agentic-ai-security"
+    facts: [C2]

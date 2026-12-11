@@ -1,0 +1,77 @@
+# Signature archetypes (bento, orbit, globe, options, device, photo_split, zoom_focus).
+# Wording comes from the Cato Brand Hub platform text; no numbers are claimed.
+meta:
+  title: "Signature compositions"
+  mode: executive
+  motion: standard
+facts:
+  - {id: H1, source: HUB, locator: "Elevator pitch", text: "protection is created once and enforced globally in seconds"}
+  - {id: H2, source: HUB, locator: "Positioning", text: "Its converged cloud connects visibility, context, and control"}
+sources:
+  - {id: HUB, title: "Cato Brand Hub (retrieved 2026-10-20)"}
+slides:
+  - archetype: title
+    kicker: Signature compositions
+    headline: "Effortless command over *networking and security*"
+    subtitle: "Bento, orbit, globe, options, device, photo and zoom"
+  - archetype: bento
+    headline: "One platform, *every capability in view*"
+    tiles:
+      - {title: "One converged cloud", text: "Networking and security together as one intelligent system.", icon: cloud, feature: true}
+      - {title: "Visibility", text: "See what is happening across the network.", icon: visibility}
+      - {title: "Context", text: "Understand which risks matter.", icon: analytics}
+      - {title: "Control", text: "Stop attacks in real time.", icon: shield}
+      - {title: "AI agents", text: "Secure new connections and data flows.", icon: ai}
+    facts: [H2]
+  - archetype: orbit
+    headline: "Everything connects to *one platform*"
+    center: "Cato SASE Platform"
+    lead: "Cato brings networking and security together in one cloud-native architecture, so teams see risk, understand what matters and act consistently across the business."
+    items:
+      - {label: "Branches", icon: branch}
+      - {label: "Remote users", icon: remote}
+      - {label: "Data centers", icon: datacenter}
+      - {label: "Cloud apps", icon: saas}
+      - {label: "IoT and OT", icon: iot}
+      - {label: "AI agents", icon: ai}
+  - archetype: globe
+    kicker: Global by design
+    headline: "Created once, *enforced globally in seconds*"
+    text: "Protection used to be deployed, updated and managed appliance by appliance. AI moves too fast for that. A cloud-native SASE architecture enforces policy everywhere at once."
+    facts: [H1]
+    source: "Cato Brand Hub, elevator pitch"
+  - archetype: options
+    headline: "Three ways *to start*"
+    options:
+      - {name: "Network first", tagline: "Replace MPLS and appliances at the edge", points: ["SD-WAN to the Cato Cloud", "Global private backbone", "Security added per site"]}
+      - {name: "Converged SASE", tagline: "Networking and security as one", recommended: true, points: ["One management application", "One policy everywhere", "Visibility, context and control", "AI security built in"]}
+      - {name: "Security first", tagline: "Secure users and AI apps today", points: ["ZTNA for remote users", "SSE for cloud and web", "Expand to sites later"]}
+  - archetype: device
+    headline: "One management application *for everything*"
+    device: laptop
+    text: "Every policy, event and site in a single console."
+    points:
+      - {title: "See", text: "Users, applications, data and AI agents."}
+      - {title: "Understand", text: "Shared context across every engine."}
+      - {title: "Act", text: "Enforce once, everywhere."}
+  - archetype: photo_split
+    kicker: Customer story
+    headline: "Security that keeps up with *how work happens*"
+    text: "Supply an approved customer or people photograph with image:. Until then, a brand light field stands in."
+  - archetype: zoom_focus
+    headline: "Three pillars, *one platform*"
+    focus: 1
+    items:
+      - {title: "Visibility", icon: visibility}
+      - {title: "Context", icon: analytics}
+      - {title: "Control", icon: shield}
+      - {title: "Networking", icon: network}
+      - {title: "Security", icon: shield}
+      - {title: "AI", icon: ai}
+    detail:
+      headline: "Context: *know which risks matter*"
+      text: "Context is shared across users, applications, data and AI interactions, so you can tell which signals to act on."
+      points: ["One data lake for every engine", "Risk ranked by business impact", "Action from the same console"]
+  - archetype: closing
+    headline: "Effortless command over *networking and security*"
+    contact: "catonetworks.com"

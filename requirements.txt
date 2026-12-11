@@ -1,0 +1,15 @@
+# Cato Presentation Studio - runtime dependencies (pinned, tested on macOS 26 / Python 3.14)
+# All are permissively licensed (MIT/BSD/Apache/HPND) except CairoSVG (LGPL-3.0, used as a library only).
+python-pptx==1.0.2      # MIT - package model, layouts, native charts and tables
+lxml==6.1.3             # BSD - OOXML editing (animation timing, transitions, DrawingML)
+Pillow==13.0.0          # HPND (MIT-CMU) - font metrics, contact sheets
+fonttools==4.67.0       # MIT - font tables (metrics, names, embedding permissions)
+pypdfium2==5.14.0       # Apache-2.0/BSD-3 - PDF -> PNG rasterisation of PowerPoint exports
+pdfplumber==0.11.10     # MIT - PDF text/table ingestion
+python-docx==1.2.0      # MIT - Word ingestion
+openpyxl==3.1.5         # MIT - Excel ingestion
+PyYAML==6.0.3           # MIT - deck specs
+CairoSVG==2.9.1         # LGPL-3.0 - PNG fallbacks for SVG icons (needs the cairo library: brew install cairo)
+defusedxml==0.7.1       # PSF - safe XML parsing of untrusted inputs
+pytest==9.1.1           # MIT - test suite
+numpy==2.5.4            # BSD - procedural brand plates (light fields, depth-of-field rings, textures)

@@ -1,0 +1,84 @@
+# The Pulse look and the Robin-Video compositions: agenda -> chapter Morphs, chapter eyebrows,
+# ring list, ring gauge, dot matrix, range bars and a real source page.
+# SYNTHETIC SAMPLE NUMBERS (flagged as assumptions). Wording from the Cato Brand Hub.
+meta:
+  title: "Pulse look: Robin-Video compositions"
+  mode: technical
+  look: pulse
+  motion: standard
+  trigger: auto
+sources:
+  - {id: HUB, title: "Cato Brand Hub (retrieved 2026-10-20)"}
+  - {id: PDF, title: "Sample report (test fixture)", path: tests/fixtures/sample.pdf}
+facts:
+  - {id: F1, text: "Synthetic example: 70% (placeholder)", value: "70%", assumption: true}
+  - {id: F2, text: "Synthetic example: 1,000 alerts, 50 real (placeholder)", value: "1,000 50 5%", assumption: true}
+  - {id: F3, text: "Synthetic example latency ranges (placeholder)", value: "10 35 60 500 150 350", assumption: true}
+  - {id: H1, source: HUB, locator: "Elevator pitch", text: "protection is created once and enforced globally in seconds"}
+slides:
+  - archetype: title
+    kicker: "Technical briefing"
+    headline: "Every AI interaction, *checked in milliseconds*"
+    subtitle: "The Pulse look: Robin-Video's motion language in PowerPoint"
+  - archetype: agenda
+    headline: "Two parts"
+    items: ["Why the old model breaks", "How the platform answers"]
+  - archetype: section
+    headline: "Why the old model *breaks*"
+    lead: "Appliances were built for a slower world."
+  - archetype: big_number
+    headline: "Agents are already *in production*"
+    value: "70%"
+    label: "of teams already run AI agents (synthetic example)"
+    context: "A placeholder that shows off the ring gauge. Swap in a sourced number before anyone sees it."
+    source: "Synthetic placeholder"
+    facts: [F1]
+  - archetype: dot_matrix
+    headline: "Most alerts are *false positives*"
+    total: 1000
+    count: 50
+    value: "5%"
+    label: "of 1,000 daily alerts need a human (synthetic)"
+    caption: "Each dot is one alert"
+    source: "Synthetic placeholder"
+    facts: [F2]
+  - archetype: statement
+    text: "Protection created once, *enforced everywhere*."
+    facts: [H1]
+  - archetype: section
+    headline: "How the platform *answers*"
+    lead: "The same engine runs at every edge."
+  - archetype: ring_list
+    headline: "What changes for the team"
+    items:
+      - {title: "One policy everywhere", text: "Created once and enforced globally in seconds."}
+      - {title: "One view of every edge", text: "Users, applications, data and AI agents."}
+      - {title: "One engine to tune", text: "Shared context instead of a console per tool."}
+    facts: [H1]
+  - archetype: range_bars
+    headline: "Latency budget: *Cato stays in the low range*"
+    unit: "ms"
+    max: 500
+    ticks: [0, 100, 200, 300, 400, 500]
+    lower_is_better: true
+    ranges:
+      - {label: "Cato engine", min: 10, max: 35, highlight: true}
+      - {label: "Commercial services", min: 60, max: 500}
+      - {label: "Open-source models", min: 150, max: 350}
+    source: "Synthetic placeholder"
+    facts: [F3]
+  - archetype: source_page
+    headline: "Show the page *the number came from*"
+    image: "tests/fixtures/sample-page.png"
+    focus: [0.08, 0.1, 0.84, 0.25]
+    tag: "The finding"
+    text: "A real page from the source, with the key region framed. Pages come from ./cps ingest (pages/)."
+    source: "Sample report (test fixture), p.1"
+  - archetype: quote
+    quote: "Security is complex. Securing it shouldn't be."
+    name: "Cato Brand Hub"
+    role: "Voice principle"
+    source: "Cato Brand Hub"
+  - archetype: closing
+    headline: "Every AI interaction, *checked in milliseconds*"
+    contact: "catonetworks.com"

@@ -1,0 +1,3845 @@
+{
+"source": "PowerPoint for Mac 16.114 read-back (bounds of text range), 2026-10-20",
+"records": [
+{
+"text": "AI ambitions have outgrown fragmented security",
+"font_role": "headline",
+"size_pt": 46,
+"line_spacing": 0.95,
+"box_w_pt": 525.6,
+"ppt_text_h": 157.32,
+"ppt_text_w": 449.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "EXECUTIVE BRIEFING",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 159.4,
+"deck": "bench-a-executive"
+},
+{
+"text": "Why converging networking and security is now a leadership decision",
+"font_role": "body",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 496.8,
+"ppt_text_h": 48.44,
+"ppt_text_w": 454.38,
+"deck": "bench-a-executive"
+},
+{
+"text": "Cato Networks",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 15.98,
+"ppt_text_w": 96.63,
+"deck": "bench-a-executive"
+},
+{
+"text": "Executive briefing \u00b7 October 2026",
+"font_role": "body",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 14.75,
+"ppt_text_w": 195.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "THE ANSWER FIRST",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 137.08,
+"deck": "bench-a-executive"
+},
+{
+"text": "Converging networking and security lets the business pursue AI with confidence",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 77.52,
+"ppt_text_w": 666.58,
+"deck": "bench-a-executive"
+},
+{
+"text": "01",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 26.63,
+"deck": "bench-a-executive"
+},
+{
+"text": "AI is expanding what the enterprise can do",
+"font_role": "body_semibold",
+"size_pt": 18.0,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 45.89,
+"ppt_text_w": 348.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "Employees adopt AI applications and agents take on tasks across business systems.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 41.39,
+"ppt_text_w": 374.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "02",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 27.0,
+"deck": "bench-a-executive"
+},
+{
+"text": "Attackers are using AI too",
+"font_role": "body_semibold",
+"size_pt": 20,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 24.59,
+"ppt_text_w": 254.75,
+"deck": "bench-a-executive"
+},
+{
+"text": "They accelerate how they find and exploit weaknesses.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 19.79,
+"ppt_text_w": 397.75,
+"deck": "bench-a-executive"
+},
+{
+"text": "03",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 27.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "Fragmented tools cannot keep pace",
+"font_role": "body_semibold",
+"size_pt": 20,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 24.59,
+"ppt_text_w": 351.63,
+"deck": "bench-a-executive"
+},
+{
+"text": "Partial visibility, incomplete context and inconsistent control. Another AI silo compounds it.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 41.39,
+"ppt_text_w": 374.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "04",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 27.0,
+"deck": "bench-a-executive"
+},
+{
+"text": "One converged cloud restores command",
+"font_role": "body_semibold",
+"size_pt": 18.0,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 22.13,
+"ppt_text_w": 359.75,
+"deck": "bench-a-executive"
+},
+{
+"text": "Unified visibility, context and control across users, applications, data and AI agents.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 41.39,
+"ppt_text_w": 361.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "THE SHIFT",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 648.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 81.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "AI is changing both sides of cybersecurity.",
+"font_role": "headline",
+"size_pt": 60,
+"line_spacing": 0.95,
+"box_w_pt": 763.2,
+"ppt_text_h": 136.8,
+"ppt_text_w": 748.75,
+"deck": "bench-a-executive"
+},
+{
+"text": "Legacy tools were built for a slower world",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 621.9,
+"deck": "bench-a-executive"
+},
+{
+"text": "BUILT FOR THE PAST",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 399.6,
+"ppt_text_h": 14.02,
+"ppt_text_w": 143.23,
+"deck": "bench-a-executive"
+},
+{
+"text": "Appliance by appliance",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 399.6,
+"ppt_text_h": 30.4,
+"ppt_text_w": 255.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "BUILT FOR AI SPEED",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 378.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 138.1,
+"deck": "bench-a-executive"
+},
+{
+"text": "One cloud-native platform",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 378.0,
+"ppt_text_h": 30.4,
+"ppt_text_w": 284.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "Protections deployed, updated and managed one box at a time",
+"font_role": "body",
+"size_pt": 13.0,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 34.51,
+"ppt_text_w": 358.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Protection created once and enforced globally in seconds",
+"font_role": "body",
+"size_pt": 13.0,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 34.51,
+"ppt_text_w": 302.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "Partial visibility across disconnected tools",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 20.39,
+"ppt_text_w": 321.0,
+"deck": "bench-a-executive"
+},
+{
+"text": "Unified visibility across users, applications, data and AI",
+"font_role": "body",
+"size_pt": 13.0,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 16.57,
+"ppt_text_w": 340.38,
+"deck": "bench-a-executive"
+},
+{
+"text": "Incomplete context for every decision",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 20.39,
+"ppt_text_w": 291.38,
+"deck": "bench-a-executive"
+},
+{
+"text": "Shared context to see which risks matter",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 20.39,
+"ppt_text_w": 314.0,
+"deck": "bench-a-executive"
+},
+{
+"text": "Inconsistent control, compounded by each new silo",
+"font_role": "body",
+"size_pt": 14.0,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 17.84,
+"ppt_text_w": 345.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "Consistent control that stops attacks in real time",
+"font_role": "body",
+"size_pt": 14.0,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 17.84,
+"ppt_text_w": 323.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "TODAY",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 51.98,
+"deck": "bench-a-executive"
+},
+{
+"text": "Every new AI risk invites another silo",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 554.95,
+"deck": "bench-a-executive"
+},
+{
+"text": "Disconnected tools: partial visibility, incomplete context, inconsistent control",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648,
+"ppt_text_h": 17.84,
+"ppt_text_w": 510.63,
+"deck": "bench-a-executive"
+},
+{
+"text": "WITH CATO",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 83.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "One converged cloud for networking and security",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 745.65,
+"deck": "bench-a-executive"
+},
+{
+"text": "Cato SASE Platform",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.0,
+"box_w_pt": 89.28,
+"ppt_text_h": 31.2,
+"ppt_text_w": 70.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "One cloud-native architecture, bringing protection closer to everywhere work happens",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648,
+"ppt_text_h": 17.84,
+"ppt_text_w": 578.0,
+"deck": "bench-a-executive"
+},
+{
+"text": "THE PROMISE",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 96.45,
+"deck": "bench-a-executive"
+},
+{
+"text": "Effortless command over networking and security",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 753.03,
+"deck": "bench-a-executive"
+},
+{
+"text": "Visibility",
+"font_role": "headline",
+"size_pt": 32,
+"line_spacing": 1.0,
+"box_w_pt": 264.79,
+"ppt_text_h": 38.4,
+"ppt_text_w": 127.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "See what is happening across the network - every user, application, data flow and AI agent.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.25,
+"box_w_pt": 264.79,
+"ppt_text_h": 99.69,
+"ppt_text_w": 244.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Context",
+"font_role": "headline",
+"size_pt": 32,
+"line_spacing": 1.0,
+"box_w_pt": 264.79,
+"ppt_text_h": 38.4,
+"ppt_text_w": 120.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Understand which risks matter, with shared context across users, applications, data and AI interactions.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.25,
+"box_w_pt": 264.79,
+"ppt_text_h": 99.69,
+"ppt_text_w": 255.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "Control",
+"font_role": "headline",
+"size_pt": 32,
+"line_spacing": 1.0,
+"box_w_pt": 264.79,
+"ppt_text_h": 38.4,
+"ppt_text_w": 113.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Act consistently and automatically stop attacks in real time, all from one platform.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.25,
+"box_w_pt": 264.79,
+"ppt_text_h": 74.19,
+"ppt_text_w": 267.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "What convergence changes for the business",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 676.35,
+"deck": "bench-a-executive"
+},
+{
+"text": "Simpler operations",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 192.38,
+"deck": "bench-a-executive"
+},
+{
+"text": "One platform and one policy instead of a stack of point products.",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 67.19,
+"ppt_text_w": 188.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "Stronger resilience",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 192.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "Protection enforced consistently everywhere work happens.",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 67.19,
+"ppt_text_w": 190.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "Secure modernisation",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 52.8,
+"ppt_text_w": 147.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Adopt cloud and AI without reopening the security model.",
+"font_role": "body",
+"size_pt": 13.0,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 35.87,
+"ppt_text_w": 186.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Faster innovation",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 177.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "Pursue AI ambitions without adding complexity or risk.",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 67.19,
+"ppt_text_w": 155.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "THE DECISION",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 101.18,
+"deck": "bench-a-executive"
+},
+{
+"text": "Three steps to secure our AI ambitions",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 586.45,
+"deck": "bench-a-executive"
+},
+{
+"text": "1",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 12.75,
+"deck": "bench-a-executive"
+},
+{
+"text": "Map where AI already touches the business",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.87,
+"ppt_text_w": 227.13,
+"deck": "bench-a-executive"
+},
+{
+"text": "CIO and CISO \u00b7 This quarter",
+"font_role": "body_semibold",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 17.84,
+"ppt_text_w": 188.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "2",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 13.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "Assess the security stack for convergence",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.87,
+"ppt_text_w": 233.75,
+"deck": "bench-a-executive"
+},
+{
+"text": "Security architecture \u00b7 Next 6 weeks",
+"font_role": "body_semibold",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 17.84,
+"ppt_text_w": 249.5,
+"deck": "bench-a-executive"
+},
+{
+"text": "3",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 13.25,
+"deck": "bench-a-executive"
+},
+{
+"text": "Pilot one converged platform",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.87,
+"ppt_text_w": 210.88,
+"deck": "bench-a-executive"
+},
+{
+"text": "Network and security \u00b7 Following quarter",
+"font_role": "body_semibold",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 37.16,
+"ppt_text_w": 225.38,
+"deck": "bench-a-executive"
+},
+{
+"text": "Pursue AI ambitions with confidence",
+"font_role": "headline",
+"size_pt": 54,
+"line_spacing": 0.95,
+"box_w_pt": 532.8,
+"ppt_text_h": 123.12,
+"ppt_text_w": 496.63,
+"deck": "bench-a-executive"
+},
+{
+"text": "catonetworks.com",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 22.13,
+"ppt_text_w": 162.63,
+"deck": "bench-a-executive"
+},
+{
+"text": "Security at machine speed",
+"font_role": "headline",
+"size_pt": 66,
+"line_spacing": 0.95,
+"box_w_pt": 525.6,
+"ppt_text_h": 150.48,
+"ppt_text_w": 464.83,
+"deck": "bench-c-keynote"
+},
+{
+"text": "KEYNOTE",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 73.55,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Why the age of AI agents needs protection created once and enforced everywhere",
+"font_role": "body",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 496.8,
+"ppt_text_h": 48.44,
+"ppt_text_w": 464.25,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Cato Networks",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 15.98,
+"ppt_text_w": 96.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Keynote \u00b7 2026",
+"font_role": "body",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 14.75,
+"ppt_text_w": 90.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Agents now act at machine speed.",
+"font_role": "headline",
+"size_pt": 68,
+"line_spacing": 0.95,
+"box_w_pt": 763.2,
+"ppt_text_h": 155.04,
+"ppt_text_w": 556.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Most defences still move at appliance speed.",
+"font_role": "headline",
+"size_pt": 68,
+"line_spacing": 0.95,
+"box_w_pt": 873.58,
+"ppt_text_h": 155.04,
+"ppt_text_w": 840.13,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Every era added a new edge to secure",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 577.35,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Cloud",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 69.62,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Applications left the data center",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 159.37,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Mobile",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 77.75,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Users left the office",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 20.39,
+"ppt_text_w": 157.0,
+"deck": "bench-c-keynote"
+},
+{
+"text": "GenAI",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 74.25,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Employees adopted AI apps",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 177.37,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Agents",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 82.25,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Software started acting on its own",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 185.87,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Each edge brought another tool",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 481.93,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Every tool its own console, its own policy, its own update cycle",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648,
+"ppt_text_h": 17.84,
+"ppt_text_w": 421.75,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Converge them into one intelligent system",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 639.48,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Cato SASE Platform",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.0,
+"box_w_pt": 89.28,
+"ppt_text_h": 31.2,
+"ppt_text_w": 70.5,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Networking and security together, in one cloud-native architecture",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648,
+"ppt_text_h": 17.84,
+"ppt_text_w": 445.25,
+"deck": "bench-c-keynote"
+},
+{
+"text": "THE NEW RULE",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 648.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 113.3,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Create protection once. Enforce it everywhere, in seconds.",
+"font_role": "headline",
+"size_pt": 68,
+"line_spacing": 0.95,
+"box_w_pt": 873.58,
+"ppt_text_h": 232.56,
+"ppt_text_w": 766.38,
+"deck": "bench-c-keynote"
+},
+{
+"text": "One pass. Every inspection.",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 429.65,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Branch office",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 101.38,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Remote user",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 95.13,
+"deck": "bench-c-keynote"
+},
+{
+"text": "AI agent",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 63.75,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Internet",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 60.38,
+"deck": "bench-c-keynote"
+},
+{
+"text": "SaaS apps",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 79.88,
+"deck": "bench-c-keynote"
+},
+{
+"text": "AI tools",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 58.13,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Cato SPACE",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 297.36,
+"ppt_text_h": 24.07,
+"ppt_text_w": 114.0,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Networking, security and AI become one system",
+"font_role": "headline",
+"size_pt": 33.0,
+"line_spacing": 0.95,
+"box_w_pt": 381.6,
+"ppt_text_h": 75.24,
+"ppt_text_w": 369.75,
+"deck": "bench-c-keynote"
+},
+{
+"text": "When the three converge, visibility, context and control finally share one view.",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.25,
+"box_w_pt": 331.2,
+"ppt_text_h": 78.56,
+"ppt_text_w": 315.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Networking",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 144.0,
+"ppt_text_h": 21.66,
+"ppt_text_w": 99.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Security",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 144.0,
+"ppt_text_h": 21.66,
+"ppt_text_w": 72.75,
+"deck": "bench-c-keynote"
+},
+{
+"text": "AI",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 144.0,
+"ppt_text_h": 21.66,
+"ppt_text_w": 21.37,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Cato",
+"font_role": "body_bold",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 67.68,
+"ppt_text_h": 16.57,
+"ppt_text_w": 33.0,
+"deck": "bench-c-keynote"
+},
+{
+"text": "We're now securing AI across our employees, our internal tools, and the AI features we ship to customers - with the same level of rigor throughout.",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 1.05,
+"box_w_pt": 777.6,
+"ppt_text_h": 168.53,
+"ppt_text_w": 761.0,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Doug Innocenti",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 576.0,
+"ppt_text_h": 20.39,
+"ppt_text_w": 121.13,
+"deck": "bench-c-keynote"
+},
+{
+"text": "CIO/CSO \u00b7 MoonPay",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648.0,
+"ppt_text_h": 17.84,
+"ppt_text_w": 138.13,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Source: Cato AI Security for Agents product page, customer stories",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 289.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Complexity out. Clarity in.",
+"font_role": "headline",
+"size_pt": 68,
+"line_spacing": 0.95,
+"box_w_pt": 763.2,
+"ppt_text_h": 155.04,
+"ppt_text_w": 707.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Effortless command over networking and security",
+"font_role": "headline",
+"size_pt": 54,
+"line_spacing": 0.95,
+"box_w_pt": 532.8,
+"ppt_text_h": 184.68,
+"ppt_text_w": 500.13,
+"deck": "bench-c-keynote"
+},
+{
+"text": "catonetworks.com",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 22.13,
+"ppt_text_w": 162.63,
+"deck": "bench-c-keynote"
+},
+{
+"text": "Agents act on their own. Keep them in bounds.",
+"font_role": "headline",
+"size_pt": 46,
+"line_spacing": 0.95,
+"box_w_pt": 525.6,
+"ppt_text_h": 104.88,
+"ppt_text_w": 500.5,
+"deck": "bench-b-technical"
+},
+{
+"text": "TECHNICAL BRIEFING",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 161.15,
+"deck": "bench-b-technical"
+},
+{
+"text": "How Cato discovers, assesses and controls local, custom and managed AI agents",
+"font_role": "body",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 496.8,
+"ppt_text_h": 48.44,
+"ppt_text_w": 450.5,
+"deck": "bench-b-technical"
+},
+{
+"text": "Cato Networks",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 15.98,
+"ppt_text_w": 96.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "Security architecture \u00b7 October 2026",
+"font_role": "body",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 14.75,
+"ppt_text_w": 211.38,
+"deck": "bench-b-technical"
+},
+{
+"text": "THE PROBLEM",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 648.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 107.2,
+"deck": "bench-b-technical"
+},
+{
+"text": "Autonomy is the new attack surface.",
+"font_role": "headline",
+"size_pt": 60,
+"line_spacing": 0.95,
+"box_w_pt": 763.2,
+"ppt_text_h": 136.8,
+"ppt_text_w": 752.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Four ways an agent's autonomy can be turned against you",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 77.52,
+"ppt_text_w": 698.33,
+"deck": "bench-b-technical"
+},
+{
+"text": "Prompt injection",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 167.13,
+"deck": "bench-b-technical"
+},
+{
+"text": "A crafted prompt in untrusted input turns the agent's autonomy against you.",
+"font_role": "body",
+"size_pt": 13.0,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 54.59,
+"ppt_text_w": 185.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Data exfiltration",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 161.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Agents access and transmit sensitive data without clear boundaries.",
+"font_role": "body",
+"size_pt": 15.0,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 62.99,
+"ppt_text_w": 183.75,
+"deck": "bench-b-technical"
+},
+{
+"text": "Over-privilege",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 145.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Excessive permissions make any misconfiguration a breach path.",
+"font_role": "body",
+"size_pt": 14.0,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 58.79,
+"ppt_text_w": 193.88,
+"deck": "bench-b-technical"
+},
+{
+"text": "No audit trail",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.0,
+"box_w_pt": 194.09,
+"ppt_text_h": 26.4,
+"ppt_text_w": 129.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Actions across tools, APIs and MCP with no consistent record.",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.2,
+"box_w_pt": 194.09,
+"ppt_text_h": 67.19,
+"ppt_text_w": 172.13,
+"deck": "bench-b-technical"
+},
+{
+"text": "See every agent. Govern every action.",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 579.65,
+"deck": "bench-b-technical"
+},
+{
+"text": "Discover agents",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 201.6,
+"ppt_text_h": 24.21,
+"ppt_text_w": 154.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Across systems, tools and MCP interactions",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 201.6,
+"ppt_text_h": 41.39,
+"ppt_text_w": 190.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Monitor behaviour",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 201.6,
+"ppt_text_h": 24.21,
+"ppt_text_w": 173.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "Prompts, tool calls and actions, every interaction logged",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 201.6,
+"ppt_text_h": 62.99,
+"ppt_text_w": 183.37,
+"deck": "bench-b-technical"
+},
+{
+"text": "Enforce runtime controls",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 201.6,
+"ppt_text_h": 50.43,
+"ppt_text_w": 152.37,
+"deck": "bench-b-technical"
+},
+{
+"text": "Stop unauthorised or unsafe actions before execution",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 201.6,
+"ppt_text_h": 41.39,
+"ppt_text_w": 205.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Every agent action is inspected before it executes",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 751.05,
+"deck": "bench-b-technical"
+},
+{
+"text": "Local coding agents",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 39.82,
+"ppt_text_w": 96.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Custom agents",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 39.82,
+"ppt_text_w": 60.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Managed agents",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 39.82,
+"ppt_text_w": 71.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "MCP servers",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 97.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Tools and APIs",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 39.82,
+"ppt_text_w": 74.88,
+"deck": "bench-b-technical"
+},
+{
+"text": "Enterprise data",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 39.82,
+"ppt_text_w": 78.5,
+"deck": "bench-b-technical"
+},
+{
+"text": "Cato AI Security",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 297.36,
+"ppt_text_h": 24.07,
+"ppt_text_w": 142.13,
+"deck": "bench-b-technical"
+},
+{
+"text": "Four layers of control, built from the bottom up",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 699.08,
+"deck": "bench-b-technical"
+},
+{
+"text": "Runtime control",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 126.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "AI Security Engine",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 145.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "Posture and exposure",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 173.88,
+"deck": "bench-b-technical"
+},
+{
+"text": "Agent discovery",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 131.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Red teaming turns findings into safe operating boundaries",
+"font_role": "headline",
+"size_pt": 29.0,
+"line_spacing": 0.95,
+"box_w_pt": 403.2,
+"ppt_text_h": 66.12,
+"ppt_text_w": 404.35,
+"deck": "bench-b-technical"
+},
+{
+"text": "Cato AI Labs attack scenarios test the models your agents use before behaviour becomes action.",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.25,
+"box_w_pt": 302.4,
+"ppt_text_h": 78.56,
+"ppt_text_w": 302.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Safe operating boundaries",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 136.8,
+"ppt_text_h": 45.0,
+"ppt_text_w": 115.13,
+"deck": "bench-b-technical"
+},
+{
+"text": "Test models",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 105.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Map exposure",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 121.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "Prioritise risk",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 112.5,
+"deck": "bench-b-technical"
+},
+{
+"text": "Build policy",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 99.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "If you can control access and the data the agent accesses, the agent can't cause much harm if it goes rogue.",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 1.05,
+"box_w_pt": 777.6,
+"ppt_text_h": 125.69,
+"ppt_text_w": 729.75,
+"deck": "bench-b-technical"
+},
+{
+"text": "Nithin Reddy",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 576.0,
+"ppt_text_h": 20.39,
+"ppt_text_w": 103.13,
+"deck": "bench-b-technical"
+},
+{
+"text": "VP Security \u00b7 Dayforce",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648.0,
+"ppt_text_h": 17.84,
+"ppt_text_w": 153.88,
+"deck": "bench-b-technical"
+},
+{
+"text": "Source: Cato AI Security for Agents product page, customer stories",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 289.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "Where to start with agent security",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 507.5,
+"deck": "bench-b-technical"
+},
+{
+"text": "1",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 12.75,
+"deck": "bench-b-technical"
+},
+{
+"text": "Discover every agent and MCP server",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.87,
+"ppt_text_w": 222.75,
+"deck": "bench-b-technical"
+},
+{
+"text": "Inventory local, custom and managed agents and what they can reach.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.52,
+"ppt_text_w": 256.88,
+"deck": "bench-b-technical"
+},
+{
+"text": "2",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 13.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Define safe operating boundaries",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.87,
+"ppt_text_w": 225.0,
+"deck": "bench-b-technical"
+},
+{
+"text": "Remove over-privilege and unsafe integrations.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 39.82,
+"ppt_text_w": 248.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "3",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 13.25,
+"deck": "bench-b-technical"
+},
+{
+"text": "Turn on runtime controls",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 29.13,
+"ppt_text_w": 257.75,
+"deck": "bench-b-technical"
+},
+{
+"text": "Inspect and block risky actions before they execute.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 39.82,
+"ppt_text_w": 223.38,
+"deck": "bench-b-technical"
+},
+{
+"text": "See every agent. Govern every action.",
+"font_role": "headline",
+"size_pt": 54,
+"line_spacing": 0.95,
+"box_w_pt": 532.8,
+"ppt_text_h": 123.12,
+"ppt_text_w": 510.93,
+"deck": "bench-b-technical"
+},
+{
+"text": "catonetworks.com/platform/agentic-ai-security",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 22.13,
+"ppt_text_w": 408.63,
+"deck": "bench-b-technical"
+},
+{
+"text": "AI changed the attack surface. Security has to change with it.",
+"font_role": "headline",
+"size_pt": 46,
+"line_spacing": 0.95,
+"box_w_pt": 525.6,
+"ppt_text_h": 157.32,
+"ppt_text_w": 489.13,
+"deck": "gallery"
+},
+{
+"text": "ARCHETYPE GALLERY",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 15.29,
+"ppt_text_w": 162.8,
+"deck": "gallery"
+},
+{
+"text": "Every slide composition in the Cato Presentation Studio",
+"font_role": "body",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 496.8,
+"ppt_text_h": 48.44,
+"ppt_text_w": 440.25,
+"deck": "gallery"
+},
+{
+"text": "Cato Presentation Studio",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 15.98,
+"ppt_text_w": 159.75,
+"deck": "gallery"
+},
+{
+"text": "Synthetic sample content \u00b7 October 2026",
+"font_role": "body",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 432.0,
+"ppt_text_h": 14.75,
+"ppt_text_w": 236.88,
+"deck": "gallery"
+},
+{
+"text": "More threats don't have to mean more tools.",
+"font_role": "headline",
+"size_pt": 60,
+"line_spacing": 0.95,
+"box_w_pt": 763.2,
+"ppt_text_h": 136.8,
+"ppt_text_w": 711.25,
+"deck": "gallery"
+},
+{
+"text": "Brand Hub - voice in use",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 576.0,
+"ppt_text_h": 19.12,
+"ppt_text_w": 179.75,
+"deck": "gallery"
+},
+{
+"text": "EXECUTIVE SUMMARY",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 155.05,
+"deck": "gallery"
+},
+{
+"text": "Fragmented security is now the biggest drag on AI ambitions",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 77.52,
+"ppt_text_w": 757.5,
+"deck": "gallery"
+},
+{
+"text": "01",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 26.63,
+"deck": "gallery"
+},
+{
+"text": "AI adoption outpaces the controls built for it",
+"font_role": "body_semibold",
+"size_pt": 20,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 50.99,
+"ppt_text_w": 330.63,
+"deck": "gallery"
+},
+{
+"text": "Employees and agents create new connections, interactions and data flows faster than appliance-based tools can follow.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 62.99,
+"ppt_text_w": 398.75,
+"deck": "gallery"
+},
+{
+"text": "02",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 27.0,
+"deck": "gallery"
+},
+{
+"text": "Disconnected tools leave partial visibility",
+"font_role": "body_semibold",
+"size_pt": 20,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 50.99,
+"ppt_text_w": 314.63,
+"deck": "gallery"
+},
+{
+"text": "Each silo sees a fragment, so teams lack the context to act consistently.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 41.39,
+"ppt_text_w": 394.5,
+"deck": "gallery"
+},
+{
+"text": "03",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 57.6,
+"ppt_text_h": 25.33,
+"ppt_text_w": 27.13,
+"deck": "gallery"
+},
+{
+"text": "Convergence restores visibility, context and control",
+"font_role": "body_semibold",
+"size_pt": 20,
+"line_spacing": 1.1,
+"box_w_pt": 367.2,
+"ppt_text_h": 50.99,
+"ppt_text_w": 313.38,
+"deck": "gallery"
+},
+{
+"text": "One platform",
+"font_role": "headline",
+"size_pt": 30,
+"line_spacing": 1.15,
+"box_w_pt": 408.96,
+"ppt_text_h": 38.0,
+"ppt_text_w": 182.13,
+"deck": "gallery"
+},
+{
+"text": "One policy, applied everywhere work happens.",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 408.96,
+"ppt_text_h": 19.79,
+"ppt_text_w": 337.75,
+"deck": "gallery"
+},
+{
+"text": "01",
+"font_role": "headline_light",
+"size_pt": 116.0,
+"line_spacing": 0.9,
+"box_w_pt": 324.0,
+"ppt_text_h": 125.28,
+"ppt_text_w": 148.75,
+"deck": "gallery"
+},
+{
+"text": "Why the old model breaks",
+"font_role": "headline",
+"size_pt": 44,
+"line_spacing": 0.95,
+"box_w_pt": 482.4,
+"ppt_text_h": 100.32,
+"ppt_text_w": 370.15,
+"deck": "gallery"
+},
+{
+"text": "Appliance-by-appliance security cannot keep pace with AI",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 468.0,
+"ppt_text_h": 47.78,
+"ppt_text_w": 440.25,
+"deck": "gallery"
+},
+{
+"text": "EXAMPLE METRIC",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 124.38,
+"deck": "gallery"
+},
+{
+"text": "Most teams already feel the strain",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 511.38,
+"deck": "gallery"
+},
+{
+"text": "73%",
+"font_role": "headline",
+"size_pt": 150,
+"line_spacing": 0.9,
+"box_w_pt": 482.4,
+"ppt_text_h": 162.0,
+"ppt_text_w": 345.38,
+"deck": "gallery"
+},
+{
+"text": "of respondents in a sample survey (synthetic)",
+"font_role": "body_semibold",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 453.6,
+"ppt_text_h": 25.49,
+"ppt_text_w": 448.0,
+"deck": "gallery"
+},
+{
+"text": "Placeholder statistic used to demonstrate the big-number composition. Replace with a sourced figure from the fact ledger.",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.2,
+"box_w_pt": 356.4,
+"ppt_text_h": 101.51,
+"ppt_text_w": 357.63,
+"deck": "gallery"
+},
+{
+"text": "Source: Synthetic placeholder - not a Cato claim",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 208.0,
+"deck": "gallery"
+},
+{
+"text": "EXAMPLE EVIDENCE",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 140.7,
+"deck": "gallery"
+},
+{
+"text": "Three numbers that frame the problem",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 584.23,
+"deck": "gallery"
+},
+{
+"text": "4",
+"font_role": "headline",
+"size_pt": 72,
+"line_spacing": 0.9,
+"box_w_pt": 265.99,
+"ppt_text_h": 77.76,
+"ppt_text_w": 55.5,
+"deck": "gallery"
+},
+{
+"text": "separate consoles in a typical stack (synthetic)",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 258.79,
+"ppt_text_h": 47.78,
+"ppt_text_w": 257.5,
+"deck": "gallery"
+},
+{
+"text": "60",
+"font_role": "headline",
+"size_pt": 72,
+"line_spacing": 0.9,
+"box_w_pt": 265.99,
+"ppt_text_h": 77.76,
+"ppt_text_w": 97.5,
+"deck": "gallery"
+},
+{
+"text": "days to roll out a new protection (synthetic)",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 258.79,
+"ppt_text_h": 47.78,
+"ppt_text_w": 188.0,
+"deck": "gallery"
+},
+{
+"text": "3",
+"font_role": "headline",
+"size_pt": 72,
+"line_spacing": 0.9,
+"box_w_pt": 265.99,
+"ppt_text_h": 77.76,
+"ppt_text_w": 56.13,
+"deck": "gallery"
+},
+{
+"text": "teams involved in every policy change (synthetic)",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 258.79,
+"ppt_text_h": 47.78,
+"ppt_text_w": 263.13,
+"deck": "gallery"
+},
+{
+"text": "Source: Synthetic placeholders",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 135.13,
+"deck": "gallery"
+},
+{
+"text": "From fragmented tools to one converged platform",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 753.53,
+"deck": "gallery"
+},
+{
+"text": "TODAY",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 399.6,
+"ppt_text_h": 14.02,
+"ppt_text_w": 50.78,
+"deck": "gallery"
+},
+{
+"text": "Point products",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 399.6,
+"ppt_text_h": 30.4,
+"ppt_text_w": 163.13,
+"deck": "gallery"
+},
+{
+"text": "WITH CATO",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 378.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 81.13,
+"deck": "gallery"
+},
+{
+"text": "Cato SASE Platform",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 378.0,
+"ppt_text_h": 30.4,
+"ppt_text_w": 223.88,
+"deck": "gallery"
+},
+{
+"text": "A console per tool",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 20.39,
+"ppt_text_w": 142.13,
+"deck": "gallery"
+},
+{
+"text": "One management application",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 20.39,
+"ppt_text_w": 226.13,
+"deck": "gallery"
+},
+{
+"text": "Policies drift between products",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 20.39,
+"ppt_text_w": 240.5,
+"deck": "gallery"
+},
+{
+"text": "One policy, enforced everywhere",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 20.39,
+"ppt_text_w": 257.75,
+"deck": "gallery"
+},
+{
+"text": "Updates appliance by appliance",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 20.39,
+"ppt_text_w": 246.75,
+"deck": "gallery"
+},
+{
+"text": "Protection created once, global in seconds",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 20.39,
+"ppt_text_w": 328.75,
+"deck": "gallery"
+},
+{
+"text": "Partial visibility and context",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 370.8,
+"ppt_text_h": 20.39,
+"ppt_text_w": 211.25,
+"deck": "gallery"
+},
+{
+"text": "Shared context across users, apps, data and AI",
+"font_role": "body",
+"size_pt": 15.0,
+"line_spacing": 1.15,
+"box_w_pt": 349.2,
+"ppt_text_h": 19.12,
+"ppt_text_w": 338.75,
+"deck": "gallery"
+},
+{
+"text": "Today: every new risk adds another tool",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 604.75,
+"deck": "gallery"
+},
+{
+"text": "Separate products, separate policies, separate data",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648,
+"ppt_text_h": 17.84,
+"ppt_text_w": 346.0,
+"deck": "gallery"
+},
+{
+"text": "With Cato: one platform, one policy, one view",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 684.05,
+"deck": "gallery"
+},
+{
+"text": "Cato SASE Platform",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.0,
+"box_w_pt": 89.28,
+"ppt_text_h": 31.2,
+"ppt_text_w": 70.5,
+"deck": "gallery"
+},
+{
+"text": "Converged networking and security in one cloud-native architecture",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648,
+"ppt_text_h": 17.84,
+"ppt_text_w": 456.5,
+"deck": "gallery"
+},
+{
+"text": "BRAND PILLARS",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 111.53,
+"deck": "gallery"
+},
+{
+"text": "Effortless command over networking and security",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 753.03,
+"deck": "gallery"
+},
+{
+"text": "Visibility",
+"font_role": "headline",
+"size_pt": 32,
+"line_spacing": 1.0,
+"box_w_pt": 264.79,
+"ppt_text_h": 38.4,
+"ppt_text_w": 127.25,
+"deck": "gallery"
+},
+{
+"text": "See what is happening across users, applications, data and AI agents.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.25,
+"box_w_pt": 264.79,
+"ppt_text_h": 74.19,
+"ppt_text_w": 255.5,
+"deck": "gallery"
+},
+{
+"text": "Context",
+"font_role": "headline",
+"size_pt": 32,
+"line_spacing": 1.0,
+"box_w_pt": 264.79,
+"ppt_text_h": 38.4,
+"ppt_text_w": 120.88,
+"deck": "gallery"
+},
+{
+"text": "Understand which risks matter, with shared context from one platform.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.25,
+"box_w_pt": 264.79,
+"ppt_text_h": 74.19,
+"ppt_text_w": 254.75,
+"deck": "gallery"
+},
+{
+"text": "Control",
+"font_role": "headline",
+"size_pt": 32,
+"line_spacing": 1.0,
+"box_w_pt": 264.79,
+"ppt_text_h": 38.4,
+"ppt_text_w": 113.88,
+"deck": "gallery"
+},
+{
+"text": "Act consistently and automatically, everywhere work happens.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.25,
+"box_w_pt": 264.79,
+"ppt_text_h": 74.19,
+"ppt_text_w": 260.38,
+"deck": "gallery"
+},
+{
+"text": "Protection is created once and enforced everywhere",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 790.18,
+"deck": "gallery"
+},
+{
+"text": "01",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 82.8,
+"ppt_text_h": 24.07,
+"ppt_text_w": 25.13,
+"deck": "gallery"
+},
+{
+"text": "Threat discovered",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 200.39,
+"ppt_text_h": 24.21,
+"ppt_text_w": 173.0,
+"deck": "gallery"
+},
+{
+"text": "A new technique is identified",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 200.39,
+"ppt_text_h": 41.39,
+"ppt_text_w": 139.13,
+"deck": "gallery"
+},
+{
+"text": "02",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 82.8,
+"ppt_text_h": 24.07,
+"ppt_text_w": 25.63,
+"deck": "gallery"
+},
+{
+"text": "Protection created",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 200.39,
+"ppt_text_h": 24.21,
+"ppt_text_w": 175.63,
+"deck": "gallery"
+},
+{
+"text": "One engine, one policy object",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 200.39,
+"ppt_text_h": 41.39,
+"ppt_text_w": 167.63,
+"deck": "gallery"
+},
+{
+"text": "03",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 82.8,
+"ppt_text_h": 24.07,
+"ppt_text_w": 25.63,
+"deck": "gallery"
+},
+{
+"text": "Enforced globally",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 200.39,
+"ppt_text_h": 24.21,
+"ppt_text_w": 165.75,
+"deck": "gallery"
+},
+{
+"text": "Every PoP, user and site",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 200.39,
+"ppt_text_h": 19.79,
+"ppt_text_w": 176.63,
+"deck": "gallery"
+},
+{
+"text": "04",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 82.8,
+"ppt_text_h": 24.07,
+"ppt_text_w": 25.5,
+"deck": "gallery"
+},
+{
+"text": "Proven in context",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 200.39,
+"ppt_text_h": 24.21,
+"ppt_text_w": 166.13,
+"deck": "gallery"
+},
+{
+"text": "XDR shows where it was blocked",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 200.39,
+"ppt_text_h": 41.39,
+"ppt_text_w": 179.13,
+"deck": "gallery"
+},
+{
+"text": "Security that adapts as risk changes",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 403.2,
+"ppt_text_h": 77.52,
+"ppt_text_w": 350.83,
+"deck": "gallery"
+},
+{
+"text": "A continuous loop rather than a sequence of projects.",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.25,
+"box_w_pt": 302.4,
+"ppt_text_h": 51.56,
+"ppt_text_w": 272.0,
+"deck": "gallery"
+},
+{
+"text": "Cato SASE Platform",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 136.8,
+"ppt_text_h": 45.0,
+"ppt_text_w": 89.87,
+"deck": "gallery"
+},
+{
+"text": "See",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 35.25,
+"deck": "gallery"
+},
+{
+"text": "Understand",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 100.63,
+"deck": "gallery"
+},
+{
+"text": "Act",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 32.5,
+"deck": "gallery"
+},
+{
+"text": "Learn",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 151.2,
+"ppt_text_h": 21.66,
+"ppt_text_w": 50.75,
+"deck": "gallery"
+},
+{
+"text": "One architecture from the edge to the policy",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 663.13,
+"deck": "gallery"
+},
+{
+"text": "Management",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 105.75,
+"deck": "gallery"
+},
+{
+"text": "Security",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 68.63,
+"deck": "gallery"
+},
+{
+"text": "Network",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 69.88,
+"deck": "gallery"
+},
+{
+"text": "Edges",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 183.6,
+"ppt_text_h": 20.39,
+"ppt_text_w": 52.0,
+"deck": "gallery"
+},
+{
+"text": "Every edge connects to one platform",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 558.68,
+"deck": "gallery"
+},
+{
+"text": "Branches",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 72.37,
+"deck": "gallery"
+},
+{
+"text": "Remote users",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 103.37,
+"deck": "gallery"
+},
+{
+"text": "Data centers",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 96.0,
+"deck": "gallery"
+},
+{
+"text": "Cloud apps",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 85.63,
+"deck": "gallery"
+},
+{
+"text": "IoT and OT",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 82.87,
+"deck": "gallery"
+},
+{
+"text": "AI agents",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 72.0,
+"deck": "gallery"
+},
+{
+"text": "Cato SASE Platform",
+"font_role": "body_semibold",
+"size_pt": 13,
+"line_spacing": 1.0,
+"box_w_pt": 89.28,
+"ppt_text_h": 31.2,
+"ppt_text_w": 70.5,
+"deck": "gallery"
+},
+{
+"text": "Every flow is inspected once, in a single pass",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 680.85,
+"deck": "gallery"
+},
+{
+"text": "Branch office",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 101.38,
+"deck": "gallery"
+},
+{
+"text": "Remote user",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 95.13,
+"deck": "gallery"
+},
+{
+"text": "AI agent",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 63.75,
+"deck": "gallery"
+},
+{
+"text": "Internet",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 60.38,
+"deck": "gallery"
+},
+{
+"text": "SaaS apps",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 79.88,
+"deck": "gallery"
+},
+{
+"text": "Data center",
+"font_role": "body_semibold",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 104.4,
+"ppt_text_h": 19.12,
+"ppt_text_w": 87.75,
+"deck": "gallery"
+},
+{
+"text": "Cato SPACE",
+"font_role": "headline",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 297.36,
+"ppt_text_h": 24.07,
+"ppt_text_w": 114.0,
+"deck": "gallery"
+},
+{
+"text": "How the attack surface expanded",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 509.48,
+"deck": "gallery"
+},
+{
+"text": "2016",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 59.25,
+"deck": "gallery"
+},
+{
+"text": "Cloud apps move work off-site",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 181.13,
+"deck": "gallery"
+},
+{
+"text": "2020",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 59.88,
+"deck": "gallery"
+},
+{
+"text": "Remote work becomes the default",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 181.13,
+"deck": "gallery"
+},
+{
+"text": "2023",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 59.88,
+"deck": "gallery"
+},
+{
+"text": "Employees adopt GenAI apps",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 189.13,
+"deck": "gallery"
+},
+{
+"text": "2025",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 59.88,
+"deck": "gallery"
+},
+{
+"text": "AI agents act across systems",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 161.37,
+"deck": "gallery"
+},
+{
+"text": "2026",
+"font_role": "headline",
+"size_pt": 24,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 30.4,
+"ppt_text_w": 59.88,
+"deck": "gallery"
+},
+{
+"text": "Attackers automate with AI",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 187.2,
+"ppt_text_h": 42.47,
+"ppt_text_w": 156.37,
+"deck": "gallery"
+},
+{
+"text": "A phased path to convergence",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 466.08,
+"deck": "gallery"
+},
+{
+"text": "Weeks 0-6",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 240.79,
+"ppt_text_h": 15.29,
+"ppt_text_w": 67.13,
+"deck": "gallery"
+},
+{
+"text": "Connect",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.15,
+"box_w_pt": 240.79,
+"ppt_text_h": 27.87,
+"ppt_text_w": 89.38,
+"deck": "gallery"
+},
+{
+"text": "Weeks 6-12",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 240.79,
+"ppt_text_h": 15.29,
+"ppt_text_w": 71.88,
+"deck": "gallery"
+},
+{
+"text": "Secure",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.15,
+"box_w_pt": 240.79,
+"ppt_text_h": 27.87,
+"ppt_text_w": 75.75,
+"deck": "gallery"
+},
+{
+"text": "Quarter 2",
+"font_role": "body_semibold",
+"size_pt": 12,
+"line_spacing": 1.15,
+"box_w_pt": 240.79,
+"ppt_text_h": 15.29,
+"ppt_text_w": 57.88,
+"deck": "gallery"
+},
+{
+"text": "Optimise",
+"font_role": "headline",
+"size_pt": 22,
+"line_spacing": 1.15,
+"box_w_pt": 240.79,
+"ppt_text_h": 27.87,
+"ppt_text_w": 94.38,
+"deck": "gallery"
+},
+{
+"text": "Example trend: tools grow, visibility does not",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 677.6,
+"deck": "gallery"
+},
+{
+"text": "41",
+"font_role": "headline",
+"size_pt": 60,
+"line_spacing": 1.15,
+"box_w_pt": 265.18,
+"ppt_text_h": 76.0,
+"ppt_text_w": 79.13,
+"deck": "gallery"
+},
+{
+"text": "Synthetic example values used to demonstrate the chart archetype.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.2,
+"box_w_pt": 265.18,
+"ppt_text_h": 71.39,
+"ppt_text_w": 253.25,
+"deck": "gallery"
+},
+{
+"text": "Source: Synthetic placeholder data",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 151.38,
+"deck": "gallery"
+},
+{
+"text": "Example coverage: one policy, every edge",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 644.05,
+"deck": "gallery"
+},
+{
+"text": "100%",
+"font_role": "headline",
+"size_pt": 44,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 55.73,
+"ppt_text_w": 125.75,
+"deck": "gallery"
+},
+{
+"text": "of sites under one policy (synthetic)",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 262.39,
+"ppt_text_h": 45.12,
+"ppt_text_w": 202.63,
+"deck": "gallery"
+},
+{
+"text": "85%",
+"font_role": "headline",
+"size_pt": 44,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 55.73,
+"ppt_text_w": 101.62,
+"deck": "gallery"
+},
+{
+"text": "of remote users migrated (synthetic)",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 262.39,
+"ppt_text_h": 45.12,
+"ppt_text_w": 207.5,
+"deck": "gallery"
+},
+{
+"text": "60%",
+"font_role": "headline",
+"size_pt": 44,
+"line_spacing": 1.15,
+"box_w_pt": 158.4,
+"ppt_text_h": 55.73,
+"ppt_text_w": 101.62,
+"deck": "gallery"
+},
+{
+"text": "of legacy appliances retired (synthetic)",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 262.39,
+"ppt_text_h": 45.12,
+"ppt_text_w": 227.75,
+"deck": "gallery"
+},
+{
+"text": "Source: Synthetic placeholders",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 135.13,
+"deck": "gallery"
+},
+{
+"text": "Networking, security and AI become one system",
+"font_role": "headline",
+"size_pt": 33.0,
+"line_spacing": 0.95,
+"box_w_pt": 381.6,
+"ppt_text_h": 75.24,
+"ppt_text_w": 369.75,
+"deck": "gallery"
+},
+{
+"text": "Convergence is the intersection, not a bigger stack.",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.25,
+"box_w_pt": 331.2,
+"ppt_text_h": 51.56,
+"ppt_text_w": 328.88,
+"deck": "gallery"
+},
+{
+"text": "Networking",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 144.0,
+"ppt_text_h": 21.66,
+"ppt_text_w": 99.63,
+"deck": "gallery"
+},
+{
+"text": "Security",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 144.0,
+"ppt_text_h": 21.66,
+"ppt_text_w": 72.75,
+"deck": "gallery"
+},
+{
+"text": "AI",
+"font_role": "body_semibold",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 144.0,
+"ppt_text_h": 21.66,
+"ppt_text_w": 21.37,
+"deck": "gallery"
+},
+{
+"text": "Cato",
+"font_role": "body_bold",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 67.68,
+"ppt_text_h": 16.57,
+"ppt_text_w": 33.0,
+"deck": "gallery"
+},
+{
+"text": "Where convergence pays back fastest",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 388.8,
+"ppt_text_h": 77.52,
+"ppt_text_w": 391.53,
+"deck": "gallery"
+},
+{
+"text": "Prioritise the work that removes the most tools for the least effort.",
+"font_role": "body",
+"size_pt": 17,
+"line_spacing": 1.2,
+"box_w_pt": 352.8,
+"ppt_text_h": 46.91,
+"ppt_text_w": 334.38,
+"deck": "gallery"
+},
+{
+"text": "Effort",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 216.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 32.87,
+"deck": "gallery"
+},
+{
+"text": "Impact",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 216.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 39.13,
+"deck": "gallery"
+},
+{
+"text": "Start here",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 25.33,
+"ppt_text_w": 92.38,
+"deck": "gallery"
+},
+{
+"text": "Retire VPN and SWG first",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 39.82,
+"ppt_text_w": 151.5,
+"deck": "gallery"
+},
+{
+"text": "Plan next",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 25.33,
+"ppt_text_w": 88.25,
+"deck": "gallery"
+},
+{
+"text": "Data center firewall consolidation",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 39.82,
+"ppt_text_w": 142.13,
+"deck": "gallery"
+},
+{
+"text": "Quick wins",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 25.33,
+"ppt_text_w": 102.88,
+"deck": "gallery"
+},
+{
+"text": "Unified policy for remote users",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 39.82,
+"ppt_text_w": 125.88,
+"deck": "gallery"
+},
+{
+"text": "Later",
+"font_role": "headline",
+"size_pt": 20,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 25.33,
+"ppt_text_w": 50.25,
+"deck": "gallery"
+},
+{
+"text": "Long-tail legacy appliances",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.15,
+"box_w_pt": 163.8,
+"ppt_text_h": 39.82,
+"ppt_text_w": 118.5,
+"deck": "gallery"
+},
+{
+"text": "One platform, a complete set of capabilities",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 656.0,
+"deck": "gallery"
+},
+{
+"text": "Cato FWaaS",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 211.99,
+"ppt_text_h": 24.21,
+"ppt_text_w": 117.38,
+"deck": "gallery"
+},
+{
+"text": "Firewall as a service for every edge",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 269.59,
+"ppt_text_h": 19.79,
+"ppt_text_w": 256.63,
+"deck": "gallery"
+},
+{
+"text": "Cato SWG",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 211.99,
+"ppt_text_h": 24.21,
+"ppt_text_w": 98.75,
+"deck": "gallery"
+},
+{
+"text": "Secure web access for users anywhere",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 269.59,
+"ppt_text_h": 41.39,
+"ppt_text_w": 210.88,
+"deck": "gallery"
+},
+{
+"text": "Cato CASB",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 211.99,
+"ppt_text_h": 24.21,
+"ppt_text_w": 105.5,
+"deck": "gallery"
+},
+{
+"text": "Visibility and control of SaaS",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 269.59,
+"ppt_text_h": 19.79,
+"ppt_text_w": 206.5,
+"deck": "gallery"
+},
+{
+"text": "Cato DLP",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 211.99,
+"ppt_text_h": 24.21,
+"ppt_text_w": 89.5,
+"deck": "gallery"
+},
+{
+"text": "Protect sensitive data in motion",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 269.59,
+"ppt_text_h": 19.79,
+"ppt_text_w": 227.0,
+"deck": "gallery"
+},
+{
+"text": "Cato IPS",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 211.99,
+"ppt_text_h": 24.21,
+"ppt_text_w": 82.63,
+"deck": "gallery"
+},
+{
+"text": "Stop exploits inline",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 269.59,
+"ppt_text_h": 19.79,
+"ppt_text_w": 137.88,
+"deck": "gallery"
+},
+{
+"text": "Cato XDR",
+"font_role": "body_semibold",
+"size_pt": 19,
+"line_spacing": 1.15,
+"box_w_pt": 211.99,
+"ppt_text_h": 24.21,
+"ppt_text_w": 92.5,
+"deck": "gallery"
+},
+{
+"text": "Detect and respond with context",
+"font_role": "body",
+"size_pt": 15,
+"line_spacing": 1.2,
+"box_w_pt": 269.59,
+"ppt_text_h": 19.79,
+"ppt_text_w": 235.63,
+"deck": "gallery"
+},
+{
+"text": "What changes for the security team",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 537.38,
+"deck": "gallery"
+},
+{
+"text": "Security is complex. Securing it shouldn't be.",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 1.05,
+"box_w_pt": 777.6,
+"ppt_text_h": 40.01,
+"ppt_text_w": 690.63,
+"deck": "gallery"
+},
+{
+"text": "Brand Hub",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 576.0,
+"ppt_text_h": 20.39,
+"ppt_text_w": 85.5,
+"deck": "gallery"
+},
+{
+"text": "Voice principle: clear, not complicated",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 648.0,
+"ppt_text_h": 17.84,
+"ppt_text_w": 257.63,
+"deck": "gallery"
+},
+{
+"text": "Source: Cato Brand Hub",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 105.63,
+"deck": "gallery"
+},
+{
+"text": "EXAMPLE CUSTOMER (SYNTHETIC) \u00b7 MANUFACTURING",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 792.0,
+"ppt_text_h": 14.02,
+"ppt_text_w": 376.38,
+"deck": "gallery"
+},
+{
+"text": "One platform replaced a stack of point products",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 719.03,
+"deck": "gallery"
+},
+{
+"text": "CHALLENGE",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 267.19,
+"ppt_text_h": 14.02,
+"ppt_text_w": 83.5,
+"deck": "gallery"
+},
+{
+"text": "Synthetic example: sites, plants and remote users secured by separate tools and policies.",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.2,
+"box_w_pt": 267.19,
+"ppt_text_h": 67.19,
+"ppt_text_w": 243.88,
+"deck": "gallery"
+},
+{
+"text": "APPROACH",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 267.19,
+"ppt_text_h": 14.02,
+"ppt_text_w": 77.6,
+"deck": "gallery"
+},
+{
+"text": "Synthetic example: converged on the Cato SASE Platform with one policy across every edge.",
+"font_role": "body",
+"size_pt": 16,
+"line_spacing": 1.2,
+"box_w_pt": 267.19,
+"ppt_text_h": 67.19,
+"ppt_text_w": 258.63,
+"deck": "gallery"
+},
+{
+"text": "OUTCOME",
+"font_role": "body_semibold",
+"size_pt": 11,
+"line_spacing": 1.15,
+"box_w_pt": 267.19,
+"ppt_text_h": 14.02,
+"ppt_text_w": 71.2,
+"deck": "gallery"
+},
+{
+"text": "40%",
+"font_role": "headline",
+"size_pt": 40,
+"line_spacing": 1.15,
+"box_w_pt": 252.79,
+"ppt_text_h": 50.67,
+"ppt_text_w": 92.25,
+"deck": "gallery"
+},
+{
+"text": "less time on policy changes (synthetic)",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 252.79,
+"ppt_text_h": 37.16,
+"ppt_text_w": 187.38,
+"deck": "gallery"
+},
+{
+"text": "3 weeks",
+"font_role": "headline",
+"size_pt": 40,
+"line_spacing": 1.15,
+"box_w_pt": 252.79,
+"ppt_text_h": 50.67,
+"ppt_text_w": 155.5,
+"deck": "gallery"
+},
+{
+"text": "to connect all sites (synthetic)",
+"font_role": "body",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 252.79,
+"ppt_text_h": 17.84,
+"ppt_text_w": 202.88,
+"deck": "gallery"
+},
+{
+"text": "Source: Synthetic example - not a customer claim",
+"font_role": "body",
+"size_pt": 9,
+"line_spacing": 1.15,
+"box_w_pt": 684.0,
+"ppt_text_h": 11.47,
+"ppt_text_w": 214.0,
+"deck": "gallery"
+},
+{
+"text": "One view of every site, user and threat",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 577.63,
+"deck": "gallery"
+},
+{
+"text": "1",
+"font_role": "headline",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 30.24,
+"ppt_text_h": 16.47,
+"ppt_text_w": 9.75,
+"deck": "gallery"
+},
+{
+"text": "1",
+"font_role": "headline",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 28.8,
+"ppt_text_h": 22.8,
+"ppt_text_w": 13.63,
+"deck": "gallery"
+},
+{
+"text": "Global map",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 239.98,
+"ppt_text_h": 20.39,
+"ppt_text_w": 91.13,
+"deck": "gallery"
+},
+{
+"text": "Every site and PoP in one view",
+"font_role": "body",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 239.98,
+"ppt_text_h": 16.57,
+"ppt_text_w": 191.63,
+"deck": "gallery"
+},
+{
+"text": "2",
+"font_role": "headline",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 30.24,
+"ppt_text_h": 16.47,
+"ppt_text_w": 10.0,
+"deck": "gallery"
+},
+{
+"text": "2",
+"font_role": "headline",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 28.8,
+"ppt_text_h": 22.8,
+"ppt_text_w": 14.0,
+"deck": "gallery"
+},
+{
+"text": "Story timeline",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 239.98,
+"ppt_text_h": 20.39,
+"ppt_text_w": 111.0,
+"deck": "gallery"
+},
+{
+"text": "Related events grouped into a story",
+"font_role": "body",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 239.98,
+"ppt_text_h": 16.57,
+"ppt_text_w": 222.13,
+"deck": "gallery"
+},
+{
+"text": "3",
+"font_role": "headline",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 30.24,
+"ppt_text_h": 16.47,
+"ppt_text_w": 10.13,
+"deck": "gallery"
+},
+{
+"text": "3",
+"font_role": "headline",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 28.8,
+"ppt_text_h": 22.8,
+"ppt_text_w": 14.13,
+"deck": "gallery"
+},
+{
+"text": "Policy",
+"font_role": "body_semibold",
+"size_pt": 16,
+"line_spacing": 1.15,
+"box_w_pt": 239.98,
+"ppt_text_h": 20.39,
+"ppt_text_w": 51.38,
+"deck": "gallery"
+},
+{
+"text": "One rule base for every edge",
+"font_role": "body",
+"size_pt": 13,
+"line_spacing": 1.15,
+"box_w_pt": 239.98,
+"ppt_text_h": 16.57,
+"ppt_text_w": 183.25,
+"deck": "gallery"
+},
+{
+"text": "Built for the real teams who run security",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 432.0,
+"ppt_text_h": 77.52,
+"ppt_text_w": 413.7,
+"deck": "gallery"
+},
+{
+"text": "The Brand Hub frames industry imagery inside the Cato Ring. Supply a licensed, high-resolution image to replace the gradient ring.",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.25,
+"box_w_pt": 403.2,
+"ppt_text_h": 78.56,
+"ppt_text_w": 401.0,
+"deck": "gallery"
+},
+{
+"text": "Reused from the official template: the marketechture",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 796.15,
+"deck": "gallery"
+},
+{
+"text": "Three steps to start converging",
+"font_role": "headline",
+"size_pt": 34,
+"line_spacing": 0.95,
+"box_w_pt": 792.0,
+"ppt_text_h": 38.76,
+"ppt_text_w": 474.6,
+"deck": "gallery"
+},
+{
+"text": "1",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 12.75,
+"deck": "gallery"
+},
+{
+"text": "Map today's stack",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 29.13,
+"ppt_text_w": 191.25,
+"deck": "gallery"
+},
+{
+"text": "Security architecture \u00b7 Week 1",
+"font_role": "body_semibold",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 17.84,
+"ppt_text_w": 205.75,
+"deck": "gallery"
+},
+{
+"text": "2",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 13.25,
+"deck": "gallery"
+},
+{
+"text": "Pilot two sites and remote users",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 60.87,
+"ppt_text_w": 191.5,
+"deck": "gallery"
+},
+{
+"text": "Network team \u00b7 Weeks 2-6",
+"font_role": "body_semibold",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 17.84,
+"ppt_text_w": 184.25,
+"deck": "gallery"
+},
+{
+"text": "3",
+"font_role": "headline",
+"size_pt": 17,
+"line_spacing": 1.15,
+"box_w_pt": 51.84,
+"ppt_text_h": 21.54,
+"ppt_text_w": 13.25,
+"deck": "gallery"
+},
+{
+"text": "Plan the retirement path",
+"font_role": "headline",
+"size_pt": 23,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 29.13,
+"ppt_text_w": 251.25,
+"deck": "gallery"
+},
+{
+"text": "CISO office \u00b7 Week 8",
+"font_role": "body_semibold",
+"size_pt": 14,
+"line_spacing": 1.15,
+"box_w_pt": 255.19,
+"ppt_text_h": 17.84,
+"ppt_text_w": 143.38,
+"deck": "gallery"
+},
+{
+"text": "Effortless command over networking and security",
+"font_role": "headline",
+"size_pt": 54,
+"line_spacing": 0.95,
+"box_w_pt": 532.8,
+"ppt_text_h": 184.68,
+"ppt_text_w": 500.13,
+"deck": "gallery"
+},
+{
+"text": "catonetworks.com",
+"font_role": "body",
+"size_pt": 18,
+"line_spacing": 1.15,
+"box_w_pt": 504.0,
+"ppt_text_h": 22.13,
+"ppt_text_w": 162.63,
+"deck": "gallery"
+}
+]
+}
