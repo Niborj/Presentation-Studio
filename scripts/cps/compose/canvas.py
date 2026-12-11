@@ -9,6 +9,8 @@ Text markup: `*words*` renders in the surface accent colour, `**words**` in bold
 """
 from __future__ import annotations
 
+import math
+
 import html
 import re
 from dataclasses import dataclass, field
@@ -600,6 +602,25 @@ class SlideCanvas:
         is narrowed to its balanced width (`balance=False` keeps the box as given)."""
         paras = text if isinstance(text, list) else text.split("\n")
         color = color or self.s["text"]
+        if self.strict and container is not None:
+            # Cato Official flattens every panel to one Hub colour (fx.flatten), so text set for the panel's darker
+            # gradient stop can land on Cato Green; and a number inside a ring sits on whatever shows through the
+            # hole, which is White on a light deck. Whatever fails AA there takes the surface's own text colour, or
+            # white or black
+            from ..core import contrast
+            box = next((e for e in self.elements if e.id == container), None)
+            under = None
+            if box is not None:
+                under = box.fill
+                if box.meta.get("prst") == "donut":            # inside the hole, not on the band
+                    r_in = box.w / 2 - (box.meta.get("ring_t") or 0.2) * box.w
+                    if math.hypot(x + w / 2 - box.x - box.w / 2, y + h / 2 - box.y - box.h / 2) < r_in:
+                        under = self.fill_under(x + w / 2, y + h / 2) or self.bg_hex
+            if under and len(under) == 6:
+                best = next((k for k in (self.s["text"], "FFFFFF", "000000") if contrast(k, under) >= 4.5),
+                            "FFFFFF" if contrast("FFFFFF", under) >= contrast("000000", under) else "000000")
+                color = color if contrast(color, under) >= 4.5 else best
+                accent = accent if accent is None or contrast(accent, under) >= 4.5 else best
         if color == self.s["accent"] and self.surface_name == "light" and size < 18.5:
             color = self.accent_text          # small accent text deepens on white for AA contrast
 

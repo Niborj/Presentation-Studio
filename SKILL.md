@@ -123,11 +123,12 @@ motion personality - layered on the same archetypes and brand rules
 | `schematic` | white sheets on a Cato Green drafting grid, drafted cards, the flat Ring on the sheet | workshops, architecture pre-reads, printed design documents |
 | `brief` | white paper, satin panels, hairline rules, an accent tab over every headline, folios, fades only, no atmosphere | pre-reads, RFP/RFI responses, leave-behinds read without a presenter |
 | `relief` | soft depth moulded from one Dark Pine surface (or pale on a light deck): raised cards, pressed wells, dials and faders | product walk-throughs, operations and service reviews, decks that should feel tactile |
-| `official` (Cato Official) | the Brand Hub exactly: Black, White and Cato Green, the flat Cato Green Ring, Archivo Medium / Inter Bold / Inter Regular, flat colour, plain layouts, fades only | anything marketing will check against the guidelines; "keep it strictly on brand". Never picked by the planner: name it |
+| `official` (Cato Official) | the Brand Hub exactly: Black, White and Cato Green, the flat Cato Green Ring, Archivo Medium / Inter Bold / Inter Regular, flat colour, plain layouts, fades only. Dark mode (Black, the default) or light mode (White, `theme: light`) | anything marketing will check against the guidelines; "keep it strictly on brand". Never picked by the planner: name it |
 
 Obsidian or Boardroom for a board? Boardroom when the room is a bank, a regulator or anyone who would read
 neon and grids as "cyber"; Obsidian otherwise. When someone asks for "the official template", "strictly on
-brand" or "no creativity", use `look: official`.
+brand" or "no creativity", use `look: official`. It has two modes: dark (Black slides, the default) and light
+(White slides, `theme: light`); "Cato Official light", "on white" or "for print" means light mode.
 
 Every look, Cato Official or not, keeps the Ring and the type as the Brand Hub sets them (2.1): the Ring flat,
 whole, 1:1, Cato Green (or the Hub's green gradient) and in its official proportion, with nothing drawn around it

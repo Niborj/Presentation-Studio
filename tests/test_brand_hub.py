@@ -1,5 +1,6 @@
 """2.1: the Cato Ring and the type exactly as the Brand Hub sets them (catonetworks.com/company/brand #ring, #type),
 and the Cato Official look, which adds nothing to the Hub. Checked without PowerPoint."""
+import math
 import re
 import shutil
 import zipfile
@@ -86,6 +87,35 @@ def test_official_keeps_to_plain_layouts(tmp_path):
                        {"archetype": "pillars", "variant": "portico", "headline": "Three *pillars*", "pillars": PILLARS}]}
     deck, _, _ = B.compose(spec)
     assert deck.slides[1].meta.get("variant") != "portico"
+
+
+def test_official_draws_no_isometric_stack_and_keeps_text_legible_on_cato_green():
+    from cps.core import contrast
+    layers = [{"title": t, "items": ["One", "Two"]} for t in ("Runtime control", "AI Security Engine", "Discovery")]
+    options = [{"name": n, "tagline": "A short tagline for the option", "points": ["One point", "Another point"]}
+               for n in ("Network first", "Both at once", "Security first")]
+    options[1]["recommended"] = True
+    slides = [{"archetype": "title", "headline": "Plain"},
+              {"archetype": "layers", "headline": "Three *layers*", "layers": layers, "explode": True},
+              {"archetype": "options", "headline": "Three ways to start", "options": options},
+              {"archetype": "cycle", "headline": "A loop", "stages": [{"title": t, "text": "Synthetic stage text."}
+                                                                       for t in ("Find", "Test", "Fix", "Watch")]}]
+    deck, _, _ = B.compose({"meta": {"title": "Plain", "mode": "technical", "look": "official"}, "slides": slides})
+    assert deck.slides[1].meta.get("variant") != "stack"                 # `explode` asks for the isometric stack
+    lit = 0
+    for rec in deck.slides:
+        c = rec.canvas
+        for e in c.elements:
+            if e.meta.get("material") == "feature":                       # the emphasised panel: flat Cato Green
+                assert e.fill == RING_GREEN, (rec.archetype, e.name)
+                lit += 1
+            under = next((p.fill for p in c.elements if p.id == e.container), None) if e.container else None
+            if e.text and e.color and under:                              # its text reads at AA on it
+                assert contrast(e.color, under) >= 4.5, (rec.archetype, e.name, e.color, under)
+        for sp in c.slide.shapes:                                         # a cycle's ring stays a diagram's ring
+            band = re.search(r'prst="blockArc".*?name="adj3" fmla="val (\d+)"', sp._element.xml, re.S)
+            assert band is None or int(band.group(1)) <= 12000, (rec.archetype, sp.name)
+    assert lit                                                            # the recommended option was drawn lit
 
 
 @pytest.mark.parametrize("which", ["official", "obsidian"])
@@ -176,3 +206,31 @@ def test_tokens_carry_the_hub_type_hierarchy():
     assert all(not f["file"].endswith("SemiBold.ttf") for f in fam.values())
     assert fam["headline"]["name"] == "Archivo Medium" and fam["body"]["name"] == "Inter"
     assert fam["body_bold"].get("bold") and fam["body_semibold"]["file"].endswith("Inter-Bold.ttf")
+
+
+@pytest.mark.parametrize("theme", ["dark", "light"])
+def test_official_has_a_dark_and_a_light_mode(theme):
+    from cps.core import contrast
+    steps = [{"title": t, "text": "Synthetic step text."} for t in ("Map", "Assess", "Pilot")]
+    slides = SLIDES + [{"archetype": "process", "variant": "row", "headline": "Three *steps*", "steps": steps}]
+    deck, _, _ = B.compose({"meta": {"title": "Modes", "mode": "executive", "look": "official", "theme": theme},
+                            "slides": slides})
+    surfaces = {rec.canvas.surface_name for rec in deck.slides}
+    if theme == "light":
+        assert surfaces == {"light"}, surfaces                              # White on every slide, heroes too
+    else:
+        assert "light" not in surfaces, surfaces                            # Black, and Cato Green sections
+    rings = [e for rec in deck.slides for e in rec.canvas.elements if e.meta.get("ring") == "brand"]
+    assert rings and all(e.fill == RING_GREEN for e in rings)               # the flat Cato Green Ring in both modes
+    holes = 0
+    for rec in deck.slides:
+        c = rec.canvas
+        for e in c.elements:                                                # text in a ring reads on what shows through
+            box = next((x for x in c.elements if x.id == e.container), None) if e.text and e.container else None
+            if box is not None and box.meta.get("prst") == "donut":
+                hole = box.w / 2 - (box.meta.get("ring_t") or 0.2) * box.w
+                if math.hypot(e.x + e.w / 2 - box.x - box.w / 2, e.y + e.h / 2 - box.y - box.h / 2) < hole:
+                    under = c.fill_under(e.x + e.w / 2, e.y + e.h / 2) or c.bg_hex
+                    assert contrast(e.color, under) >= 4.5, (theme, rec.archetype, e.name, e.color, under)
+                    holes += 1
+    assert holes                                                            # the step numbers sit in their rings' holes

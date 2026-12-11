@@ -19,6 +19,7 @@ Open Claude Code in a folder that has this skill and type what you need, the way
 - "Here is our RFP answer in Word. Give me the slides to present it."
 - "The pilot finished on Friday. Build the readout for their steering group."
 - "Use the Cato Official template. Marketing will check it against the brand guidelines."
+- "Cato Official in light mode, on white, for a printed pre-read."
 - "I need a QBR for this account. The numbers are in the spreadsheet."
 
 You can attach PDFs, Word files, PowerPoint decks, spreadsheets, Markdown, screenshots and photos. Claude reads
@@ -91,6 +92,7 @@ as machine-written, and will not call a deck ready while any of it remains.
 | "Shorter. Twelve slides." | replans the story to fit |
 | "This is for a bank" | calmer motion and light, fewer effects |
 | "Use the Cato Official template" | the Brand Hub exactly: Black, White, Cato Green, the flat Ring, Archivo and Inter, plain fades |
+| "Cato Official, light mode" | the same on White slides; dark mode (Black) is the default |
 | "Add speaker notes" | notes written to be spoken, per slide |
 
 ## Install (macOS, once)

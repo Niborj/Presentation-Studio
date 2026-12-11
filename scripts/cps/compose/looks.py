@@ -254,6 +254,7 @@ LOOKS["official"] = Look(
     theme="dark", panel="satin", hero_ring="plain", numbers="solid", accent_text="solid", node_glow=False,
     line_glow=False, neon=0.0, ambient=0.0, bloom=0, vignette=0, hero="official", rise=False, speed=1.0, strict=True,
     cards=True, hero_surface={"title": "dark", "closing": "dark", "section": "green", "statement": "dark", "quote": "dark"},
+    rhythm_light=("light",),            # `theme: light`: the Hub's White on every slide, heroes too, the Ring on White
     dna={"corners": ("soft",), "frame": ("plain",), "progress": ("line",), "title": ("a",), "chart": ("solid",),
          "drift": ("0",)},
     entrances={k: "fade" for k in ("float_up", "float_down", "zoom_fade", "wheel", "glide", "kinetic_word",

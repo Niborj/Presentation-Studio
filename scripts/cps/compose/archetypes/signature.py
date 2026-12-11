@@ -38,6 +38,14 @@ def feature_panel(c, x, y, w, h, *, name: str, radius: float | None = None, **kw
     """The one emphasised surface on a slide: brand-green light inside the panel, a lit rim
     and elevation. Text on it is white (AA on the darkest stop it sits over)."""
     look = c.look
+    if look is not None and look.strict:
+        # Cato Official: the emphasised panel is flat Cato Green, with no lit rim, glow or shadow; its text turns
+        # white where the caller set it for the dark-mode gradient (canvas.text)
+        el = c.shape("roundRect", x, y, w, h, name=name, role="panel", adj=_adj(c, w, h, radius), fill="128461",
+                     line_raw="<a:ln><a:noFill/></a:ln>", **kw)
+        el.fill = "128461"
+        el.meta["material"] = "feature"
+        return el
     if c.dark:
         fill = fx.radial([("128461", 0, 95), ("005543", 52, 92), ("003E34", 100, 90)], cx=90, cy=95)
         line = ('<a:ln w="9525"><a:gradFill><a:gsLst><a:gs pos="0"><a:srgbClr val="00FFCC"><a:alpha val="70000"/></a:srgbClr></a:gs>'

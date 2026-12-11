@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.1.1 - Cato Official, checked on real decks (2026-12-11)
+
+Three sample decks rebuilt in Cato Official turned up three places where it still stepped outside the Hub, and it
+gains a light mode.
+
+- **The emphasised panel is flat Cato Green** (`signature.feature_panel`): no gradient, lit rim, glow or shadow. Its
+  last pass had turned the panel Cato Green but left a mint outline, and a grey tagline set for the dark gradient
+  read at 3.1:1. In Cato Official, text inside a panel now turns white (or black) wherever its colour would read
+  below 4.5:1 on the panel's flat colour (`canvas.text`).
+- **No isometric stack.** A `layers` slide with `explode: true` drew the exploded isometric stack whatever the look;
+  in Cato Official it takes a flat layout, and `layers:stack` joins `STRICT_OFF`.
+- **A cycle's ring is a diagram's ring:** its band is 12% of the diameter (was 13%), inside the 2.1 rule.
+- **Light mode and dark mode.** Cato Official was Black only; `theme: light` ("Cato Official light") now puts every
+  slide on White, heroes and sections too (`rhythm_light`), with the flat Cato Green Ring on White. Dark mode stays
+  the default. A number set inside a ring (steps, the hub) reads on what shows through the hole: white on Black,
+  Dark Pine on White.
+- `tests/test_brand_hub.py` covers all four.
+
 ## 2.1.0 - the Ring and the type as the Brand Hub sets them, and Cato Official (2026-12-11)
 
 Marketing's feedback: decks from the studio drifted too far from the official Cato Ring and fonts. The looks drew the

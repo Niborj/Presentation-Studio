@@ -174,7 +174,7 @@ def cycle(spec: dict, ctx: Ctx):
         a1 = 270 + 360 * (i + 1) / n - gap / 2
         col = c.s["accent"] if s.get("highlight") else c.s["brand"]
         lit = fx.effects(fx.glow(col, 7 * living.strength(c), 34 * living.strength(c))) if c.dark else None
-        seg = c.arc(cx, cy, d, a0 % 360, a1 % 360, name=f"Stage {i + 1} Segment", color=col, thickness=0.13, effects_raw=lit)
+        seg = c.arc(cx, cy, d, a0 % 360, a1 % 360, name=f"Stage {i + 1} Segment", color=col, thickness=0.12, effects_raw=lit)
         mid = math.radians((a0 + a1) / 2)
         lx, ly = cx + (d / 2 + 0.35) * math.cos(mid), cy + (d / 2 + 0.35) * math.sin(mid)
         lw = 2.1
@@ -191,7 +191,7 @@ def cycle(spec: dict, ctx: Ctx):
         m.add(lab, "fade", "with", delay=250, dur=400, level="subtle")
     m.add(center, "fade", "after", dur=500)
     # the loop never stops: a comet circles the band and an inner orbit turns the other way
-    band = d * 0.13
+    band = d * 0.12                                         # a diagram's ring: no thicker than canvas.RING_MARK_MAX
     inner = living.orbit(c, None, cx, cy, d * 0.6, name="Cycle Orbit", alpha=45, width=0.9)
     c.behind_content(inner)
     if living.alive(m):
@@ -208,7 +208,8 @@ def cycle(spec: dict, ctx: Ctx):
 
 def layers(spec: dict, ctx: Ctx):
     """Layered architecture. Layers are listed top->bottom, built bottom-up."""
-    v = "stack" if spec.get("explode") and not spec.get("variant") else ctx.variant("layers", spec)
+    strict = getattr(ctx.deck.look, "strict", False)        # Cato Official: no exploded isometric stack
+    v = "stack" if spec.get("explode") and not spec.get("variant") and not strict else ctx.variant("layers", spec)
     if v != "bars":
         from . import variants
         return variants.layers(spec, ctx, v)

@@ -273,8 +273,11 @@ when the content suits it (references/variety.md, "On request only"); later uses
 - **Feel.** Exactly what catonetworks.com/company/brand shows: Black, White and Cato Green, the flat Cato Green
   Ring in its official proportion, Archivo and Inter. No derivation and no art direction of its own. For decks
   marketing will check against the guidelines, and for anyone told "keep it on brand".
-- **Surfaces.** Black for content, title, closing, statements and quotes; Cato Green (the Hub's gradient) for
-  sections, where the Ring is left off.
+- **Surfaces: dark mode or light mode.** Dark mode (the default): Black for content, title, closing, statements
+  and quotes; Cato Green (the Hub's gradient) for sections, where the Ring is left off. Light mode
+  (`meta.theme: light`, "Cato Official light"): White on every slide, heroes and sections included, with the flat
+  Cato Green Ring on White and Dark Pine text. Both modes keep the same type, layouts and motion; text inside a
+  Cato Green panel turns white, and a number inside a ring takes the slide's own text colour.
 - **Type.** Three styles only (`core.set_strict_type`): Archivo Medium for every headline and number, Inter Bold
   for every label, kicker and supporting line, Inter Regular for body copy. `fonts.brand` fails anything else.
 - **Materials.** Flat colour throughout: no glass, glow, bloom, vignette, plates, particles, gradients other than

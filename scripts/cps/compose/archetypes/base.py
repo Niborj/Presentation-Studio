@@ -317,7 +317,7 @@ QUIET_LOOKS = {"boardroom", "brief", "editorial"}
 STRICT_OFF = BOLD | {
     "orbit:iso", "stat_row:glass", "section:glass", "big_number:terraces", "big_number:slice", "cta:climb",
     "converge:spiral", "converge:lock", "cycle:infinity", "cycle:dish", "cycle:iso", "cycle:rim", "cycle:belt",
-    "roadmap:racetrack", "roadmap:groove", "roadmap:gauge", "ring_stats:dial", "ring_stats:faders", "layers:glass",
+    "roadmap:racetrack", "roadmap:groove", "roadmap:gauge", "ring_stats:dial", "ring_stats:faders", "layers:glass", "layers:stack",
     "layers:terraces", "hub_spoke:lens", "range_bars:faders", "capability_grid:hive", "team:fan", "process:serpentine",
     "pillars:portico", "switchboard:lamps", "bullseye:rings", "change_impact:rings", "stakeholders:rings",
     "impact_chain:rings", "iceberg:berg", "maturity:summit", "north_star:compass", "storyboard:reel", "bom:receipt",
